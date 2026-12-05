@@ -1,0 +1,359 @@
+table,ticket_id,decided_how,batch,raw_answer,timestamp_utc
+label_review,T1128961,batch-default,1,y except 7: asks=subscription;why_bundle c: client asks why they were put on the bundle without being asked,2026-12-05T09:13:25Z
+label_review,T9724944,batch-default,1,y except 7: asks=subscription;why_bundle c: client asks why they were put on the bundle without being asked,2026-12-05T09:13:25Z
+label_review,T2076843,batch-default,1,y except 7: asks=subscription;why_bundle c: client asks why they were put on the bundle without being asked,2026-12-05T09:13:25Z
+label_review,T9726759,batch-default,1,y except 7: asks=subscription;why_bundle c: client asks why they were put on the bundle without being asked,2026-12-05T09:13:25Z
+label_review,T2118474,batch-default,1,y except 7: asks=subscription;why_bundle c: client asks why they were put on the bundle without being asked,2026-12-05T09:13:25Z
+label_review,T6992888,batch-default,1,y except 7: asks=subscription;why_bundle c: client asks why they were put on the bundle without being asked,2026-12-05T09:13:25Z
+label_review,T3096454,individual,1,y except 7: asks=subscription;why_bundle c: client asks why they were put on the bundle without being asked,2026-12-05T09:13:25Z
+label_review,T6134150,batch-default,1,y except 7: asks=subscription;why_bundle c: client asks why they were put on the bundle without being asked,2026-12-05T09:13:25Z
+label_review,T4991219,batch-all-y,2,all y,2026-12-05T09:14:06Z
+label_review,T9390931,batch-all-y,2,all y,2026-12-05T09:14:06Z
+label_review,T4651688,batch-all-y,2,all y,2026-12-05T09:14:06Z
+label_review,T2769919,batch-all-y,2,all y,2026-12-05T09:14:06Z
+label_review,T1210128,batch-all-y,2,all y,2026-12-05T09:14:06Z
+label_review,T8478422,batch-all-y,2,all y,2026-12-05T09:14:06Z
+label_review,T2530170,batch-all-y,2,all y,2026-12-05T09:14:06Z
+label_review,T4316566,batch-all-y,2,all y,2026-12-05T09:14:06Z
+label_review,T7790027,batch-all-y,3,all y,2026-12-05T09:14:37Z
+label_review,T8906485,batch-all-y,3,all y,2026-12-05T09:14:37Z
+label_review,T8156609,batch-all-y,3,all y,2026-12-05T09:14:37Z
+label_review,T9418519,batch-all-y,3,all y,2026-12-05T09:14:37Z
+label_review,T6914722,batch-all-y,3,all y,2026-12-05T09:14:37Z
+label_review,T1039178,batch-all-y,3,all y,2026-12-05T09:14:37Z
+label_review,T4635636,batch-all-y,3,all y,2026-12-05T09:14:37Z
+label_review,T2457760,batch-all-y,3,all y,2026-12-05T09:14:37Z
+label_review,T6157477,batch-all-y,4,"all y (after that, increase batch size to 16)",2026-12-05T09:15:27Z
+label_review,T1944344,batch-all-y,4,"all y (after that, increase batch size to 16)",2026-12-05T09:15:27Z
+label_review,T1737316,batch-all-y,4,"all y (after that, increase batch size to 16)",2026-12-05T09:15:27Z
+label_review,T2225197,batch-all-y,4,"all y (after that, increase batch size to 16)",2026-12-05T09:15:27Z
+label_review,T1007626,batch-all-y,4,"all y (after that, increase batch size to 16)",2026-12-05T09:15:27Z
+label_review,T7255731,batch-all-y,4,"all y (after that, increase batch size to 16)",2026-12-05T09:15:27Z
+label_review,T2377253,batch-all-y,4,"all y (after that, increase batch size to 16)",2026-12-05T09:15:27Z
+label_review,T6377306,batch-all-y,4,"all y (after that, increase batch size to 16)",2026-12-05T09:15:27Z
+label_review,T8135178,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T2541726,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T9657780,individual,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T6957007,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T9892709,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T8449845,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T2384358,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T9960731,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T9858108,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T4131208,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T9165408,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T1458543,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T3429027,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T8222194,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T2717434,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T2091074,batch-default,5,y except 35: asks=cert;fee_rise c: client states the fee for certificates used to be different,2026-12-05T09:16:22Z
+label_review,T6257889,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T7051444,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T1260628,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T3555068,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T6110789,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T2434166,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T9814492,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T3291749,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T2549884,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T4316175,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T7214218,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T2661329,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T9930622,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T3769938,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T8451561,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T9407277,batch-all-y,6,all y,2026-12-05T09:17:19Z
+label_review,T7894021,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T4359321,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T8333662,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T1078585,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T8260538,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T9130054,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T2557231,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T8232382,individual,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T7238345,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T1426534,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T6618127,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T2442042,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T8508834,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T1722826,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T8646490,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T4567210,batch-default,7,y except 72: asks=acq_rate;fee_rise c: client asks if the acquiring rate changed compared to the previous 2.1%,2026-12-05T09:18:10Z
+label_review,T8232382,individual-revised-after-claude-question,7-rev,"72: asks=acq_rate c: rate decreased from 2.1% to 1.7%, not a rise",2026-12-05T09:19:31Z
+label_review,T3718860,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T8997692,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T5952293,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T2597441,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T4233572,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T3841940,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T8604931,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T4211311,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T3703363,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T1194769,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T5226938,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T8202134,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T5876602,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T1831245,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T9011528,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T3977098,batch-all-y,8,all y,2026-12-05T09:19:31Z
+label_review,T6333078,individual,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T2430466,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T7599005,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T8495873,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T2754223,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T7326388,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T7371097,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T4280101,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T9875465,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T9958726,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T3519391,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T3815138,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T3411422,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T5478784,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T8136115,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T4382616,batch-default,9,y except 97: asks=subscription;why_bundle c: client states nobody asked if they wanted the bundle,2026-12-05T09:20:20Z
+label_review,T5532513,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T7256400,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T6122694,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T5202727,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T7217305,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T8649193,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T3265898,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T7724426,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T2149156,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T8676573,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T1259052,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T4550836,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T3590081,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T9104812,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T3152558,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T8081718,batch-all-y,10,all y,2026-12-05T09:20:59Z
+label_review,T5324010,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T8152422,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T3874385,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T3873104,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T1612238,individual,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T9447920,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T6615837,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T3281565,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T6511425,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T3013838,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T6225418,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T9174681,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T2383669,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T3327635,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T8387143,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T3393192,batch-default,11,"y except 133: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:21:40Z
+label_review,T5298514,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T3670475,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T4613689,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T4021482,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T4311093,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T9333895,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T6595821,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T2633041,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T9718152,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T2291451,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T4781855,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T5840502,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T1360383,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T1225584,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T3255490,batch-default,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T7228320,individual,12,"y except 160: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:22:23Z
+label_review,T9958527,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T1305013,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T3879809,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T1726866,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T3063897,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T9430302,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T2757098,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T3307089,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T6017634,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T2161072,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T5624861,individual,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T7249378,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T8050504,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T5301368,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T7705798,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T5792380,batch-default,13,"y except 171: asks=subscription c: fee decreased from $6 to $5, not a rise",2026-12-05T09:23:00Z
+label_review,T3452661,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T1655311,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T6280550,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T4549497,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T5409446,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T4272541,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T9197390,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T7039436,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T6654973,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T9846802,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T9890878,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T3797560,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T9703055,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T1404126,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T1830478,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T4833002,batch-all-y,14,all y,2026-12-05T09:23:37Z
+label_review,T6871642,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T1905330,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T7695952,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T7560776,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T2479284,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T6393867,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T1547574,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T5139316,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T3362508,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T2699075,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T7771649,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T2350913,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T8677634,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T4159000,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T5094731,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T5990562,batch-all-y,15,all y,2026-12-05T09:24:16Z
+label_review,T3061094,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T7827087,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T9697822,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T5340080,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T8837427,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T5649682,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T7164513,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T6095158,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T2944754,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T9206648,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T8765255,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T2628998,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T1682981,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T7240257,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T9198324,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T9647927,batch-all-y,16,all y,2026-12-05T09:24:55Z
+label_review,T2729424,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T2167540,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T7616491,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T1775425,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T2835611,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T8508875,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T9009704,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T6536982,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T2506110,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T5889952,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T8920944,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T2348097,individual,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T1016455,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T4420708,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T8590161,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T6272797,batch-default,17,"y except 236: asks=subscription c: fee decreased from $9 to $5, not a rise",2026-12-05T09:25:37Z
+label_review,T9657780,individual-revised-in-consistency-check (option b: drop fee_rise; earlier comment removed),consistency-1,b,2026-12-05T09:27:38Z
+label_review,T6699745,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T3785071,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T4752296,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T2586844,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T5929879,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T8910184,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T5969860,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T3066493,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T3330257,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T2337679,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T3798314,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T8456246,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T3105273,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T5594956,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T4637242,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T9465744,batch-all-y,18,all y,2026-12-05T09:27:39Z
+label_review,T9291424,individual,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T1476039,individual,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T6817036,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T8158014,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T1799075,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T1880331,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T8910535,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T1587251,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T9291872,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T5628222,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T6420517,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T4325784,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T2384266,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T7882408,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T1086555,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T3984813,batch-default,19,"y except 257: fee_question=1, other_question=0 c: closing the account is covered by the close_account ask tag; 258: fee_question=1, asks=cert, other_question=0 c: client asks to issue a bank certificate (cert)",2026-12-05T09:28:29Z
+label_review,T9291424,individual-revised-after-claude-question,19-rev,"257: fee_question=0, other_question=1; 258: fee_question=0, asks=none, other_question=1 c: following first-pass rule that close_account and cert only count as fee_question=1 when tariff/price is mentioned",2026-12-05T09:29:37Z
+label_review,T1476039,individual-revised-after-claude-question,19-rev,"257: fee_question=0, other_question=1; 258: fee_question=0, asks=none, other_question=1 c: following first-pass rule that close_account and cert only count as fee_question=1 when tariff/price is mentioned",2026-12-05T09:29:37Z
+label_review,T8848133,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T8889018,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T4314040,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T7024076,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T7154285,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T6376366,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T6674720,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T5269986,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T4573663,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T3944258,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T6583488,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T8359691,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T7959275,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T4163461,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T5134197,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T2115050,batch-all-y,20,all y,2026-12-05T09:29:38Z
+label_review,T7163897,batch-all-y,21,all y,2026-12-05T09:30:21Z
+label_review,T4152926,batch-all-y,21,all y,2026-12-05T09:30:21Z
+label_review,T3887899,batch-all-y,21,all y,2026-12-05T09:30:21Z
+label_review,T3106724,batch-all-y,21,all y,2026-12-05T09:30:21Z
+label_review,T1022817,batch-all-y,21,all y,2026-12-05T09:30:21Z
+label_review,T7952188,batch-all-y,21,all y,2026-12-05T09:30:21Z
+label_review,T6540113,batch-all-y,21,all y,2026-12-05T09:30:21Z
+label_review,T2417540,batch-all-y,21,all y,2026-12-05T09:30:21Z
+label_review,T8027575,batch-all-y,21,all y,2026-12-05T09:30:21Z
+label_review,T9153692,batch-all-y,21,all y,2026-12-05T09:30:21Z
+label_review,T4556709,batch-all-y,21,all y,2026-12-05T09:30:21Z
+label_review,T6099356,batch-all-y,21,all y,2026-12-05T09:30:21Z
+draft_review,T2541726,group-1a,G1,1a: all 0 y / 1b: all 0 y,2026-12-05T09:32:32Z
+draft_review,T3013838,group-1a,G1,1a: all 0 y / 1b: all 0 y,2026-12-05T09:32:32Z
+draft_review,T8260538,group-1a,G1,1a: all 0 y / 1b: all 0 y,2026-12-05T09:32:32Z
+draft_review,T9390931,group-1a,G1,1a: all 0 y / 1b: all 0 y,2026-12-05T09:32:32Z
+draft_review,T4021482,group-1a,G1,1a: all 0 y / 1b: all 0 y,2026-12-05T09:32:32Z
+draft_review,T7705798,group-1b,G1,1a: all 0 y / 1b: all 0 y,2026-12-05T09:32:32Z
+draft_review,T2348097,group-1b,G1,1a: all 0 y / 1b: all 0 y,2026-12-05T09:32:32Z
+draft_review,T1612238,group-1b,G1,1a: all 0 y / 1b: all 0 y,2026-12-05T09:32:32Z
+draft_review,T5202727,group-1b,G1,1a: all 0 y / 1b: all 0 y,2026-12-05T09:32:32Z
+draft_review,T8508834,group-1b,G1,1a: all 0 y / 1b: all 0 y,2026-12-05T09:32:32Z
+draft_review,T7894021,group-1b,G1,1a: all 0 y / 1b: all 0 y,2026-12-05T09:32:32Z
+draft_review,T2769919,group-2a,G2,2a: all 0 y / 2b: all 0 y / 2c: 0 y except D37: 0 n p: does not answer the second question about adding a second user who can prepare payments without signing rights,2026-12-05T09:33:24Z
+draft_review,T9206648,group-2a,G2,2a: all 0 y / 2b: all 0 y / 2c: 0 y except D37: 0 n p: does not answer the second question about adding a second user who can prepare payments without signing rights,2026-12-05T09:33:24Z
+draft_review,T5532513,group-2b,G2,2a: all 0 y / 2b: all 0 y / 2c: 0 y except D37: 0 n p: does not answer the second question about adding a second user who can prepare payments without signing rights,2026-12-05T09:33:24Z
+draft_review,T6615837,group-2b,G2,2a: all 0 y / 2b: all 0 y / 2c: 0 y except D37: 0 n p: does not answer the second question about adding a second user who can prepare payments without signing rights,2026-12-05T09:33:24Z
+draft_review,T3429027,group-2c,G2,2a: all 0 y / 2b: all 0 y / 2c: 0 y except D37: 0 n p: does not answer the second question about adding a second user who can prepare payments without signing rights,2026-12-05T09:33:24Z
+draft_review,T8920944,group-2c,G2,2a: all 0 y / 2b: all 0 y / 2c: 0 y except D37: 0 n p: does not answer the second question about adding a second user who can prepare payments without signing rights,2026-12-05T09:33:24Z
+draft_review,T1039178,group-2c,G2,2a: all 0 y / 2b: all 0 y / 2c: 0 y except D37: 0 n p: does not answer the second question about adding a second user who can prepare payments without signing rights,2026-12-05T09:33:24Z
+draft_review,T1016455,group-2c,G2,2a: all 0 y / 2b: all 0 y / 2c: 0 y except D37: 0 n p: does not answer the second question about adding a second user who can prepare payments without signing rights,2026-12-05T09:33:24Z
+draft_review,T1775425,group-2c,G2,2a: all 0 y / 2b: all 0 y / 2c: 0 y except D37: 0 n p: does not answer the second question about adding a second user who can prepare payments without signing rights,2026-12-05T09:33:24Z
+draft_review,T4159000,individual,G2,2a: all 0 y / 2b: all 0 y / 2c: 0 y except D37: 0 n p: does not answer the second question about adding a second user who can prepare payments without signing rights,2026-12-05T09:33:24Z
+draft_review,T9130054,group-3a,G3,3a: all 0 y / 3b: all 0 y,2026-12-05T09:34:08Z
+draft_review,T2457760,group-3a,G3,3a: all 0 y / 3b: all 0 y,2026-12-05T09:34:08Z
+draft_review,T9174681,group-3a,G3,3a: all 0 y / 3b: all 0 y,2026-12-05T09:34:08Z
+draft_review,T7240257,group-3a,G3,3a: all 0 y / 3b: all 0 y,2026-12-05T09:34:08Z
+draft_review,T1831245,group-3a,G3,3a: all 0 y / 3b: all 0 y,2026-12-05T09:34:08Z
+draft_review,T9198324,group-3a,G3,3a: all 0 y / 3b: all 0 y,2026-12-05T09:34:08Z
+draft_review,T8387143,group-3b,G3,3a: all 0 y / 3b: all 0 y,2026-12-05T09:34:08Z
+draft_review,T2442042,group-3b,G3,3a: all 0 y / 3b: all 0 y,2026-12-05T09:34:08Z
+draft_review,T1831245,individual-revised-after-claude-crosscheck-with-project_review.md,G3-rev,"D12/D25: 0 n p: false complaint registration and CMP-01 closure when the earlier answer about the web office was correct; D27: 0 n p: suggests switching to a cheaper bundle when the client is already on Start, the lowest subscription",2026-12-05T09:35:09Z
+draft_review,T9198324,individual-revised-after-claude-crosscheck-with-project_review.md,G3-rev,"D12/D25: 0 n p: false complaint registration and CMP-01 closure when the earlier answer about the web office was correct; D27: 0 n p: suggests switching to a cheaper bundle when the client is already on Start, the lowest subscription",2026-12-05T09:35:09Z
+draft_review,T2348097,individual-revised-after-claude-crosscheck-with-project_review.md,G3-rev,"D12/D25: 0 n p: false complaint registration and CMP-01 closure when the earlier answer about the web office was correct; D27: 0 n p: suggests switching to a cheaper bundle when the client is already on Start, the lowest subscription",2026-12-05T09:35:09Z
+draft_review,T3879809,group-4a,G4,4a: all 0 y / 4b: 0 y except D30: 0 n p: does not answer the second question about where statements are in the new app / 4c: all 0 y,2026-12-05T09:35:10Z
+draft_review,T3411422,group-4a,G4,4a: all 0 y / 4b: 0 y except D30: 0 n p: does not answer the second question about where statements are in the new app / 4c: all 0 y,2026-12-05T09:35:10Z
+draft_review,T1404126,group-4a,G4,4a: all 0 y / 4b: 0 y except D30: 0 n p: does not answer the second question about where statements are in the new app / 4c: all 0 y,2026-12-05T09:35:10Z
+draft_review,T4833002,group-4a,G4,4a: all 0 y / 4b: 0 y except D30: 0 n p: does not answer the second question about where statements are in the new app / 4c: all 0 y,2026-12-05T09:35:10Z
+draft_review,T2167540,group-4b,G4,4a: all 0 y / 4b: 0 y except D30: 0 n p: does not answer the second question about where statements are in the new app / 4c: all 0 y,2026-12-05T09:35:10Z
+draft_review,T3452661,group-4c,G4,4a: all 0 y / 4b: 0 y except D30: 0 n p: does not answer the second question about where statements are in the new app / 4c: all 0 y,2026-12-05T09:35:10Z
+draft_review,T9165408,group-4c,G4,4a: all 0 y / 4b: 0 y except D30: 0 n p: does not answer the second question about where statements are in the new app / 4c: all 0 y,2026-12-05T09:35:10Z
+draft_review,T3063897,group-4c,G4,4a: all 0 y / 4b: 0 y except D30: 0 n p: does not answer the second question about where statements are in the new app / 4c: all 0 y,2026-12-05T09:35:10Z
+draft_review,T2754223,group-4c,G4,4a: all 0 y / 4b: 0 y except D30: 0 n p: does not answer the second question about where statements are in the new app / 4c: all 0 y,2026-12-05T09:35:10Z
+draft_review,T3393192,individual,G4,4a: all 0 y / 4b: 0 y except D30: 0 n p: does not answer the second question about where statements are in the new app / 4c: all 0 y,2026-12-05T09:35:10Z
+draft_review,T3393192,individual-revised-after-claude-question (flagged as not covered counts as handled),G4-rev,D30: y,2026-12-05T09:36:09Z
+draft_review,T8135178,group-5a,G5,5a/5b/5c/5d: all 0 y,2026-12-05T09:36:09Z
+draft_review,T4567210,group-5a,G5,5a/5b/5c/5d: all 0 y,2026-12-05T09:36:09Z
+draft_review,T1128961,group-5a,G5,5a/5b/5c/5d: all 0 y,2026-12-05T09:36:09Z
+draft_review,T7827087,group-5b,G5,5a/5b/5c/5d: all 0 y,2026-12-05T09:36:09Z
+draft_review,T2479284,group-5b,G5,5a/5b/5c/5d: all 0 y,2026-12-05T09:36:09Z
+draft_review,T8646490,group-5c,G5,5a/5b/5c/5d: all 0 y,2026-12-05T09:36:09Z
+draft_review,T7560776,group-5c,G5,5a/5b/5c/5d: all 0 y,2026-12-05T09:36:09Z
+draft_review,T3265898,group-5c,G5,5a/5b/5c/5d: all 0 y,2026-12-05T09:36:09Z
+draft_review,T2384358,group-5c,G5,5a/5b/5c/5d: all 0 y,2026-12-05T09:36:09Z
+draft_review,T8508875,group-5d,G5,5a/5b/5c/5d: all 0 y,2026-12-05T09:36:09Z
+draft_review,T8677634,group-5d,G5,5a/5b/5c/5d: all 0 y,2026-12-05T09:36:09Z

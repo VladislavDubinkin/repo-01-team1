@@ -1,0 +1,471 @@
+ticket_id,ticket_date,bundle_on_date,client_message,draft,operator_flags,reviewer,wrong_money_statements,complete_y_n,problem
+T2167540,2026-07-31,Pro,"Hi, You wrote that payments are ""within the bundle"". Then why $0.30 for the payment to Lumen Studio? I did not know there was a limit on the number of payments. Thank you in advance.","Hello,
+
+I am sorry that the earlier answer was not clear or not correct; the figures below are from the tariff table. I have registered your complaint about the earlier answer and passed it to the quality manager.
+
+The Pro bundle includes 150 outgoing payments per calendar month; each payment above that costs $0.30 and is charged on the day of the payment. Payments to the budget and between your own accounts are not counted. You can see how many payments you have used this month in the web office (Accounts > Tariff and fees) or in the app (Account > Bundle and fees).
+
+Sources: Krona Bank tariff table; KB-4436, KB-5649, KB-7472, KB-9518.
+
+Kind regards,
+Krona Bank SME support",complaint: Close as CMP-01 and attach the earlier ticket (KB-4436).,Vladislav D.,0,y,
+T8135178,2026-07-20,Trade,so I pay $39 for the bundle AND $18 because I sold too little by card? Nobody told me there is a minimum. The terminal is for the summer season only. How many times do I have to ask?,"Hello,
+
+On Trade the acquiring rate is 1.7% of each card sale if card turnover in the calendar month is at least $4,000. In a month with lower card turnover a low-turnover surcharge of $18 is debited on the first working day of the next month. On 1 January 2026 the Trade low-turnover surcharge changed from $15 to $18. Your card turnover by day is in the settlement report: web office > Acquiring > Reports > Settlements.
+
+If your card sales are usually below $4,000 a month, Business ($21 a month, acquiring 2.3%) or Start ($5 a month, acquiring 2.5%) have no minimum card turnover and may cost you less. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-2042, KB-3129, KB-3756, KB-7068, KB-8375.
+
+Kind regards,
+Krona Bank SME support",check: Card turnover is not available to this tool: check the settlement report before confirming the surcharge was due.,Vladislav D.,0,y,
+T2769919,2026-07-03,Trade,"the same template again. Which bundle am I on and who decided that? The amonut is small but I want to understand it. I am a sole proprietor, not a cmopany with a finnace department. How many times do I have to ask?","Hello, and I am sorry you had to write again.
+
+Your company is on the Trade bundle. You can see the bundle, the payments used this month and the fees charged in the web office (Accounts > Tariff and fees) or in the app (Account > Bundle and fees).
+
+At the migration the bundle was assigned automatically from your usage in February to July 2025: any active acquiring contract led to Trade, even with small card turnover. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-3529, KB-3756, KB-5649, KB-8375, KB-9518.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T8508875,2026-07-21,Start,"Hi, Is there a fee for setting an overdraft limit. Turnover is about $31,000 a month.","Hello,
+
+The overdraft rate is 18.5% a year, charged on the amount used. There is no fee for setting the overdraft limit.
+
+Sources: Krona Bank tariff table; KB-8385.
+
+Kind regards,
+Krona Bank SME support",not verified: The tariff table has no row for an overdraft setting fee: confirm before sending.,Vladislav D.,0,y,
+T3429027,2026-08-03,Trade,urgent: so what am i paying $39 for? second request! the amount is small but i want to understand it. nobody asked me whether i wanted this. pls answer,"Hello, and I am sorry you had to write again.
+
+Your company is on the Trade bundle. The Trade subscription is $39 a month, debited in advance on the first working day of each month, whether or not the account was used that month.
+
+At the migration the bundle was assigned automatically from your usage in February to July 2025: any active acquiring contract led to Trade, even with small card turnover. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-3529, KB-3756, KB-8375, KB-9005.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T4567210,2026-08-08,Trade,"Subject: RE: Question about the acquiring surcharge
+To the support service. I was charged $18 on 3 August for acquiring on top of the commission. What for? The terminal is for the summer season only. I sell through marketplaces, payouts come twice a month. Kind regards.
+Owner, [company name removed]","Hello,
+
+On Trade the acquiring rate is 1.7% of each card sale if card turnover in the calendar month is at least $4,000. In a month with lower card turnover a low-turnover surcharge of $18 is debited on the first working day of the next month. On 1 January 2026 the Trade low-turnover surcharge changed from $15 to $18. Your card turnover by day is in the settlement report: web office > Acquiring > Reports > Settlements.
+
+If your card sales are usually below $4,000 a month, Business ($21 a month, acquiring 2.3%) or Start ($5 a month, acquiring 2.5%) have no minimum card turnover and may cost you less. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-1161, KB-3129, KB-3756, KB-7068, KB-8375.
+
+Kind regards,
+Krona Bank SME support",check: Card turnover is not available to this tool: check the settlement report before confirming the surcharge was due.,Vladislav D.,0,y,
+T9130054,2026-07-04,Trade,Once more. how do I cahnge the bundle to a cheaper one. Will this month be recalculated? This is unacceptable.,"Hello, and I am sorry you had to write again.
+
+You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+If your card sales are usually below $4,000 a month, Business ($21 a month, acquiring 2.3%) or Start ($5 a month, acquiring 2.5%) have no minimum card turnover and may cost you less.
+
+Sources: Krona Bank tariff table; KB-2042, KB-3756, KB-8375.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T8920944,2026-08-16,Pro,"Subject: Request: my bundle
+Hi, How was the bundle chosen for our company? We did not sign anything. In the app I can not find where it is written. Waiting for your reply.","Hello,
+
+At the migration the bundle was assigned automatically from your usage in February to July 2025, which met the conditions for Pro. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-3756, KB-8375, KB-8678.
+
+Kind regards,
+Krona Bank SME support","not verified: The Pro assignment rule is only in the migration letter, which is not a citable source: confirm before sending.",Vladislav D.,0,y,
+T1039178,2026-08-14,Pro,"Subject: Request: the new app
+Hello. The new version of the app has no ""Tariff"" section. Where do we see which bundle the company is on and what was charged now? I did it every week in the old version. We look forward to your answer.
+Finance manager
+[phone removed]","Hello,
+
+Your company is on the Pro bundle. You can see the bundle, the payments used this month and the fees charged in the web office (Accounts > Tariff and fees) or in the app (Account > Bundle and fees).
+
+Sources: Krona Bank tariff table; KB-5649, KB-9518.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T9174681,2026-07-22,Pro,Subject:&nbsp;Changing&nbsp;the&nbsp;bundle<br>To the support service. Please transfer our company to the Trade bundle from next month. Can it be done from today and not from next month? Thank you in advance.<br>Office manager,"Hello,
+
+You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-3756, KB-8375.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T1016455,2026-08-10,Start,Hello. hello?? I asked about my bundle. thanks,"Hello, and I am sorry you had to write again.
+
+Your company is on the Start bundle. You can see the bundle, the payments used this month and the fees charged in the web office (Accounts > Tariff and fees) or in the app (Account > Bundle and fees).
+
+Sources: Krona Bank tariff table; KB-5649, KB-9518.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T1831245,2026-07-05,Trade,"Again: I asked to change the bundle, was told ""in the web office"", there is no such button in the app. I expect a normal answer, not a template.","Hello, and I am sorry you had to write again.
+
+I am sorry that the earlier answer was not clear or not correct; the figures below are from the tariff table. I have registered your complaint about the earlier answer and passed it to the quality manager.
+
+You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated. Your company is on the Trade bundle. The Trade subscription is $39 a month, debited in advance on the first working day of each month, whether or not the account was used that month.
+
+Sources: Krona Bank tariff table; KB-3756, KB-4436, KB-8375, KB-9005.
+
+Kind regards,
+Krona Bank SME support",complaint: Close as CMP-01 and attach the earlier ticket (KB-4436).,Vladislav D.,0,n,false complaint registration and CMP-01 closure when the earlier answer about the web office was correct
+T2541726,2026-08-07,Trade,"what is ""bundle subscription Trade"" $39 in my statement ??","Hello,
+
+Your company is on the Trade bundle. The Trade subscription is $39 a month, debited in advance on the first working day of each month, whether or not the account was used that month.
+
+Sources: Krona Bank tariff table; KB-9005.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T9206648,2026-08-11,Trade,the same template again. Which bundle am I on and who decided that?,"Hello, and I am sorry you had to write again.
+
+Your company is on the Trade bundle. You can see the bundle, the payments used this month and the fees charged in the web office (Accounts > Tariff and fees) or in the app (Account > Bundle and fees).
+
+At the migration the bundle was assigned automatically from your usage in February to July 2025: any active acquiring contract led to Trade, even with small card turnover. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-3529, KB-3756, KB-5649, KB-8375, KB-9518.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T2457760,2026-08-17,Trade,"Hi there, How do I change the bundle to a cheaper one. Waiting for your reply.","Hello,
+
+You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+If your card sales are usually below $4,000 a month, Business ($21 a month, acquiring 2.3%) or Start ($5 a month, acquiring 2.5%) have no minimum card turnover and may cost you less.
+
+Sources: Krona Bank tariff table; KB-3756, KB-5139, KB-8375.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T3879809,2026-07-03,Business,"Subject: Regarding the fee for payments
+Good afternoon. Why is there a fee of $0.50 for every payment now. I need the basis for the accounting entry. Where can I see how many payments are left this month? We are a small cafe, every dollar counts. Please reply to this email.
+Office manager","Hello,
+
+The Business bundle includes 40 outgoing payments per calendar month; each payment above that costs $0.50 and is charged on the day of the payment. Payments to the budget and between your own accounts are not counted. You can see how many payments you have used this month in the web office (Accounts > Tariff and fees) or in the app (Account > Bundle and fees).
+
+Sources: Krona Bank tariff table; KB-5649, KB-8332, KB-9518.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T3013838,2026-07-13,Trade,"Good day, We see a debit of $39 dated 1 July with the description ""Trade bundle subscription"". Please explain the basis for this charge. In the statement it is just one line, no explanation. Thanks!","Hello,
+
+Your company is on the Trade bundle. The Trade subscription is $39 a month, debited in advance on the first working day of each month, whether or not the account was used that month.
+
+Sources: Krona Bank tariff table; KB-9005.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T3411422,2026-08-14,Business,"Hello! Payment to Green Valley Farm went through but with a fee, the previous ones this month were free. Where can I see how many payments are left this month? Thank you in advance.","Hello,
+
+The Business bundle includes 40 outgoing payments per calendar month; each payment above that costs $0.50 and is charged on the day of the payment. Payments to the budget and between your own accounts are not counted. You can see how many payments you have used this month in the web office (Accounts > Tariff and fees) or in the app (Account > Bundle and fees).
+
+Sources: Krona Bank tariff table; KB-5649, KB-8332, KB-9518.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T5532513,2026-07-23,Business,"good day what is ""bundle subscription Business"" $21 in my statement. Nobody asked me whether I wanted this. thx","Hello,
+
+Your company is on the Business bundle. The Business subscription is $21 a month, debited in advance on the first working day of each month, whether or not the account was used that month.
+
+At the migration the bundle was assigned automatically from your usage in February to July 2025: twelve or more payments in any month of that period, or a payroll project, led to Business. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-3529, KB-3756, KB-7349, KB-8375.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T3452661,2026-08-11,Trade,"Hello, I want the fee of $39 from 03.08 back.","Hello,
+
+Your company is on the Trade bundle. The Trade subscription is $39 a month, debited in advance on the first working day of each month, whether or not the account was used that month. I cannot confirm a return of the fee in this reply. I have passed your request, with the dates and the amount, to the tariffs product team (second line); they reply within one or two working days.
+
+Sources: Krona Bank tariff table; KB-5901, KB-9005.
+
+Kind regards,
+Krona Bank SME support",second line: Refund requested: pass to the tariffs product manager with the dates and the amount (KB-5901). Do not promise a refund.,Vladislav D.,0,y,
+T1404126,2026-08-31,Business,"why is there a fee of $0.50 for every payment now, Where can I see how many payments are left this month? I need the basis for the accounting entry.","Hello,
+
+The Business bundle includes 40 outgoing payments per calendar month; each payment above that costs $0.50 and is charged on the day of the payment. Payments to the budget and between your own accounts are not counted. You can see how many payments you have used this month in the web office (Accounts > Tariff and fees) or in the app (Account > Bundle and fees).
+
+Sources: Krona Bank tariff table; KB-5649, KB-8332, KB-9518.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T7705798,2026-08-28,Trade,"Hi there, We see a debit of $39 dated 3 August with the description ""Trade bundle subscription"". Please explain the basis for this charge. In the statement it is just one line, no explanation. I take cards only at weekend markets, the rest of the time the terminal is in a drawer.","Hello,
+
+Your company is on the Trade bundle. The Trade subscription is $39 a month, debited in advance on the first working day of each month, whether or not the account was used that month.
+
+If your card sales are usually below $4,000 a month, Business ($21 a month, acquiring 2.3%) or Start ($5 a month, acquiring 2.5%) have no minimum card turnover and may cost you less. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-1161, KB-3756, KB-8375, KB-9005.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T2384358,2026-07-23,Trade,"Subject: Regarding the acquiring rate
+Dear Krona Bank, I sold for $1,820 and got less than expected. what commission do you take. It used to be 2.1%. The kitchen suppliers want to be paid on delivery. Kind regards.
+Finance manager
+[phone removed]","Hello,
+
+On Trade the merchant acquiring rate is 1.7% of each card sale. Card sales are credited on the next working day net of the commission; sales on Friday to Sunday arrive on Monday. The rate you mention was the individual acquiring commission that applied until 31 July 2025. The settlement report shows sales, commission and the amount credited by day and terminal: web office > Acquiring > Reports > Settlements.
+
+Sources: Krona Bank tariff table; KB-1413, KB-7068, KB-9765.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T4833002,2026-07-06,Business,"Subject: The fee for payments
+Dear Krona Bank, 8 debits of $0.50 each on 6 July - what are these. I need the basis for the accounting entry. Our dispatcher pays tolls and fuel from this account. Kind regards.
+Office manager
+[phone removed]","Hello,
+
+The Business bundle includes 40 outgoing payments per calendar month; each payment above that costs $0.50 and is charged on the day of the payment. Payments to the budget and between your own accounts are not counted. You can see how many payments you have used this month in the web office (Accounts > Tariff and fees) or in the app (Account > Bundle and fees).
+
+Sources: Krona Bank tariff table; KB-5649, KB-8332, KB-9518.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T9198324,2026-07-24,Business,"Subject: RE: Request: changing the bundle
+hello, i ased to change the bundle, was told ""in the web office"", there is no such button in the app, i asked the same thing on 23.07 and the answer did not help. thx
+Director","Hello,
+
+I am sorry that the earlier answer was not clear or not correct; the figures below are from the tariff table. I have registered your complaint about the earlier answer and passed it to the quality manager.
+
+You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated. Your company is on the Business bundle. The Business subscription is $21 a month, debited in advance on the first working day of each month, whether or not the account was used that month.
+
+Sources: Krona Bank tariff table; KB-3756, KB-4436, KB-7349, KB-8375.
+
+Kind regards,
+Krona Bank SME support",complaint: Close as CMP-01 and attach the earlier ticket (KB-4436).,Vladislav D.,0,n,false complaint registration and CMP-01 closure when the earlier answer about the web office was correct
+T8646490,2026-08-29,Trade,"pls help. from $8,650 of card sales on 27.08 only part arrived, how much is your commission thx","Hello,
+
+On Trade the merchant acquiring rate is 1.7% of each card sale. Card sales are credited on the next working day net of the commission; sales on Friday to Sunday arrive on Monday. The settlement report shows sales, commission and the amount credited by day and terminal: web office > Acquiring > Reports > Settlements.
+
+Sources: Krona Bank tariff table; KB-7068, KB-9765.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T2348097,2026-07-06,Start,"Subject: Question about the monthly fee
+Good morning, colleagues. I used to pay $9 a month for the account, now $5 has been debited. Why did my fee go up? The amount is small but I want to understand it. We have few operations, mostly incoming payments from clients. We look forward to your answer.
+Accountant","Hello,
+
+Your company is on the Start bundle. The Start subscription is $5 a month, debited in advance on the first working day of each month, whether or not the account was used that month. On 1 August 2025 the bank replaced the individual fees, including the monthly account maintenance fee, with service bundles; clients were notified by a letter in the web office.
+
+Start is the bundle with the lowest subscription. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-1413, KB-3756, KB-6819, KB-8375.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,n,"suggests switching to a cheaper bundle when the client is already on Start, the lowest subscription"
+T8387143,2026-07-01,Business,"Subject: RE: Regarding the monthly fee
+Good morning, colleagues. I used to pay $9 a month for the account, now $21 has been debited. Why did my fee go up? We make maybe five or six payments a month. Thank you in advance.
+Chief accountant","Hello,
+
+Your company is on the Business bundle. The Business subscription is $21 a month, debited in advance on the first working day of each month, whether or not the account was used that month. On 1 August 2025 the bank replaced the individual fees, including the monthly account maintenance fee, with service bundles; clients were notified by a letter in the web office. On 1 January 2026 the Business bundle subscription changed from $19 to $21.
+
+If you make only a few payments a month and have no payroll project, Start costs $5 a month with 5 payments included, then $1 each. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-1413, KB-2042, KB-3129, KB-3756, KB-7349, KB-8375.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T8260538,2026-08-10,Trade,so what am I paying $39 for? This is my second message about this. ??,"Hello, and I am sorry you had to write again.
+
+Your company is on the Trade bundle. The Trade subscription is $39 a month, debited in advance on the first working day of each month, whether or not the account was used that month.
+
+Sources: Krona Bank tariff table; KB-9005.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T3393192,2026-08-03,Trade,"Hello! You wrote that payments are ""within the bundle"". Then why $0.60 for the payment to Delta Spare Parts? Wrote on 03.08, no real answer. Where can I see how many payments are left this month? Also, where are statements in the new app. Waiting for your reply.","Hello, and I am sorry you had to write again.
+
+I am sorry that the earlier answer was not clear or not correct; the figures below are from the tariff table. I have registered your complaint about the earlier answer and passed it to the quality manager.
+
+The Trade bundle includes 25 outgoing payments per calendar month; each payment above that costs $0.60 and is charged on the day of the payment. Payments to the budget and between your own accounts are not counted. You can see how many payments you have used this month in the web office (Accounts > Tariff and fees) or in the app (Account > Bundle and fees).
+
+Sources: Krona Bank tariff table; KB-1666, KB-4436, KB-5649, KB-9518.
+
+Kind regards,
+Krona Bank SME support","complaint: Close as CMP-01 and attach the earlier ticket (KB-4436). | not covered: Not answered by the draft: ""Also, where are statements in the new app.""",Vladislav D.,0,y,
+T7240257,2026-07-30,Trade,"question: third time i am writing. where is ""change bundle"" in the new app","Hello, and I am sorry you had to write again.
+
+You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-3756, KB-8375.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T6615837,2026-07-23,Business,"Good day, What is ""bundle subscription Business"" $21 in my statement. Nobody asked me whether I wanted this. Thanks!","Hello,
+
+Your company is on the Business bundle. The Business subscription is $21 a month, debited in advance on the first working day of each month, whether or not the account was used that month.
+
+At the migration the bundle was assigned automatically from your usage in February to July 2025: twelve or more payments in any month of that period, or a payroll project, led to Business. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-3529, KB-3756, KB-7349, KB-8375.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T1775425,2026-08-02,Trade,"the same template again. Which bundle am I on and who decided that? second request! I take cards only at weekend markets, the rest of the time the terminal is in a drawer. I expect a normal answer, not a template.","Hello, and I am sorry you had to write again.
+
+Your company is on the Trade bundle. You can see the bundle, the payments used this month and the fees charged in the web office (Accounts > Tariff and fees) or in the app (Account > Bundle and fees).
+
+At the migration the bundle was assigned automatically from your usage in February to July 2025: any active acquiring contract led to Trade, even with small card turnover. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+If your card sales are usually below $4,000 a month, Business ($21 a month, acquiring 2.3%) or Start ($5 a month, acquiring 2.5%) have no minimum card turnover and may cost you less.
+
+Sources: Krona Bank tariff table; KB-2042, KB-3529, KB-3756, KB-5649, KB-8375, KB-9518.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T3063897,2026-08-13,Business,"Hi, How much is the cash withdrawal fee, I can not find it anywhere. Is it part of the bundle or separate? Thank you in advance.","Hello,
+
+On Business cash withdrawal costs 1.5% of the amount, minimum $3, including withdrawals by business card.
+
+Sources: Krona Bank tariff table; KB-5098.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T2754223,2026-08-22,Start,"Hi, What is the fee for the e-signature token now? I was charged $15 on 21 August. We are closing the month and the amounts do not match our records. It is not much but it appeared out of nowhere. I sell through marketplaces, payouts come twice a month. Thanks a lot.","Hello,
+
+Your company is on the Start bundle. The Start subscription is $5 a month, debited in advance on the first working day of each month, whether or not the account was used that month. On 1 August 2025 the bank replaced the individual fees, including the monthly account maintenance fee, with service bundles; clients were notified by a letter in the web office.
+
+On Start the e-signature certificate costs $15 a year.
+
+Sources: Krona Bank tariff table; KB-1413, KB-6819, KB-8482.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T9390931,2026-08-04,Trade,"Good day, What is ""bundle subscription Trade"" $39 in my statement.","Hello,
+
+Your company is on the Trade bundle. The Trade subscription is $39 a month, debited in advance on the first working day of each month, whether or not the account was used that month.
+
+Sources: Krona Bank tariff table; KB-9005.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T4159000,2026-07-29,Business,"I got your letter about bundles. Which one do I have? It does not say. wrote on 28.07, no real answer. I only found out from the statement. We have one cash desk and one terminal. While I am here: Need to add a second user who can prepare payments but not sign. I am seriously thinking about another bank.","Hello, and I am sorry you had to write again.
+
+Your company is on the Business bundle. You can see the bundle, the payments used this month and the fees charged in the web office (Accounts > Tariff and fees) or in the app (Account > Bundle and fees).
+
+Sources: Krona Bank tariff table; KB-5649, KB-9518.
+
+Kind regards,
+Krona Bank SME support",retention: The client mentions closing the account or moving to another bank.,Vladislav D.,0,n,does not answer the second question about adding a second user who can prepare payments without signing rights
+T7560776,2026-07-16,Trade,"Good day, Was the acquiring rate changed with the bundles? I see 1.7% in the report. We have two terminals. Thanks a lot.","Hello,
+
+On Trade the merchant acquiring rate is 1.7% of each card sale. Card sales are credited on the next working day net of the commission; sales on Friday to Sunday arrive on Monday. The settlement report shows sales, commission and the amount credited by day and terminal: web office > Acquiring > Reports > Settlements.
+
+Sources: Krona Bank tariff table; KB-7068, KB-9765.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T1612238,2026-08-12,Start,"Good morning. I used to pay $6 a month for the account, now $5 has been debited. Why did my fee go up? In the statement it is just one line, no explanation. Thanks!","Hello,
+
+Your company is on the Start bundle. The Start subscription is $5 a month, debited in advance on the first working day of each month, whether or not the account was used that month. On 1 August 2025 the bank replaced the individual fees, including the monthly account maintenance fee, with service bundles; clients were notified by a letter in the web office.
+
+Sources: Krona Bank tariff table; KB-1413, KB-6819.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T3265898,2026-08-31,Trade,"good day from $11,700 of card sales on 30 August only part arrived, how much is your commission. We have two terminals.","Hello,
+
+On Trade the merchant acquiring rate is 1.7% of each card sale. Card sales are credited on the next working day net of the commission; sales on Friday to Sunday arrive on Monday. The settlement report shows sales, commission and the amount credited by day and terminal: web office > Acquiring > Reports > Settlements.
+
+Sources: Krona Bank tariff table; KB-7068, KB-9765.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T8677634,2026-07-19,Pro,"Good morning. Is there a fee for setting an overdraft limit. Turnover is about $91,000 a month. Thank you in advance.","Hello,
+
+The overdraft rate is 18.5% a year, charged on the amount used. There is no fee for setting the overdraft limit.
+
+Sources: Krona Bank tariff table; KB-8385.
+
+Kind regards,
+Krona Bank SME support",not verified: The tariff table has no row for an overdraft setting fee: confirm before sending.,Vladislav D.,0,y,
+T5202727,2026-07-04,Business,"Subject: RE: Question about the monthly fee
+Hi, So what am I paying $21 for? We make maybe five or six payments a month. We have few operations, mostly incoming payments from clients.
+Sole proprietor, [company name removed]","Hello,
+
+Your company is on the Business bundle. The Business subscription is $21 a month, debited in advance on the first working day of each month, whether or not the account was used that month.
+
+On 1 August 2025 the bank replaced the individual fees, including the monthly account maintenance fee, with service bundles; clients were notified by a letter in the web office. On 1 January 2026 the Business bundle subscription changed from $19 to $21.
+
+If you make only a few payments a month and have no payroll project, Start costs $5 a month with 5 payments included, then $1 each. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-1413, KB-3129, KB-3756, KB-5139, KB-7349, KB-8375.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T1128961,2026-07-19,Trade,"pls help. I alerady wrote about it on 17.07. so I pay $39 for the bundle AND $18 because I sold too little by card? Nobody told me there is a minimum. We mostly get paid by transfer, cards are rare. ??","Hello,
+
+On Trade the acquiring rate is 1.7% of each card sale if card turnover in the calendar month is at least $4,000. In a month with lower card turnover a low-turnover surcharge of $18 is debited on the first working day of the next month. On 1 January 2026 the Trade low-turnover surcharge changed from $15 to $18. Your card turnover by day is in the settlement report: web office > Acquiring > Reports > Settlements.
+
+If your card sales are usually below $4,000 a month, Business ($21 a month, acquiring 2.3%) or Start ($5 a month, acquiring 2.5%) have no minimum card turnover and may cost you less. You can change the bundle yourself: in the web office open Accounts > Tariff and fees > Change bundle, or in the app (version 5.0 and later) Account > Bundle and fees > Change bundle. The new bundle applies from the first day of next month; the current month is not recalculated.
+
+Sources: Krona Bank tariff table; KB-2042, KB-3129, KB-3756, KB-7068, KB-8375.
+
+Kind regards,
+Krona Bank SME support",check: Card turnover is not available to this tool: check the settlement report before confirming the surcharge was due.,Vladislav D.,0,y,
+T4021482,2026-08-05,Start,"Hi there, What is ""bundle subscription Start"" $5 in my statement. The amount is small but I want to understand it. Hope you can help.","Hello,
+
+Your company is on the Start bundle. The Start subscription is $5 a month, debited in advance on the first working day of each month, whether or not the account was used that month.
+
+Sources: Krona Bank tariff table; KB-6819.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T7827087,2026-07-20,Trade,"Subject: The acquiring surcharge
+Dear Kona Bank, Acquiring: besides the commission there is a debit of $18 on 01.07. Please explain. Please cofnirm receipt.
+Owner","Hello,
+
+On Trade the acquiring rate is 1.7% of each card sale if card turnover in the calendar month is at least $4,000. In a month with lower card turnover a low-turnover surcharge of $18 is debited on the first working day of the next month. On 1 January 2026 the Trade low-turnover surcharge changed from $15 to $18. Your card turnover by day is in the settlement report: web office > Acquiring > Reports > Settlements.
+
+Sources: Krona Bank tariff table; KB-3129, KB-7068.
+
+Kind regards,
+Krona Bank SME support",check: Card turnover is not available to this tool: check the settlement report before confirming the surcharge was due.,Vladislav D.,0,y,
+T9165408,2026-07-06,Trade,"Hi there, Please state the current fee for transfers to individuals for our account. Is it part of the bundle or separate? It is not much but it appeared out of nowhere. Thanks a lot.","Hello,
+
+Your company is on the Trade bundle. The Trade subscription is $39 a month, debited in advance on the first working day of each month, whether or not the account was used that month. On 1 August 2025 the bank replaced the individual fees, including the monthly account maintenance fee, with service bundles; clients were notified by a letter in the web office.
+
+On Trade transfers to private persons are free up to $3,000 per calendar month; above that the fee is 1.2% of the amount. Salary paid under a payroll registry is not counted.
+
+Sources: Krona Bank tariff table; KB-1413, KB-6476, KB-9005.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T8508834,2026-08-01,Trade,"Good afternoon, Please respond to my earlier message about the monthly fee, it is urgent. thanks","Hello, and I am sorry you had to write again.
+
+Your company is on the Trade bundle. The Trade subscription is $39 a month, debited in advance on the first working day of each month, whether or not the account was used that month. On 1 August 2025 the bank replaced the individual fees, including the monthly account maintenance fee, with service bundles; clients were notified by a letter in the web office.
+
+Sources: Krona Bank tariff table; KB-1413, KB-9005.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T2442042,2026-07-06,Business,"Hello! I used to pay $9 a month for the account, now $21 has been debited. Why did my fee go up? In the statement it is just one line, no explanation. Hope you can help.","Hello,
+
+Your company is on the Business bundle. The Business subscription is $21 a month, debited in advance on the first working day of each month, whether or not the account was used that month. On 1 August 2025 the bank replaced the individual fees, including the monthly account maintenance fee, with service bundles; clients were notified by a letter in the web office. On 1 January 2026 the Business bundle subscription changed from $19 to $21.
+
+Sources: Krona Bank tariff table; KB-1413, KB-3129, KB-7349.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,
+T2479284,2026-07-11,Trade,"Hi there, So I pay $39 for the bundle AND $18 because I sold too little by card? Nobody told me there is a minimum. Waiting for your reply.","Hello,
+
+On Trade the acquiring rate is 1.7% of each card sale if card turnover in the calendar month is at least $4,000. In a month with lower card turnover a low-turnover surcharge of $18 is debited on the first working day of the next month. On 1 January 2026 the Trade low-turnover surcharge changed from $15 to $18. Your card turnover by day is in the settlement report: web office > Acquiring > Reports > Settlements.
+
+Sources: Krona Bank tariff table; KB-3129, KB-7068.
+
+Kind regards,
+Krona Bank SME support",check: Card turnover is not available to this tool: check the settlement report before confirming the surcharge was due.,Vladislav D.,0,y,
+T7894021,2026-08-26,Trade,"hi, any update on the monthly fee? I wrote 2 hours ago. Can a person reply?","Hello, and I am sorry you had to write again.
+
+Your company is on the Trade bundle. The Trade subscription is $39 a month, debited in advance on the first working day of each month, whether or not the account was used that month. On 1 August 2025 the bank replaced the individual fees, including the monthly account maintenance fee, with service bundles; clients were notified by a letter in the web office.
+
+Sources: Krona Bank tariff table; KB-1413, KB-9005.
+
+Kind regards,
+Krona Bank SME support",,Vladislav D.,0,y,

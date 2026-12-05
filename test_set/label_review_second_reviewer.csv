@@ -1,0 +1,47 @@
+ticket_id,part,bundle_on_date,client_message,fee_question,asks,second_line,other_question,reviewer,agree_y_n,corrected_fee_question,corrected_asks,corrected_second_line,corrected_other_question,comment
+T2076843,A,Trade,"Subject: The monthly fee
+Hi, There were almost no operations last month and you still took $39. Before, a quiet month cost nothing. In the statement it is just one line, no explanation.",1,subscription;fee_rise,0,0,Vladislav T.,y,,,,,
+T9390931,A,Trade,"Good day, What is ""bundle subscription Trade"" $39 in my statement.",1,subscription,0,0,Vladislav T.,y,,,,,
+T1210128,A,Business,"Subject: RE: my bundle
+Hello. I read the table. I still can not tell which column is mine. I got a template last time. I only found out from the statement. The director asks me and I have nothing to tell him. Please confirm receipt.
+Chief accountant",1,which_bundle,0,0,Vladislav T.,y,,,,,
+T8478422,A,Trade,Hello! How was the bundle chosen for our company? We did not sign anything. Thank you in advance.,1,why_bundle,0,0,Vladislav T.,y,,,,,
+T8906485,A,Trade,"Subject: The acquiring rate
+To the support service. I sold for $1,530 and got less than expected. what commission do you take. Kind regards.
+Founder, [company name removed]",1,acq_rate,0,0,Vladislav T.,y,,,,,
+T8156609,A,Trade,"Excuse me, 3 hours and no answer about the acquiring surcharge. It is urgent.",1,surcharge,0,0,Vladislav T.,y,,,,,
+T2377253,A,Trade,"payment to Green Valley Farm went through but with a fee, the prveious ones this month were free, I did not know there was a limit on the number of payments.",1,payments,0,0,Vladislav T.,y,,,,,
+T7894021,A,Trade,"hi, any update on the monthly fee? I wrote 2 hours ago. Can a person reply?",1,subscription,0,0,Vladislav T.,y,,,,,
+T1426534,A,Trade,"Subject: RE: the acquiring rate
+To the support service. Please confirm the current acquiring commission for our terminals. Writing again because nothing changed. We have two terminals. Please reply to this email.
+Finance manager",1,acq_rate,0,0,Vladislav T.,y,,,,,
+T5226938,A,Business,"Hello, How much is the cash deposit fee, I can not find it anywhere. Is it part of the bundle or separate? It is not much but it appeared out of nowhere. We make furniture to order, payments are large but rare. Thanks a lot.",1,cashin,0,0,Vladislav T.,y,,,,,
+T3977098,A,Trade,"Subject: RE: Regarding the acquiring surcharge
+Again: so I pay $39 for the bundle AND $18 because I sold too little by card? I already wrote about it on 25 July. Answer the question, please.",1,surcharge,0,0,Vladislav T.,y,,,,,
+T7724426,A,Start,"Hello, How much is the cash withdrawal fee, I can not find it anywhere. It is not much but it appeared out of nowhere.",1,cashout,0,0,Vladislav T.,y,,,,,
+T9447920,A,Business,"Subject: Request: the monthly fee
+Good morning, colleagues. We see a debit of $21 dated 3 August with the description ""Business bundle subscription"". Please explain the basis for this charge. The amount is small but I want to understand it. Please reply to this email.
+Chief accountant",1,subscription,0,0,Vladislav T.,y,,,,,
+T4613689,A,Business,"Hello, How was the bundle chosen for our company? We did not sign anything. In the app I can not find where it is written. Thanks a lot.",1,why_bundle,0,0,Vladislav T.,y,,,,,
+T4021482,A,Start,"Hi there, What is ""bundle subscription Start"" $5 in my statement. The amount is small but I want to understand it. Hope you can help.",1,subscription,0,0,Vladislav T.,y,,,,,
+T4311093,A,Start,"hey, what is ""bundle subscription Start"" $5 in my statement",1,subscription,0,0,Vladislav T.,y,,,,,
+T9718152,A,Trade,"I used to pay $6 a month for the account, now $39 has been debited. Why did my fee go up? Your colleague answered on 28 August, but it did not answer my question. Nobody asked me whether I wanted this. I expect a normal answer, not a template.",1,subscription;fee_rise;why_bundle,0,0,Vladislav T.,y,,,,,
+T5840502,A,Trade,pls help. I was charged $5 - fee for certificates. Is that correct? It is not much but it appeared out of nowhere. thx,1,cert,0,0,Vladislav T.,y,,,,,
+T3255490,A,Trade,"Subject: RE: Request: the acquiring surcharge
+Dear Krona Bank, I got a template last time. So I pay $39 for the bundle AND $18 because I sold too little by card? Nobody told me there is a minimum. The terminal is for the summer season only. We look forward to your answer.
+Accountant",1,surcharge,0,0,Vladislav T.,y,,,,,
+T9846802,A,Trade,"Again: so what am I paying $39 for? In the statement it is just one line, no explanation. This is unacceptable.",1,subscription,0,0,Vladislav T.,y,,,,,
+T1905330,A,Start,"Subject: RE: Question about my bundle
+i read the table. i still can not tell which column is mine
+Owner",1,which_bundle,0,0,Vladislav T.,y,,,,,
+T8677634,A,Pro,"Good morning. Is there a fee for setting an overdraft limit. Turnover is about $91,000 a month. Thank you in advance.",1,overdraft,0,0,Vladislav T.,y,,,,,
+T5094731,A,Trade,"Again: This is my second message about this. so I pay $39 for the bundle AND $18 because I sold too little by card? One more thing: how to export the statement for the first half of the year for the accounting software. Answer the question, please.",1,surcharge,0,1,Vladislav T.,y,,,,,
+T2348097,A,Start,"Subject: Question about the monthly fee
+Good morning, colleagues. I used to pay $9 a month for the account, now $5 has been debited. Why did my fee go up? The amount is small but I want to understand it. We have few operations, mostly incoming payments from clients. We look forward to your answer.
+Accountant",1,subscription;fee_rise,0,0,Vladislav T.,n,1,subscription,0,0,"pay decreased from 9$ to 5$, no increase happened"
+T3330257,B,Business,"Hi there, The supplier is asking where the payment is. $3,330, 15 July, Polar Coffee Roasters. I can send the payment order if needed. Waiting for your reply.",0,,0,0,Vladislav T.,y,,,,,
+T4637242,B,Pro,Once more. I read the table. I still can not tell which column is mine. In the app I can not find where it is written. I only found out from the statement. How many times do I have to ask?,1,which_bundle,0,0,Vladislav T.,y,,,,,
+T8158014,B,Trade,"Listen, can the acquiring rate be lowered, competitors offer less. I already worte about it on 21.08. We have two terminals. I need a human, not a macro.",1,acq_rate,1,0,Vladislav T.,y,,,,,
+T4325784,B,Business,"I uploaded the contract and the invoice on 27.07. The payment of $9,030 is still held. Where do I upload the documents? Answer the question, please.",0,,0,0,Vladislav T.,y,,,,,
+T6674720,B,Start,"question: payment of $730 to atlas glass works - no history in the new app, was it sent or not pls answer",0,,0,0,Vladislav T.,y,,,,,
+T3887899,B,Trade,"pls help. $420 was taken back from my account, ""disputed operation"". what is this, We have the receipt and the delivery note. pls answer",0,,0,0,Vladislav T.,y,,,,,

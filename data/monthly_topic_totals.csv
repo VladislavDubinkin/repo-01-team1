@@ -1,0 +1,169 @@
+month,category,tickets
+2024-09,Tariffs and fees,3406
+2024-09,Payment status,3711
+2024-09,App and login,2241
+2024-09,Acquiring,3055
+2024-09,Documents and certificates,2974
+2024-09,Credit,2369
+2024-09,Other,6065
+2024-10,Tariffs and fees,3468
+2024-10,Payment status,3838
+2024-10,App and login,2351
+2024-10,Acquiring,3303
+2024-10,Documents and certificates,3082
+2024-10,Credit,1915
+2024-10,Other,5733
+2024-11,Tariffs and fees,3294
+2024-11,Payment status,4380
+2024-11,App and login,2167
+2024-11,Acquiring,2971
+2024-11,Documents and certificates,2783
+2024-11,Credit,2380
+2024-11,Other,5612
+2024-12,Tariffs and fees,3353
+2024-12,Payment status,3593
+2024-12,App and login,1953
+2024-12,Acquiring,2901
+2024-12,Documents and certificates,3179
+2024-12,Credit,1979
+2024-12,Other,5416
+2025-01,Tariffs and fees,3414
+2025-01,Payment status,4006
+2025-01,App and login,2151
+2025-01,Acquiring,2973
+2025-01,Documents and certificates,2852
+2025-01,Credit,2191
+2025-01,Other,5597
+2025-02,Tariffs and fees,3510
+2025-02,Payment status,3990
+2025-02,App and login,1961
+2025-02,Acquiring,3218
+2025-02,Documents and certificates,3149
+2025-02,Credit,2137
+2025-02,Other,6042
+2025-03,Tariffs and fees,3514
+2025-03,Payment status,4177
+2025-03,App and login,2002
+2025-03,Acquiring,3375
+2025-03,Documents and certificates,2939
+2025-03,Credit,2200
+2025-03,Other,5861
+2025-04,Tariffs and fees,3468
+2025-04,Payment status,4353
+2025-04,App and login,2462
+2025-04,Acquiring,3231
+2025-04,Documents and certificates,3021
+2025-04,Credit,2317
+2025-04,Other,5890
+2025-05,Tariffs and fees,3399
+2025-05,Payment status,4077
+2025-05,App and login,2354
+2025-05,Acquiring,3671
+2025-05,Documents and certificates,3476
+2025-05,Credit,2343
+2025-05,Other,5931
+2025-06,Tariffs and fees,3719
+2025-06,Payment status,4685
+2025-06,App and login,2255
+2025-06,Acquiring,3677
+2025-06,Documents and certificates,3746
+2025-06,Credit,2567
+2025-06,Other,6234
+2025-07,Tariffs and fees,4477
+2025-07,Payment status,6094
+2025-07,App and login,3003
+2025-07,Acquiring,3630
+2025-07,Documents and certificates,3645
+2025-07,Credit,2718
+2025-07,Other,4735
+2025-08,Tariffs and fees,6916
+2025-08,Payment status,6209
+2025-08,App and login,3263
+2025-08,Acquiring,3940
+2025-08,Documents and certificates,4161
+2025-08,Credit,2807
+2025-08,Other,5265
+2025-09,Tariffs and fees,8169
+2025-09,Payment status,6310
+2025-09,App and login,3553
+2025-09,Acquiring,3867
+2025-09,Documents and certificates,4104
+2025-09,Credit,3111
+2025-09,Other,4949
+2025-10,Tariffs and fees,8370
+2025-10,Payment status,6480
+2025-10,App and login,3538
+2025-10,Acquiring,4435
+2025-10,Documents and certificates,3686
+2025-10,Credit,3260
+2025-10,Other,5112
+2025-11,Tariffs and fees,8521
+2025-11,Payment status,6914
+2025-11,App and login,3557
+2025-11,Acquiring,4357
+2025-11,Documents and certificates,4597
+2025-11,Credit,3339
+2025-11,Other,5022
+2025-12,Tariffs and fees,9052
+2025-12,Payment status,6763
+2025-12,App and login,3713
+2025-12,Acquiring,4841
+2025-12,Documents and certificates,4252
+2025-12,Credit,3299
+2025-12,Other,5277
+2026-01,Tariffs and fees,9161
+2026-01,Payment status,6910
+2026-01,App and login,3776
+2026-01,Acquiring,4671
+2026-01,Documents and certificates,4424
+2026-01,Credit,2835
+2026-01,Other,5549
+2026-02,Tariffs and fees,8907
+2026-02,Payment status,7392
+2026-02,App and login,3626
+2026-02,Acquiring,4751
+2026-02,Documents and certificates,4623
+2026-02,Credit,3080
+2026-02,Other,5466
+2026-03,Tariffs and fees,9647
+2026-03,Payment status,7674
+2026-03,App and login,6391
+2026-03,Acquiring,4805
+2026-03,Documents and certificates,4351
+2026-03,Credit,2988
+2026-03,Other,5204
+2026-04,Tariffs and fees,9505
+2026-04,Payment status,7894
+2026-04,App and login,6339
+2026-04,Acquiring,4472
+2026-04,Documents and certificates,4494
+2026-04,Credit,3483
+2026-04,Other,5663
+2026-05,Tariffs and fees,10123
+2026-05,Payment status,7604
+2026-05,App and login,6646
+2026-05,Acquiring,4771
+2026-05,Documents and certificates,4725
+2026-05,Credit,2995
+2026-05,Other,5805
+2026-06,Tariffs and fees,10194
+2026-06,Payment status,8635
+2026-06,App and login,5602
+2026-06,Acquiring,5023
+2026-06,Documents and certificates,4616
+2026-06,Credit,3308
+2026-06,Other,5792
+2026-07,Tariffs and fees,10507
+2026-07,Payment status,8149
+2026-07,App and login,5781
+2026-07,Acquiring,5688
+2026-07,Documents and certificates,5337
+2026-07,Credit,3212
+2026-07,Other,6418
+2026-08,Tariffs and fees,10919
+2026-08,Payment status,8768
+2026-08,App and login,6293
+2026-08,Acquiring,5511
+2026-08,Documents and certificates,5393
+2026-08,Credit,3695
+2026-08,Other,6814

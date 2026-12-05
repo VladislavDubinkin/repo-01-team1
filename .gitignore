@@ -1,0 +1,13 @@
+.env
+*.env
+*.key
+*.pem
+secrets*
+__pycache__/
+*.pyc
+.DS_Store
+results/demo_log.csv
+.venv/
+venv/
+.idea/
+.vscode/

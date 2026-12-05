@@ -1,0 +1,5 @@
+* text=auto
+*.csv -text
+*.jsonl -text
+*.gz binary
+*.xlsx binary

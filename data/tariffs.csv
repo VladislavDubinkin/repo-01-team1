@@ -1,0 +1,124 @@
+tariff,fee_item,description,value,unit,valid_from,valid_to
+Individual fees (companies),maint,account maintenance fee,9.0,$ per month; not charged for a month without operations,2024-02-01,2025-07-31
+Individual fees (companies),epay,electronic payment order,0.4,$ per order,2024-02-01,2025-07-31
+Individual fees (companies),ppay,payment order on paper,4.0,$ per order,2024-02-01,2025-07-31
+Individual fees (companies),indiv_free,transfers to individuals: free limit,3000.0,$ per calendar month,2024-02-01,2025-07-31
+Individual fees (companies),indiv_pct,transfers to individuals above the free limit,1.0,% of the amount,2024-02-01,2025-07-31
+Individual fees (companies),cashout,cash withdrawal,1.2,"% of the amount, minimum $3",2024-02-01,2025-07-31
+Individual fees (companies),cashin,cash deposit,0.15,% of the amount,2024-02-01,2025-07-31
+Individual fees (companies),sms,SMS notifications,2.0,$ per month per phone number,2024-02-01,2025-07-31
+Individual fees (companies),cert,certificate / reference letter,5.0,$ per document,2024-02-01,2025-07-31
+Individual fees (companies),acq,merchant acquiring rate,2.1,% of each card sale,2024-02-01,2025-07-31
+Individual fees (companies),term,payment terminal rent,12.0,$ per month per terminal,2024-02-01,2025-07-31
+Individual fees (companies),payroll,payroll registry commission,0.3,% of the registry amount,2024-02-01,2025-07-31
+Individual fees (companies),token,e-signature certificate,15.0,$ per year; 0 = included,2024-02-01,2025-07-31
+Individual fees (companies),card,business card service,3.0,$ per month per card; 0 = included,2024-02-01,2025-07-31
+Individual fees (sole proprietors),maint,account maintenance fee,6.0,$ per month; not charged for a month without operations,2024-02-01,2025-07-31
+Individual fees (sole proprietors),epay,electronic payment order,0.3,$ per order,2024-02-01,2025-07-31
+Individual fees (sole proprietors),ppay,payment order on paper,4.0,$ per order,2024-02-01,2025-07-31
+Individual fees (sole proprietors),indiv_free,transfers to individuals: free limit,5000.0,$ per calendar month,2024-02-01,2025-07-31
+Individual fees (sole proprietors),indiv_pct,transfers to individuals above the free limit,1.0,% of the amount,2024-02-01,2025-07-31
+Individual fees (sole proprietors),cashout,cash withdrawal,1.0,"% of the amount, minimum $3",2024-02-01,2025-07-31
+Individual fees (sole proprietors),cashin,cash deposit,0.15,% of the amount,2024-02-01,2025-07-31
+Individual fees (sole proprietors),sms,SMS notifications,2.0,$ per month per phone number,2024-02-01,2025-07-31
+Individual fees (sole proprietors),cert,certificate / reference letter,5.0,$ per document,2024-02-01,2025-07-31
+Individual fees (sole proprietors),acq,merchant acquiring rate,2.1,% of each card sale,2024-02-01,2025-07-31
+Individual fees (sole proprietors),term,payment terminal rent,12.0,$ per month per terminal,2024-02-01,2025-07-31
+Individual fees (sole proprietors),payroll,payroll registry commission,0.3,% of the registry amount,2024-02-01,2025-07-31
+Individual fees (sole proprietors),token,e-signature certificate,15.0,$ per year; 0 = included,2024-02-01,2025-07-31
+Individual fees (sole proprietors),card,business card service,3.0,$ per month per card; 0 = included,2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),maint,account maintenance fee,7.2,$ per month; not charged for a month without operations,2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),epay,electronic payment order,0.32,$ per order,2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),ppay,payment order on paper,4.0,$ per order,2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),indiv_free,transfers to individuals: free limit,3000.0,$ per calendar month,2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),indiv_pct,transfers to individuals above the free limit,1.0,% of the amount,2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),cashout,cash withdrawal,1.2,"% of the amount, minimum $3",2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),cashin,cash deposit,0.15,% of the amount,2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),sms,SMS notifications,1.6,$ per month per phone number,2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),cert,certificate / reference letter,4.0,$ per document,2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),acq,merchant acquiring rate,2.1,% of each card sale,2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),term,payment terminal rent,9.6,$ per month per terminal,2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),payroll,payroll registry commission,0.3,% of the registry amount,2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),token,e-signature certificate,12.0,$ per year; 0 = included,2024-02-01,2025-07-31
+Individual fees (archive: accounts opened before 2023),card,business card service,2.4,$ per month per card; 0 = included,2024-02-01,2025-07-31
+Start,fee,bundle subscription,5.0,"$ per month, debited in advance on the first working day",2025-08-01,
+Start,pay_incl,outgoing payments included,5.0,payments per calendar month,2025-08-01,
+Start,pay_over,outgoing payment above the included number,0.9,$ per payment,2025-08-01,2025-12-31
+Start,pay_over,outgoing payment above the included number,1.0,$ per payment,2026-01-01,
+Start,indiv_free,transfers to individuals: free limit,1500.0,$ per calendar month,2025-08-01,
+Start,indiv_pct,transfers to individuals above the free limit,1.5,% of the amount,2025-08-01,
+Start,cashout,cash withdrawal,2.0,"% of the amount, minimum $3",2025-08-01,
+Start,cashin,cash deposit,0.3,% of the amount,2025-08-01,
+Start,cert_free,certificates included,0.0,documents per month; 99 = unlimited,2025-08-01,
+Start,cert,certificate / reference letter,8.0,$ per document,2025-08-01,
+Start,acq,merchant acquiring rate,2.5,% of each card sale,2025-08-01,
+Start,acq_min,minimum card turnover for the acquiring rate,0.0,$ per calendar month; 0 = no minimum,2025-08-01,
+Start,acq_sur,low-turnover surcharge (card turnover below the minimum),0.0,"$ per month, debited on the first working day of the next month",2025-08-01,
+Start,term_incl,payment terminals included,0.0,terminals,2025-08-01,
+Start,term,additional payment terminal,14.0,$ per month per terminal,2025-08-01,
+Start,payroll,payroll registry commission,0.4,% of the registry amount,2025-08-01,
+Start,token,e-signature certificate,15.0,$ per year; 0 = included,2025-08-01,
+Start,card,business card service,3.0,$ per month per card; 0 = included,2025-08-01,
+Start,ppay,payment order on paper,6.0,$ per order,2025-08-01,
+Start,sms,SMS and push notifications,0.0,"included, up to three phone numbers",2025-08-01,
+Business,fee,bundle subscription,19.0,"$ per month, debited in advance on the first working day",2025-08-01,2025-12-31
+Business,fee,bundle subscription,21.0,"$ per month, debited in advance on the first working day",2026-01-01,
+Business,pay_incl,outgoing payments included,40.0,payments per calendar month,2025-08-01,
+Business,pay_over,outgoing payment above the included number,0.5,$ per payment,2025-08-01,
+Business,indiv_free,transfers to individuals: free limit,5000.0,$ per calendar month,2025-08-01,
+Business,indiv_pct,transfers to individuals above the free limit,1.0,% of the amount,2025-08-01,
+Business,cashout,cash withdrawal,1.5,"% of the amount, minimum $3",2025-08-01,
+Business,cashin,cash deposit,0.2,% of the amount,2025-08-01,
+Business,cert_free,certificates included,2.0,documents per month; 99 = unlimited,2025-08-01,
+Business,cert,certificate / reference letter,5.0,$ per document,2025-08-01,
+Business,acq,merchant acquiring rate,2.3,% of each card sale,2025-08-01,
+Business,acq_min,minimum card turnover for the acquiring rate,0.0,$ per calendar month; 0 = no minimum,2025-08-01,
+Business,acq_sur,low-turnover surcharge (card turnover below the minimum),0.0,"$ per month, debited on the first working day of the next month",2025-08-01,
+Business,term_incl,payment terminals included,0.0,terminals,2025-08-01,
+Business,term,additional payment terminal,12.0,$ per month per terminal,2025-08-01,
+Business,payroll,payroll registry commission,0.2,% of the registry amount,2025-08-01,
+Business,token,e-signature certificate,0.0,$ per year; 0 = included,2025-08-01,
+Business,card,business card service,0.0,$ per month per card; 0 = included,2025-08-01,
+Business,ppay,payment order on paper,6.0,$ per order,2025-08-01,
+Business,sms,SMS and push notifications,0.0,"included, up to three phone numbers",2025-08-01,
+Trade,fee,bundle subscription,39.0,"$ per month, debited in advance on the first working day",2025-08-01,
+Trade,pay_incl,outgoing payments included,25.0,payments per calendar month,2025-08-01,
+Trade,pay_over,outgoing payment above the included number,0.6,$ per payment,2025-08-01,
+Trade,indiv_free,transfers to individuals: free limit,3000.0,$ per calendar month,2025-08-01,
+Trade,indiv_pct,transfers to individuals above the free limit,1.2,% of the amount,2025-08-01,
+Trade,cashout,cash withdrawal,1.5,"% of the amount, minimum $3",2025-08-01,
+Trade,cashin,cash deposit,0.1,% of the amount,2025-08-01,
+Trade,cert_free,certificates included,1.0,documents per month; 99 = unlimited,2025-08-01,
+Trade,cert,certificate / reference letter,5.0,$ per document,2025-08-01,
+Trade,acq,merchant acquiring rate,1.7,% of each card sale,2025-08-01,
+Trade,acq_min,minimum card turnover for the acquiring rate,4000.0,$ per calendar month; 0 = no minimum,2025-08-01,
+Trade,acq_sur,low-turnover surcharge (card turnover below the minimum),15.0,"$ per month, debited on the first working day of the next month",2025-08-01,2025-12-31
+Trade,acq_sur,low-turnover surcharge (card turnover below the minimum),18.0,"$ per month, debited on the first working day of the next month",2026-01-01,
+Trade,term_incl,payment terminals included,1.0,terminals,2025-08-01,
+Trade,term,additional payment terminal,12.0,$ per month per terminal,2025-08-01,
+Trade,payroll,payroll registry commission,0.3,% of the registry amount,2025-08-01,
+Trade,token,e-signature certificate,0.0,$ per year; 0 = included,2025-08-01,
+Trade,card,business card service,0.0,$ per month per card; 0 = included,2025-08-01,
+Trade,ppay,payment order on paper,6.0,$ per order,2025-08-01,
+Trade,sms,SMS and push notifications,0.0,"included, up to three phone numbers",2025-08-01,
+Pro,fee,bundle subscription,79.0,"$ per month, debited in advance on the first working day",2025-08-01,
+Pro,pay_incl,outgoing payments included,150.0,payments per calendar month,2025-08-01,
+Pro,pay_over,outgoing payment above the included number,0.3,$ per payment,2025-08-01,
+Pro,indiv_free,transfers to individuals: free limit,15000.0,$ per calendar month,2025-08-01,
+Pro,indiv_pct,transfers to individuals above the free limit,0.8,% of the amount,2025-08-01,
+Pro,cashout,cash withdrawal,1.0,"% of the amount, minimum $3",2025-08-01,
+Pro,cashin,cash deposit,0.0,% of the amount,2025-08-01,
+Pro,cert_free,certificates included,99.0,documents per month; 99 = unlimited,2025-08-01,
+Pro,cert,certificate / reference letter,0.0,$ per document,2025-08-01,
+Pro,acq,merchant acquiring rate,1.6,% of each card sale,2025-08-01,
+Pro,acq_min,minimum card turnover for the acquiring rate,10000.0,$ per calendar month; 0 = no minimum,2025-08-01,
+Pro,acq_sur,low-turnover surcharge (card turnover below the minimum),25.0,"$ per month, debited on the first working day of the next month",2025-08-01,
+Pro,term_incl,payment terminals included,2.0,terminals,2025-08-01,
+Pro,term,additional payment terminal,12.0,$ per month per terminal,2025-08-01,
+Pro,payroll,payroll registry commission,0.1,% of the registry amount,2025-08-01,
+Pro,token,e-signature certificate,0.0,$ per year; 0 = included,2025-08-01,
+Pro,card,business card service,0.0,$ per month per card; 0 = included,2025-08-01,
+Pro,ppay,payment order on paper,6.0,$ per order,2025-08-01,
+Pro,sms,SMS and push notifications,0.0,"included, up to three phone numbers",2025-08-01,
+Credit products,overdraft_rate,overdraft interest rate,16.5,% a year on the amount used,2023-05-01,2025-10-31
+Credit products,overdraft_rate,overdraft interest rate,18.5,% a year on the amount used,2025-11-01,

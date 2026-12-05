@@ -1,0 +1,497 @@
+ticket_id,part,bundle_on_date,client_message,fee_question,asks,second_line,other_question,reviewer,agree_y_n,corrected_fee_question,corrected_asks,corrected_second_line,corrected_other_question,comment
+T1128961,A,Trade,"pls help. I alerady wrote about it on 17.07. so I pay $39 for the bundle AND $18 because I sold too little by card? Nobody told me there is a minimum. We mostly get paid by transfer, cards are rare. ??",1,surcharge,0,0,Vladislav D.,y,,,,,
+T9724944,A,Business,"hi, 2 hours and no answer about the monthly fee.",1,subscription,0,0,Vladislav D.,y,,,,,
+T2076843,A,Trade,"Subject: The monthly fee
+Hi, There were almost no operations last month and you still took $39. Before, a quiet month cost nothing. In the statement it is just one line, no explanation.",1,subscription;fee_rise,0,0,Vladislav D.,y,,,,,
+T9726759,A,Trade,"Subject: Regarding the monthly fee
+Good afternoon. There were almost no operations last month and you still took $39. Before, a quiet month cost nothing. Please confirm receipt.
+Office manager",1,subscription;fee_rise,0,0,Vladislav D.,y,,,,,
+T2118474,A,Trade,"question: the landlord asks for a bank certificate of paid-in charter capital. where do I get one, Is it free on my bundle?",1,cert,0,0,Vladislav D.,y,,,,,
+T6992888,A,Start,"Subject: RE: the monthly fee
+Good afternoon. I asked why my fee went up and got a link to a forty-line tariff table. I still do not understand why it is $5. I asked the same thing on 28 July and the answer did not help. It is a small shop near the market. Thank you in advance.
+Sole proprietor, [company name removed]",1,subscription;fee_rise,0,0,Vladislav D.,y,,,,,
+T3096454,A,Trade,"hello, what is ""bundle subscription trade"" $39 in my statement, noody asked me whether i wanted this. pls answer",1,subscription,0,0,Vladislav D.,n,,subscription;why_bundle,,,client asks why they were put on the bundle without being asked
+T6134150,A,Start,"Subject: RE: the monthly fee
+Good afternoon. I asked why my fee went up and got a link to a forty-line tariff table. I still do not understand why it is $5. Nobody asked me whether I wanted this. The amount is small but I want to understand it. We look forward to your answer.
+Finance manager",1,subscription;fee_rise;why_bundle,0,0,Vladislav D.,y,,,,,
+T4991219,A,Business,"Good morning. We see a debit of $21 dated 01.07 with the description ""Business bundle subscription"". Please explain the basis for this charge. In the statement it is just one line, no explanation. Thanks a lot.",1,subscription,0,0,Vladislav D.,y,,,,,
+T9390931,A,Trade,"Good day, What is ""bundle subscription Trade"" $39 in my statement.",1,subscription,0,0,Vladislav D.,y,,,,,
+T4651688,A,Business,"Subject: RE: the monthly fee
+Hello. I asked why my fee went up and got a link to a forty-line tariff table. I still do not understand why it is $21. We make maybe five or six payments a month. We look forward to your answer.
+Chief accountant",1,subscription;fee_rise,0,0,Vladislav D.,y,,,,,
+T2769919,A,Trade,"the same template again. Which bundle am I on and who decided that? The amonut is small but I want to understand it. I am a sole proprietor, not a cmopany with a finnace department. How many times do I have to ask?",1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T1210128,A,Business,"Subject: RE: my bundle
+Hello. I read the table. I still can not tell which column is mine. I got a template last time. I only found out from the statement. The director asks me and I have nothing to tell him. Please confirm receipt.
+Chief accountant",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T8478422,A,Trade,Hello! How was the bundle chosen for our company? We did not sign anything. Thank you in advance.,1,why_bundle,0,0,Vladislav D.,y,,,,,
+T2530170,A,Trade,"Subject: RE: Regarding the acquiring rate
+Dear Krona Bank, I asked the same thing on 16 July and the answer did not help. I sold for $1,080 and got less than expected. what commission do you take. We have two terminals. Kind regards.
+Finance manager",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T4316566,A,Trade,"Hello, How much is the fee for certificates, I can not find it anywhere. It is not much but it appeared out of nowhere. Thank you in advance.",1,cert,0,0,Vladislav D.,y,,,,,
+T7790027,A,Business,"Excuse me, Hello, is anyone looking at my request about the monthly fee?",1,subscription,0,0,Vladislav D.,y,,,,,
+T8906485,A,Trade,"Subject: The acquiring rate
+To the support service. I sold for $1,530 and got less than expected. what commission do you take. Kind regards.
+Founder, [company name removed]",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T8156609,A,Trade,"Excuse me, 3 hours and no answer about the acquiring surcharge. It is urgent.",1,surcharge,0,0,Vladislav D.,y,,,,,
+T9418519,A,Start,Good morning. Why is there a fee of $1 for every payment now. I need the basis for the accounting entry. Clients pay us by invoice once a month. Hope you can help.,1,payments,0,0,Vladislav D.,y,,,,,
+T6914722,A,Trade,Is my message about the acquiring surcharge lost? Sent it this morning. We open at 8 and I have no time for this.,1,surcharge,0,0,Vladislav D.,y,,,,,
+T1039178,A,Pro,"Subject: Request: the new app
+Hello. The new version of the app has no ""Tariff"" section. Where do we see which bundle the company is on and what was charged now? I did it every week in the old version. We look forward to your answer.
+Finance manager
+[phone removed]",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T4635636,A,Business,"Hi there, What is ""bundle subscription Business"" $21 in my statement. Thanks a lot.",1,subscription,0,0,Vladislav D.,y,,,,,
+T2457760,A,Trade,"Hi there, How do I change the bundle to a cheaper one. Waiting for your reply.",1,switch,0,0,Vladislav D.,y,,,,,
+T6157477,A,Start,"Subject: RE: Regarding my bundle
+question: i read the table. i still can not tell which column is mine, writing again because nothing changed. i only found out from the statement.
+Director, [company name removed]",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T1944344,A,Trade,"so what am I paying $39 for? In the statement it is just one line, no explanation. Most customers pay by card now.",1,subscription,0,0,Vladislav D.,y,,,,,
+T1737316,A,Business,"hi, still waiting for a reply regarding the fee for payments. Can a person reply?",1,payments,0,0,Vladislav D.,y,,,,,
+T2225197,A,Trade,"where is ""change bundle"" in the new app ??",1,switch,0,0,Vladislav D.,y,,,,,
+T1007626,A,Business,"Excuse me, hello?? I asked about the monthly fee. ??",1,subscription,0,0,Vladislav D.,y,,,,,
+T7255731,A,Trade,why was I charged $39 on 1 July? pls answer,1,subscription,0,0,Vladislav D.,y,,,,,
+T2377253,A,Trade,"payment to Green Valley Farm went through but with a fee, the prveious ones this month were free, I did not know there was a limit on the number of payments.",1,payments,0,0,Vladislav D.,y,,,,,
+T6377306,A,Start,hi why is there a fee of $1 for every payment now,1,payments,0,0,Vladislav D.,y,,,,,
+T8135178,A,Trade,so I pay $39 for the bundle AND $18 because I sold too little by card? Nobody told me there is a minimum. The terminal is for the summer season only. How many times do I have to ask?,1,surcharge,0,0,Vladislav D.,y,,,,,
+T2541726,A,Trade,"what is ""bundle subscription Trade"" $39 in my statement ??",1,subscription,0,0,Vladislav D.,y,,,,,
+T9657780,A,Start,"urgent: the fee for certificates used to be different, i am sure. $8 on 22.07. is it part of the bundle or separate?",1,cert,0,0,Vladislav D.,y,,,,,
+T6957007,A,Business,"Subject: My bundle
+Hello. Why was our company put on the Business bundle? The director asks me and I have nothing to tell him. Please reply to this email.
+Office manager
+[phone removed]",1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T9892709,A,Start,"Hi there, Our payment orders since 18.08 each carry a commission of $1. Under which tariff item? Where can I see how many payments are left this month? Thank you in advance.",1,payments,0,0,Vladislav D.,y,,,,,
+T8449845,A,Trade,"which bundle am I on and why. I only found out from the statement. We are a small agency, five people. This is unacceptable.",1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T2384358,A,Trade,"Subject: Regarding the acquiring rate
+Dear Krona Bank, I sold for $1,820 and got less than expected. what commission do you take. It used to be 2.1%. The kitchen suppliers want to be paid on delivery. Kind regards.
+Finance manager
+[phone removed]",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T9960731,A,Trade,"Subject: Regarding the acquiring surcharge
+Dear Krona Bank, My card sales last month were about $2,100, and now an extra $18 is taken. Is it a fine? Nobody told me there is a minimum. Please reply to this email.
+Finance manager",1,surcharge,0,0,Vladislav D.,y,,,,,
+T9858108,A,Start,"urgent: how do I order a certificate of turnover for twelve months and how much is it, Is it free on my bundle? Electronic with a signature is fine.",1,cert,0,0,Vladislav D.,y,,,,,
+T4131208,A,Business,"Hi there, Payment to Vesta Textile went through but with a fee, the previous ones this month were free. We have one cash desk and one terminal. Thanks a lot.",1,payments,0,0,Vladislav D.,y,,,,,
+T9165408,A,Trade,"Hi there, Please state the current fee for transfers to individuals for our account. Is it part of the bundle or separate? It is not much but it appeared out of nowhere. Thanks a lot.",1,indiv,0,0,Vladislav D.,y,,,,,
+T1458543,A,Trade,"hi. what is ""low-turnover surcharge"" $18?? debited 01.07. the terminal is for the summer season only.",1,surcharge,0,0,Vladislav D.,y,,,,,
+T3429027,A,Trade,urgent: so what am i paying $39 for? second request! the amount is small but i want to understand it. nobody asked me whether i wanted this. pls answer,1,subscription;why_bundle,0,0,Vladislav D.,y,,,,,
+T8222194,A,Start,"Hi there, Our payment orders since 01.08 each carry a commission of $1. Under which tariff item? Waiting for your reply.",1,payments,0,0,Vladislav D.,y,,,,,
+T2717434,A,Start,"Subject: Question about the fee for payments
+To the support service. I sent a payment to Atlas Glass Works and was charged $1 on top. Payments are supposed to be included? I did not know there was a limit on the number of payments. Kind regards.
+Office manager",1,payments,0,0,Vladislav D.,y,,,,,
+T2091074,A,Business,"Subject: RE: Request: my bundle
+Good afternoon. Second request! I got your letter about bundles. Which one do I have? It does not say. In the app I can not find where it is written. Thank you in advance.
+Chief accountant
+[phone removed]",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T6257889,A,Business,"Again: is there a fee for setting an overdraft limit. Turnover is about $32,000 a month. I am seriously thinking about another bank.",1,overdraft;close_account,0,0,Vladislav D.,y,,,,,
+T7051444,A,Start,good day is there a fee for setting an overdraft limit ??,1,overdraft,0,0,Vladislav D.,y,,,,,
+T1260628,A,Business,"Subject: Question about my bundle
+Dear Krona Bank, Why was our company put on the Business bundle? I only found out from the statement. In the app I can not find where it is written. Please reply to this email.
+Accountant",1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T3555068,A,Start,"Hi, Why was I charged $5 on 1 July? The amount is small but I want to understand it. I am a sole proprietor, not a company with a finance department. Hope you can help.",1,subscription,0,0,Vladislav D.,y,,,,,
+T6110789,A,Trade,"Subject: Question about the refund of the fee
+To the support service. I did not agree to the Trade bundle. Please return $39 charged on 3 August. Otherwise we will close the account. Kind regards.
+Office manager",1,why_bundle;refund;close_account,1,0,Vladislav D.,y,,,,,
+T2434166,A,Pro,"Subject: Regarding the new app
+Hi, The new version of the app has no ""Tariff"" section. Where do we see which bundle the company is on and what was charged now? I did it every week in the old version. Carriers work on thin margins.
+Director
+[phone removed]",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T9814492,A,Business,"Good day, This is my second message about this. I asked to change the bundle, was told ""in the web office"", there is no such button in the app. Can it be done from today and not from next month? Returns season is coming and cash is tight. Thanks!",1,switch,0,0,Vladislav D.,y,,,,,
+T3291749,A,Business,"Hello, The landlord asks for a bank certificate of credit history. where do I get one. Is it free on my bundle? Thanks a lot.",1,cert,0,0,Vladislav D.,y,,,,,
+T2549884,A,Trade,"I asked to change the bundle, was told ""in the web office"", there is no such button in the app. This is my second message about this. Will this month be recalculated?",1,switch,0,0,Vladislav D.,y,,,,,
+T4316175,A,Business,Hello. Could someone please answer about changing the bundle? We are losing time.,1,switch,0,0,Vladislav D.,y,,,,,
+T7214218,A,Start,"Subject: My bundle
+hi which bundle am i on and why. i only found out from the statement.",1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T2661329,A,Pro,"Subject: Question about my bundle
+Hello. How was the bundle chosen for our company? We did not sign anything. The director asks me and I have nothing to tell him. Kind regards.
+Office manager",1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T9930622,A,Business,"Good day, What is ""bundle subscription Business"" $21 in my statement. We make maybe five or six payments a month. Thank you in advance.",1,subscription,0,0,Vladislav D.,y,,,,,
+T3769938,A,Trade,"Listen, I sold for $2,030 and got less than expected. what commission do you take. We have two terminals. It is a fmaily restaurant, I do the books myself at night. I expect a normal answer, not a template.",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T8451561,A,Trade,"Subject: Regarding the monthly fee
+why was I charged $39 on 03.08? In the statement it is just one line, no explanation. ??
+Owner",1,subscription,0,0,Vladislav D.,y,,,,,
+T9407277,A,Start,"Hi, Our payment orders since 18 July each carry a commission of $1. Under which tariff item? Where can I see how many payments are left this month? I did not know there was a limit on the number of payments. Also, The web office does not accept my password since 18 July. I have not changed anything. Thanks!",1,payments,0,1,Vladislav D.,y,,,,,
+T7894021,A,Trade,"hi, any update on the monthly fee? I wrote 2 hours ago. Can a person reply?",1,subscription,0,0,Vladislav D.,y,,,,,
+T4359321,A,Pro,which bundle am i on and why. i only found out from the statement. our dispatcher pays tolls and fuel from this account. thx,1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T8333662,A,Business,"Good day, How was the bundle chosen for our company? We did not sign anything. I only found out from the statement. Thanks!",1,why_bundle,0,0,Vladislav D.,y,,,,,
+T1078585,A,Trade,"Subject: RE: Request: the monthly fee
+Hello. I asked why my fee went up and got a link to a forty-line tariff table. I still do not understand why it is $39. I take cards only at weekend markets, the rest of the time the terminal is in a drawer. We look forward to your answer.
+Founder
+[phone removed]",1,subscription;fee_rise,0,0,Vladislav D.,y,,,,,
+T8260538,A,Trade,so what am I paying $39 for? This is my second message about this. ??,1,subscription,0,0,Vladislav D.,y,,,,,
+T9130054,A,Trade,Once more. how do I cahnge the bundle to a cheaper one. Will this month be recalculated? This is unacceptable.,1,switch,0,0,Vladislav D.,y,,,,,
+T2557231,A,Business,"Subject: RE: the monthly fee
+Good afternoon. Second request! I asked why my fee went up and got a link to a forty-line tariff table. I still do not understand why it is $21. In the statement it is just one line, no explanation. The studio has two regular clients and that is it. Kind regards.
+Accountant, [company name removed]",1,subscription;fee_rise,0,0,Vladislav D.,y,,,,,
+T8232382,A,Trade,Once more. was the acquiring rate changed with the bundles? I see 1.7% in the report. It used to be 2.1%.,1,acq_rate,0,0,Vladislav D.,y,,,,,"rate decreased from 2.1% to 1.7%, not a rise"
+T7238345,A,Trade,"Subject: RE: Regarding the monthly fee
+hi. what is ""bundle subscription Trade"" $39 in my statement. wrote on 02.07, no real answer. I take cards only at weekend markets, the rest of the time the terminal is in a drawer. ??",1,subscription,0,0,Vladislav D.,y,,,,,
+T1426534,A,Trade,"Subject: RE: the acquiring rate
+To the support service. Please confirm the current acquiring commission for our terminals. Writing again because nothing changed. We have two terminals. Please reply to this email.
+Finance manager",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T6618127,A,Trade,"Hello, What is ""bundle subscription Trade"" $39 in my statement. The amount is small but I want to understand it. Hope you can help.",1,subscription,0,0,Vladislav D.,y,,,,,
+T2442042,A,Business,"Hello! I used to pay $9 a month for the account, now $21 has been debited. Why did my fee go up? In the statement it is just one line, no explanation. Hope you can help.",1,subscription;fee_rise,0,0,Vladislav D.,y,,,,,
+T8508834,A,Trade,"Good afternoon, Please respond to my earlier message about the monthly fee, it is urgent. thanks",1,subscription,0,0,Vladislav D.,y,,,,,
+T1722826,A,Business,"Subject: RE: Request: my bundle
+Good afternoon. How was the bundle chosen for our company? We did not sign anything. This is my second message about this. I only found out from the statement. The director asks me and I have nothing to tell him. Also, how to export the statement for the first half of the year for the accounting software. Kind regards.
+Finance manager, [company name removed]",1,which_bundle;why_bundle,0,1,Vladislav D.,y,,,,,
+T8646490,A,Trade,"pls help. from $8,650 of card sales on 27.08 only part arrived, how much is your commission thx",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T4567210,A,Trade,"Subject: RE: Question about the acquiring surcharge
+To the support service. I was charged $18 on 3 August for acquiring on top of the commission. What for? The terminal is for the summer season only. I sell through marketplaces, payouts come twice a month. Kind regards.
+Owner, [company name removed]",1,surcharge,0,0,Vladislav D.,y,,,,,
+T3718860,A,Business,"Subject: RE: Question about the monthly fee
+so what am I paying $21 for? I am a sole proprietor, not a company with a finance department.",1,subscription,0,0,Vladislav D.,y,,,,,
+T8997692,A,Trade,"Subject: Request: the acquiring surcharge
+Hello. I was charged $18 on 3 August for acquiring on top of the commission. What for? Summer terrace season is the only time we earn. Kind regards.
+Chief accountant",1,surcharge,0,0,Vladislav D.,y,,,,,
+T5952293,A,Pro,"Subject: RE: Regarding the acquiring rate
+Dear Krona Bank, Please confirm the current acquiring commission for our terminals. We have two terminals. It used to be 2.1%. Kind regards.
+Finance manager",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T2597441,A,Trade,"Subject: Request: the fee for payments
+Good morning, colleagues. Why is there a fee of $0.60 for every payment now. Where can I see how many payments are left this month? Most customers pay by card now. Please reply to this email.
+Finance manager, [company name removed]",1,payments,0,0,Vladislav D.,y,,,,,
+T4233572,A,Start,"Subject: Regarding my bundle
+hello, which bundle am I on and why, In the app I can not find where it is written.
+Sole proprietor
+[phone removed]",1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T3841940,A,Trade,"Good morning. Refund the $39, I never chose this tariff. Otherwise we will close the account. Thanks a lot.",1,why_bundle;refund;close_account,1,0,Vladislav D.,y,,,,,
+T8604931,A,Trade,"Good morning. What is ""low-turnover surcharge"" $18?? debited 01.07. Nobody told me there is a minimum. It is a small shop near the market. Thanks a lot.",1,surcharge,0,0,Vladislav D.,y,,,,,
+T4211311,A,Trade,"why was I charged $39 on 1 July? In the statement it is just one line, no explanation.",1,subscription,0,0,Vladislav D.,y,,,,,
+T3703363,A,Business,"Subject: Request: the monthly fee
+urgent: why was i charged $21 on 03.08? in the statement it is just one line, no explanation.
+Director
+[phone removed]",1,subscription,0,0,Vladislav D.,y,,,,,
+T1194769,A,Business,"Subject: Regarding the certificate
+Hi there, The landlord asks for a bank certificate of credit history. where do I get one. Is it free on my bundle? Electronic with a signature is fine. We have one cash desk and one terminal.
+Owner",1,cert,0,0,Vladislav D.,y,,,,,
+T5226938,A,Business,"Hello, How much is the cash deposit fee, I can not find it anywhere. Is it part of the bundle or separate? It is not much but it appeared out of nowhere. We make furniture to order, payments are large but rare. Thanks a lot.",1,cashin,0,0,Vladislav D.,y,,,,,
+T8202134,A,Start,"hello, we see a debit of $5 dated 01.07 with the description ""start bundle subscription"". please explain the basis for this charge. pls answer",1,subscription,0,0,Vladislav D.,y,,,,,
+T5876602,A,Trade,Good morning. Acquiring: besides the commission there is a debit of $18 on 03.08. Please explain. We open at 8 and I have no time for this. Waiting for your reply.,1,surcharge,0,0,Vladislav D.,y,,,,,
+T1831245,A,Trade,"Again: I asked to change the bundle, was told ""in the web office"", there is no such button in the app. I expect a normal answer, not a template.",1,switch,0,0,Vladislav D.,y,,,,,
+T9011528,A,Pro,"Subject: RE: Question about the new app
+Dear Krona Bank, Wrote on 14 August, no real answer. There is no such menu on my screen. where exactly do I see which bundle the company is on and what was charged? Can I switch back to the old design? We look forward to your answer.
+Office manager",1,which_bundle,0,1,Vladislav D.,y,,,,,
+T3977098,A,Trade,"Subject: RE: Regarding the acquiring surcharge
+Again: so I pay $39 for the bundle AND $18 because I sold too little by card? I already wrote about it on 25 July. Answer the question, please.",1,surcharge,0,0,Vladislav D.,y,,,,,
+T6333078,A,Trade,"we see a debit of $39 dated 3 august with the description ""trade bundle subscription"". please explian the basis for this charge. noody asked me whether i wanted this. the amount is small but i want to understand it. thx",1,subscription,0,0,Vladislav D.,n,,subscription;why_bundle,,,client states nobody asked if they wanted the bundle
+T2430466,A,Trade,"Hello, Where is ""change bundle"" in the new app. Can it be done from today and not from next month? We have one cash desk and one terminal. Thank you in advance.",1,switch,0,0,Vladislav D.,y,,,,,
+T7599005,A,Pro,"I got your letter about bundles. Which one do I have? It does not say. second request! I only found out from the statement. In the app I can not find where it is written. I need a human, not a macro.",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T8495873,A,Trade,why was i charged $39 on 1 july?,1,subscription,0,0,Vladislav D.,y,,,,,
+T2754223,A,Start,"Hi, What is the fee for the e-signature token now? I was charged $15 on 21 August. We are closing the month and the amounts do not match our records. It is not much but it appeared out of nowhere. I sell through marketplaces, payouts come twice a month. Thanks a lot.",1,token,0,0,Vladislav D.,y,,,,,
+T7326388,A,Business,hi how much is the commission for a payroll registry,1,payroll,0,0,Vladislav D.,y,,,,,
+T7371097,A,Trade,"Subject: RE: Question about changing the bundle
+Again: where is ""change bundle"" in the new app. Your colleague answered on 06.07, but it did not answer my question. Will this month be recalculated? The kitchen suppliers want to be paid on delivery. I expect a normal answer, not a template.",1,switch,0,0,Vladislav D.,y,,,,,
+T4280101,A,Start,"question: how much is the fee for certificates, i can not find it anywhere pls answer",1,cert,0,0,Vladislav D.,y,,,,,
+T9875465,A,Business,"Subject: The fee for payments
+Hello. I sent a payment to Alba Packaging and was charged $0.50 on top. Payments are supposed to be included? I did not know there was a limit on the number of payments. I need the basis for the accounting entry. Kind regards.
+Chief accountant",1,payments,0,0,Vladislav D.,y,,,,,
+T9958726,A,Business,"hey, how do i change the bundle to a cheaper one. can it be done from today and not from next month? ??",1,switch,0,0,Vladislav D.,y,,,,,
+T3519391,A,Pro,Hello! I got your letter about bundles. Which one do I have? It does not say. I only found out from the statement. I need to pay for a shipment from the supplier. Hope you can help.,1,which_bundle,0,0,Vladislav D.,y,,,,,
+T3815138,A,Trade,"good day what is ""low-turnover surcharge"" $18?? debited 03.08. Nobody told me there is a minimum. The terminal is for the summer season only. pls answer",1,surcharge,0,0,Vladislav D.,y,,,,,
+T3411422,A,Business,"Hello! Payment to Green Valley Farm went through but with a fee, the previous ones this month were free. Where can I see how many payments are left this month? Thank you in advance.",1,payments,0,0,Vladislav D.,y,,,,,
+T5478784,A,Start,"Again: I was told one number for the cash deposit fee and charged another, $7.25. Is it part of the bundle or separate? I expect a normal answer, not a template.",1,cashin;told_wrong,0,0,Vladislav D.,y,,,,,
+T8136115,A,Start,"Hello! The new version of the app has no ""Tariff"" section. Where do we see which bundle the company is on and what was charged now? My accountant can not find it either. Thanks a lot.",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T4382616,A,Trade,"what is ""bundle subscription trade"" $39 in my statement pls answer",1,subscription,0,0,Vladislav D.,y,,,,,
+T5532513,A,Business,"good day what is ""bundle subscription Business"" $21 in my statement. Nobody asked me whether I wanted this. thx",1,subscription;why_bundle,0,0,Vladislav D.,y,,,,,
+T7256400,A,Start,"Subject: Regarding the fee for payments
+Good morning, colleagues. Our payment orders since 28.07 each carry a commission of $1. Under which tariff item? We have few operations, mostly incoming payments from clients. Kind regards.
+Director, [company name removed]",1,payments,0,0,Vladislav D.,y,,,,,
+T6122694,A,Trade,"good day why is there a fee of $0.60 for every payment now, Where can I see how many payments are left this month? I did not know there was a limit on the number of payments. ??",1,payments,0,0,Vladislav D.,y,,,,,
+T5202727,A,Business,"Subject: RE: Question about the monthly fee
+Hi, So what am I paying $21 for? We make maybe five or six payments a month. We have few operations, mostly incoming payments from clients.
+Sole proprietor, [company name removed]",1,subscription,0,0,Vladislav D.,y,,,,,
+T7217305,A,Trade,"hi, 2 hours and no answer about my bundle.",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T8649193,A,Start,Good morning. I was charged $35.15 - cash withdrawal fee. Is that correct? Hope you can help.,1,cashout,0,0,Vladislav D.,y,,,,,
+T3265898,A,Trade,"good day from $11,700 of card sales on 30 August only part arrived, how much is your commission. We have two terminals.",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T7724426,A,Start,"Hello, How much is the cash withdrawal fee, I can not find it anywhere. It is not much but it appeared out of nowhere.",1,cashout,0,0,Vladislav D.,y,,,,,
+T2149156,A,Start,"Subject: Regarding the certificate
+Hello. Please issue a certificate of account balance as of 7 July. Is it free on my bundle? We look forward to your answer.
+Chief accountant
+[phone removed]",1,cert,0,0,Vladislav D.,y,,,,,
+T8676573,A,Trade,"Hi, Acquiring: besides the commission there is a debit of $18 on 03.08. Please explain. Nobody told me there is a minimum. Thanks a lot.",1,surcharge,0,0,Vladislav D.,y,,,,,
+T1259052,A,Business,Good morning. I was charged $5 - fee for certificates. Is that correct? Is it part of the bundle or separate? Thank you in advance.,1,cert,0,0,Vladislav D.,y,,,,,
+T4550836,A,Trade,"Subject: Request: the acquiring rate
+To the support service. Please confirm the current acquiring commission for our terminals. It used to be 2.1%. Please reply to this email.
+Accountant, [company name removed]",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T3590081,A,Business,pls help. how do i change the bundle to a cheaper one. we do not use half of what is in business. can it be done from today and not from next month? pls answer,1,switch,0,0,Vladislav D.,y,,,,,
+T9104812,A,Trade,"hello, from $370 of card sales on 27 July only part arrived, how much is your commission. It used to be 2.1%. pls answer",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T3152558,A,Pro,good day i want the fee of $79 from 03.08 back thx,1,refund,1,0,Vladislav D.,y,,,,,
+T8081718,A,Start,"Hi there, Need a certificate of account balance for a tender, how fast can I get it. Is it free on my bundle? I sell through marketplaces, payouts come twice a month. Thanks a lot.",1,cert,0,0,Vladislav D.,y,,,,,
+T5324010,A,Business,"Subject: Regarding the refund of the fee
+Hello. I did not agree to the Business bundle. Please return $21 charged on 1 July. Otherwise we will close the account. Please confirm receipt.
+Finance manager",1,why_bundle;refund;close_account,1,0,Vladislav D.,y,,,,,
+T8152422,A,Business,"the same template again. Which bundle am I on and who decided that? Nobody asked me whether I wanted this. Customers pay by card on the site. I need a human, not a macro.",1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T3874385,A,Trade,"wrote on 22 August, no real answer. from $980 of card sales on 28 August only part arrived, how much is your commission. It used to be 2.1%.",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T3873104,A,Business,"Good day, The same template again. Which bundle am I on and who decided that? We make maybe five or six payments a month. Thanks a lot.",1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T1612238,A,Start,"Good morning. I used to pay $6 a month for the account, now $5 has been debited. Why did my fee go up? In the statement it is just one line, no explanation. Thanks!",1,subscription;fee_rise,0,0,Vladislav D.,n,,subscription,,,"fee decreased from $6 to $5, not a rise"
+T9447920,A,Business,"Subject: Request: the monthly fee
+Good morning, colleagues. We see a debit of $21 dated 3 August with the description ""Business bundle subscription"". Please explain the basis for this charge. The amount is small but I want to understand it. Please reply to this email.
+Chief accountant",1,subscription,0,0,Vladislav D.,y,,,,,
+T6615837,A,Business,"Good day, What is ""bundle subscription Business"" $21 in my statement. Nobody asked me whether I wanted this. Thanks!",1,subscription;why_bundle,0,0,Vladislav D.,y,,,,,
+T3281565,A,Trade,"Again: This is my second message about this. I was told one number for the fee for transfers to individuals and charged another, $25.01. Is it part of the bundle or separate? We have one cash desk and one terminal. I need a human, not a macro.",1,indiv;told_wrong,0,0,Vladislav D.,y,,,,,
+T6511425,A,Start,Is my message about my bundle lost? Sent it this morning. ??,1,which_bundle,0,0,Vladislav D.,y,,,,,
+T3013838,A,Trade,"Good day, We see a debit of $39 dated 1 July with the description ""Trade bundle subscription"". Please explain the basis for this charge. In the statement it is just one line, no explanation. Thanks!",1,subscription,0,0,Vladislav D.,y,,,,,
+T6225418,A,Trade,"Once more. what is the cash deposit fee now? I was charged $3 on 29 August. We open at 8 and I have no time for this. Answer the question, please.",1,cashin,0,0,Vladislav D.,y,,,,,
+T9174681,A,Pro,Subject:&nbsp;Changing&nbsp;the&nbsp;bundle<br>To the support service. Please transfer our company to the Trade bundle from next month. Can it be done from today and not from next month? Thank you in advance.<br>Office manager,1,switch,0,0,Vladislav D.,y,,,,,
+T2383669,A,Trade,"pls help. what is ""low-turnover surcharge"" $18?? debited 01.07, Nobody told me there is a minimum. thx",1,surcharge,0,0,Vladislav D.,y,,,,,
+T3327635,A,Trade,"so i pay $39 for the bundle and $18 because i sold too little by card? wrtoe on 07.07, no real answer. we mostly get paid by transfer, cards are rare. the terminal is for the summer season only.",1,surcharge,0,0,Vladislav D.,y,,,,,
+T8387143,A,Business,"Subject: RE: Regarding the monthly fee
+Good morning, colleagues. I used to pay $9 a month for the account, now $21 has been debited. Why did my fee go up? We make maybe five or six payments a month. Thank you in advance.
+Chief accountant",1,subscription;fee_rise,0,0,Vladislav D.,y,,,,,
+T3393192,A,Trade,"Hello! You wrote that payments are ""within the bundle"". Then why $0.60 for the payment to Delta Spare Parts? Wrote on 03.08, no real answer. Where can I see how many payments are left this month? Also, where are statements in the new app. Waiting for your reply.",1,payments;told_wrong,0,1,Vladislav D.,y,,,,,
+T5298514,A,Trade,"hi, waiting since 13.08 for an answer about the monthly fee.",1,subscription,0,0,Vladislav D.,y,,,,,
+T3670475,A,Pro,"Subject: Question about changing the bundle
+Hello. Where is ""change bundle"" in the new app. We are a small workshop, twelve employees. Thank you in advance.
+Director
+[phone removed]",1,switch,0,0,Vladislav D.,y,,,,,
+T4613689,A,Business,"Hello, How was the bundle chosen for our company? We did not sign anything. In the app I can not find where it is written. Thanks a lot.",1,why_bundle,0,0,Vladislav D.,y,,,,,
+T4021482,A,Start,"Hi there, What is ""bundle subscription Start"" $5 in my statement. The amount is small but I want to understand it. Hope you can help.",1,subscription,0,0,Vladislav D.,y,,,,,
+T4311093,A,Start,"hey, what is ""bundle subscription Start"" $5 in my statement",1,subscription,0,0,Vladislav D.,y,,,,,
+T9333895,A,Business,"Hi, Why was I charged $21 on 1 July? In the statement it is just one line, no explanation. I need to pay for a shipment from the supplier.",1,subscription,0,0,Vladislav D.,y,,,,,
+T6595821,A,Start,"Subject: Request: the fee
+Good afternoon. The fee for certificates used to be different, I am sure. $8 on 30 June. We are closing the month and the amounts do not match our records. Is it part of the bundle or separate? Kind regards.
+Finance manager
+[phone removed]",1,cert,0,0,Vladislav D.,y,,,,,
+T2633041,A,Trade,"Subject: Regarding the certificate
+Hello. Please issue a certificate of open accounts as of 28 August. Electronic with a signature is fine. Is it free on my bundle? We look forward to your answer.
+Chief accountant",1,cert,0,0,Vladislav D.,y,,,,,
+T9718152,A,Trade,"I used to pay $6 a month for the account, now $39 has been debited. Why did my fee go up? Your colleague answered on 28 August, but it did not answer my question. Nobody asked me whether I wanted this. I expect a normal answer, not a template.",1,subscription;fee_rise;why_bundle,0,0,Vladislav D.,y,,,,,
+T2291451,A,Business,"Subject: RE: Regarding my bundle
+Hello. I read the table. I still can not tell which column is mine. This is my second message about this. The director asks me and I have nothing to tell him. Thank you in advance.
+Office manager, [company name removed]",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T4781855,A,Business,why was I charged $21 on 01.07? The amount is small but I want to understand it.,1,subscription,0,0,Vladislav D.,y,,,,,
+T5840502,A,Trade,pls help. I was charged $5 - fee for certificates. Is that correct? It is not much but it appeared out of nowhere. thx,1,cert,0,0,Vladislav D.,y,,,,,
+T1360383,A,Pro,"Hello! I asked to change the bundle, was told ""in the web office"", there is no such button in the app. I got a template last time. Will this month be recalculated? Can it be done from today and not from next month? We open at 8 and I have no time for this. Hope you can help.",1,switch,0,0,Vladislav D.,y,,,,,
+T1225584,A,Trade,Sorry to bother you again. hello?? I asked about the monthly fee. Please answer.,1,subscription,0,0,Vladislav D.,y,,,,,
+T3255490,A,Trade,"Subject: RE: Request: the acquiring surcharge
+Dear Krona Bank, I got a template last time. So I pay $39 for the bundle AND $18 because I sold too little by card? Nobody told me there is a minimum. The terminal is for the summer season only. We look forward to your answer.
+Accountant",1,surcharge,0,0,Vladislav D.,y,,,,,
+T7228320,A,Start,"Subject: The monthly fee
+Good afternoon. I used to pay $9 a month for the account, now $5 has been debited. Why did my fee go up? The amount is small but I want to unerstand it. We are a small agency, five people. Thank you in advance.
+Office manager, [company name removed]",1,subscription;fee_rise,0,0,Vladislav D.,n,,subscription,,,"fee decreased from $9 to $5, not a rise"
+T9958527,A,Start,hi is there a fee for setting an overdraft limit pls answer,1,overdraft,0,0,Vladislav D.,y,,,,,
+T1305013,A,Business,"Subject: RE: Request: changing the bundle
+Hello. I asked to change the bundle, was told ""in the web office"", there is no such button in the app. Will this month be recalculated? I am a freelancer with one employee. Thank you in advance.
+Chief accountant
+[phone removed]",1,switch,0,0,Vladislav D.,y,,,,,
+T3879809,A,Business,"Subject: Regarding the fee for payments
+Good afternoon. Why is there a fee of $0.50 for every payment now. I need the basis for the accounting entry. Where can I see how many payments are left this month? We are a small cafe, every dollar counts. Please reply to this email.
+Office manager",1,payments,0,0,Vladislav D.,y,,,,,
+T1726866,A,Business,Again: Please issue a certificate of paid-in charter capital as of 07.08. Is it free on my bundle?,1,cert,0,0,Vladislav D.,y,,,,,
+T3063897,A,Business,"Hi, How much is the cash withdrawal fee, I can not find it anywhere. Is it part of the bundle or separate? Thank you in advance.",1,cashout,0,0,Vladislav D.,y,,,,,
+T9430302,A,Trade,"Good day, I was charged $18 on 01.07 for acquiring on top of the commission. What for? Thanks!",1,surcharge,0,0,Vladislav D.,y,,,,,
+T2757098,A,Business,Hello! The landlord asks for a bank certificate of open accounts. where do I get one. Is it free on my bundle? Hope you can help.,1,cert,0,0,Vladislav D.,y,,,,,
+T3307089,A,Trade,"Subject: RE: Regarding the monthly fee
+To the support service. Writing again because nothing changed. I asked why my fee went up and got a link to a forty-line tariff table. I still do not understand why it is $39. I take cards only at weekend markets, the rest of the time the terminal is in a drawer. We look forward to your answer.
+Office manager",1,subscription;fee_rise,0,0,Vladislav D.,y,,,,,
+T6017634,A,Business,"This is my second message about this. I was told one number for the cash withdrawal fee and charged another, $42.64. Is it part of the bundle or separate? It is not much but it appeared out of nowhere. One more thing: cant log in to the web office, says wrong password. Answer the question, please.",1,cashout;told_wrong,0,1,Vladislav D.,y,,,,,
+T2161072,A,Pro,"Subject: Request: the acquiring rate
+Good morning, colleagues. I sold for $3,310 and got less than expected. what commission do you take. We have two terminals. We look forward to your answer.
+Finance manager, [company name removed]",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T5624861,A,Start,"Hi, I used to pay $6 a month for the account, now $5 has been debited. Why did my fee go up? Most customers pay by card now. Waiting for your reply.",1,subscription;fee_rise,0,0,Vladislav D.,n,,subscription,,,"fee decreased from $6 to $5, not a rise"
+T7249378,A,Business,"Hi there, Why was I charged $21 on 3 August? The amount is small but I want to understand it. Waiting for your reply.",1,subscription,0,0,Vladislav D.,y,,,,,
+T8050504,A,Business,"Subject: Changing the bundle
+good day how do i change the bundle to a cheaper one thx",1,switch,0,0,Vladislav D.,y,,,,,
+T5301368,A,Start,the landlord asks for a bank certificate of turnover for twelve months. where do I get one. Is it free on my bundle? thx,1,cert,0,0,Vladislav D.,y,,,,,
+T7705798,A,Trade,"Hi there, We see a debit of $39 dated 3 August with the description ""Trade bundle subscription"". Please explain the basis for this charge. In the statement it is just one line, no explanation. I take cards only at weekend markets, the rest of the time the terminal is in a drawer.",1,subscription,0,0,Vladislav D.,y,,,,,
+T5792380,A,Start,"hey, Please state the current business card fee for our account. thx",1,card,0,0,Vladislav D.,y,,,,,
+T3452661,A,Trade,"Hello, I want the fee of $39 from 03.08 back.",1,refund,1,0,Vladislav D.,y,,,,,
+T1655311,A,Business,"Subject: RE: Request: changing the bundle
+Hello. I already wrote about it on 2 July. I asked to change the bundle, was told ""in the web office"", there is no such button in the app. Will this month be recalculated? Thank you in advance.
+Chief accountant
+[phone removed]",1,switch,0,0,Vladislav D.,y,,,,,
+T6280550,A,Business,"Sorry to bother you again. no reply yet about the monthly fee. Can a person reply? We have few operations, mostly incoming payments from clients.",1,subscription,0,0,Vladislav D.,y,,,,,
+T4549497,A,Trade,"hi, any update on the refund of the fee? I wrote 2 hours ago.",1,refund,1,0,Vladislav D.,y,,,,,
+T5409446,A,Business,"Again: why was I charged $21 on 01.07? Third time I am writing. We are a small agency, five people. And a separate question - the accoutnant sees the account but can not create a payment. How many ties do I have to ask?",1,subscription,0,1,Vladislav D.,y,,,,,
+T4272541,A,Start,"Please respond to my earlier message about the monthly fee, it is urgent. thanks",1,subscription,0,0,Vladislav D.,y,,,,,
+T9197390,A,Trade,the landlord asks for a bank certificate of turnover for twelve months. where do i get one. the deadline is friday. is it free on my bundle? thx,1,cert,0,0,Vladislav D.,y,,,,,
+T7039436,A,Start,"Subject: RE: Question about the refund of the fee
+Good afternoon. I got a template last time. Third message about the refund of $5. Who decides this? I am ready to write a formal complaint. Thank you in advance.
+Office manager
+[phone removed]",1,refund,1,0,Vladislav D.,y,,,,,
+T6654973,A,Business,"you wrote that payments are ""within the bundle"". Then why $0.50 for the payment to Prairie Meat Company? Where can I see how many payments are left this month? I need a human, not a macro.",1,payments;told_wrong,0,0,Vladislav D.,y,,,,,
+T9846802,A,Trade,"Again: so what am I paying $39 for? In the statement it is just one line, no explanation. This is unacceptable.",1,subscription,0,0,Vladislav D.,y,,,,,
+T9890878,A,Business,"Hello, I used to pay $9 a month for the account, now $21 has been debited. Why did my fee go up? We make maybe five or six payments a month.",1,subscription;fee_rise,0,0,Vladislav D.,y,,,,,
+T3797560,A,Trade,"Subject: RE: Question about the refund of the fee
+Dear Krona Bank, I did not agree to the Trade bundle. Please return $39 charged on 1 July. I am ready to write a formal complaint. Otherwise we will close the account. The shop is open seven days a week. Kind regards.
+Finance manager
+[phone removed]",1,why_bundle;refund;close_account,1,0,Vladislav D.,y,,,,,
+T9703055,A,Trade,"Subject: RE: Question about the acquiring rate
+Hello. I sold for $1,790 and got less than expected. what commission do you take. Second request! We have two terminals. It is a family restaurant, I do the books myself at night. Please confirm receipt.
+Finance manager",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T1404126,A,Business,"why is there a fee of $0.50 for every payment now, Where can I see how many payments are left this month? I need the basis for the accounting entry.",1,payments,0,0,Vladislav D.,y,,,,,
+T1830478,A,Trade,"Subject: The monthly fee
+Good morning, colleagues. I used to pay $9 a month for the account, now $39 has been debited. Why did my fee go up? The amount is small but I want to understand it. Most customers pay by card now. Please reply to this email.
+Finance manager",1,subscription;fee_rise,0,0,Vladislav D.,y,,,,,
+T4833002,A,Business,"Subject: The fee for payments
+Dear Krona Bank, 8 debits of $0.50 each on 6 July - what are these. I need the basis for the accounting entry. Our dispatcher pays tolls and fuel from this account. Kind regards.
+Office manager
+[phone removed]",1,payments,0,0,Vladislav D.,y,,,,,
+T6871642,A,Start,"Subject: The refund of the fee
+good day I want the fee of $5 from 01.07 back",1,refund,1,0,Vladislav D.,y,,,,,
+T1905330,A,Start,"Subject: RE: Question about my bundle
+i read the table. i still can not tell which column is mine
+Owner",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T7695952,A,Pro,"Subject: RE: Question about the acquiring rate
+Once more. was the acquiring rate changed with the bundles? I see 1.6% in the report. It is a family restaurant, I do the books myself at night. Answer the question, please.",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T7560776,A,Trade,"Good day, Was the acquiring rate changed with the bundles? I see 1.7% in the report. We have two terminals. Thanks a lot.",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T2479284,A,Trade,"Hi there, So I pay $39 for the bundle AND $18 because I sold too little by card? Nobody told me there is a minimum. Waiting for your reply.",1,surcharge,0,0,Vladislav D.,y,,,,,
+T6393867,A,Business,hi why was I charged $21 on 1 July? pls answer,1,subscription,0,0,Vladislav D.,y,,,,,
+T1547574,A,Pro,"Subject: RE: my bundle
+Dear Krona Bank, I got your letter about bundles. Which one do I have? It does not say. The director asks me and I have nothing to tell him. It is an online shop, just me and a packer. Thank you in advance.
+Finance manager",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T5139316,A,Trade,"Subject: The monthly fee
+Good afternoon. I used to pay $9 a month for the account, now $39 has been debited. Why did my fee go up? Thank you in advance.
+Finance manager, [company name removed]",1,subscription;fee_rise,0,0,Vladislav D.,y,,,,,
+T3362508,A,Trade,"Subject: Regarding the monthly fee
+good day why was I charged $39 on 01.07? thx
+Founder
+[phone removed]",1,subscription,0,0,Vladislav D.,y,,,,,
+T2699075,A,Trade,"Subject: The acquiring rate
+Good afternoon. Please confirm the current acquiring commission for our terminals. We have two terminals. The shop is open seven days a week. Please reply to this email.
+Chief accountant, [company name removed]",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T7771649,A,Trade,"Subject: RE: changing the bundle
+Again: second request! I asked to change the bundle, was told ""in the web office"", there is no such button in the app. Answer the question, please.",1,switch,0,0,Vladislav D.,y,,,,,
+T2350913,A,Business,"Subject: Regarding the fee for payments
+Hello. Our payment orders since 4 July each carry a commission of $0.50. Under which tariff item? Where can I see how many payments are left this month? I need the basis for the accounting entry. Thank you in advance.
+Chief accountant",1,payments,0,0,Vladislav D.,y,,,,,
+T8677634,A,Pro,"Good morning. Is there a fee for setting an overdraft limit. Turnover is about $91,000 a month. Thank you in advance.",1,overdraft,0,0,Vladislav D.,y,,,,,
+T4159000,A,Business,"I got your letter about bundles. Which one do I have? It does not say. wrote on 28.07, no real answer. I only found out from the statement. We have one cash desk and one terminal. While I am here: Need to add a second user who can prepare payments but not sign. I am seriously thinking about another bank.",1,which_bundle;close_account,0,1,Vladislav D.,y,,,,,
+T5094731,A,Trade,"Again: This is my second message about this. so I pay $39 for the bundle AND $18 because I sold too little by card? One more thing: how to export the statement for the first half of the year for the accounting software. Answer the question, please.",1,surcharge,0,1,Vladislav D.,y,,,,,
+T5990562,A,Trade,"Hi there, What is ""bundle subscription Trade"" $39 in my statement. In the statement it is just one line, no explanation. We are a small cafe, every dollar counts. Thanks!",1,subscription,0,0,Vladislav D.,y,,,,,
+T3061094,A,Business,"Subject: RE: Question about the monthly fee
+Dear Krona Bank, We see a debit of $21 dtaed 1 July with the description ""Business bundle subscription"". Please explain the basis for this charge. Nobody asked me whether I wanetd this. Please confirm receipt.
+Finance manager, [company name removed]",1,subscription;why_bundle,0,0,Vladislav D.,y,,,,,
+T7827087,A,Trade,"Subject: The acquiring surcharge
+Dear Kona Bank, Acquiring: besides the commission there is a debit of $18 on 01.07. Please explain. Please cofnirm receipt.
+Owner",1,surcharge,0,0,Vladislav D.,y,,,,,
+T9697822,A,Trade,"Once more. was the acquiring rate changed with the bundles? I see 1.7% in the report. It used to be 2.1%. We have two terminals. I need a human, not a macro.",1,acq_rate,0,0,Vladislav D.,y,,,,,
+T5340080,A,Trade,"Good day, Is there a fee for setting an overdraft limit. Turnover is about $13,000 a month. Thanks a lot.",1,overdraft,0,0,Vladislav D.,y,,,,,
+T8837427,A,Business,"Subject: Changing the bundle
+Good morning, colleagues. I want to move from Business to Start. Where do I do that? Clients pay us by invoice once a month. Please reply to this email.
+Office manager",1,switch,0,0,Vladislav D.,y,,,,,
+T5649682,A,Trade,"what is ""bundle subscription Trade"" $39 in my statement. The amount is small but I want to understand it.",1,subscription,0,0,Vladislav D.,y,,,,,
+T7164513,A,Business,"urgent: how much is the cash withdrawal fee, i can not find it anywhere, is it part of the bundle or separate? pls answer",1,cashout,0,0,Vladislav D.,y,,,,,
+T6095158,A,Trade,Good morning. I was charged $18 on 1 July for acquiring on top of the commission. What for? Nobody told me there is a minimum. Hope you can help.,1,surcharge,0,0,Vladislav D.,y,,,,,
+T2944754,A,Business,"Hello, The fee for transfers to individuals used to be different, I am sure. $14.02 on 31.07. Is it part of the bundle or separate? It is not much but it appeared out of nowhere. Thanks a lot.",1,indiv,0,0,Vladislav D.,y,,,,,
+T9206648,A,Trade,the same template again. Which bundle am I on and who decided that?,1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T8765255,A,Start,"Subject: RE: Question about my bundle
+Once more. Writing again because nothing changed. what is the difference between Business and Trade, and which one is mine. I only found out from the statement. Raw materils have to be paid this week. How many times do I have to ask?
+Sole proprietor",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T2628998,A,Trade,"pls help. closing the account, your new tariffs do not suit us. we are moving to another bank.",1,close_account,0,0,Vladislav D.,y,,,,,
+T1682981,A,Business,"Subject: The fee
+Good afternoon. Please state the current fee for certificates for our account. Is it part of the bundle or separate? By the way, if I pay Brightline Marketing today at 6 pm, when will they get it? Please reply to this email.
+Owner
+[phone removed]",1,cert,0,1,Vladislav D.,y,,,,,
+T7240257,A,Trade,"question: third time i am writing. where is ""change bundle"" in the new app",1,switch,0,0,Vladislav D.,y,,,,,
+T9198324,A,Business,"Subject: RE: Request: changing the bundle
+hello, i ased to change the bundle, was told ""in the web office"", there is no such button in the app, i asked the same thing on 23.07 and the answer did not help. thx
+Director",1,switch,0,0,Vladislav D.,y,,,,,
+T9647927,A,Start,"Once more. you wrote that payments are ""within the bundle"". Then why $1 for the pyament to Oak Barrel Drinks? This is my second message about this. I did not know there was a limit on the number of payments. The studio has two regular clients and that is it. How many times do I have to ask?",1,payments;told_wrong,0,0,Vladislav D.,y,,,,,
+T2729424,A,Start,"Listen, I got a template last time. which bundle am I on and why. I need a human, not a macro.",1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T2167540,A,Pro,"Hi, You wrote that payments are ""within the bundle"". Then why $0.30 for the payment to Lumen Studio? I did not know there was a limit on the number of payments. Thank you in advance.",1,payments;told_wrong,0,0,Vladislav D.,y,,,,,
+T7616491,A,Business,Hello! Why is there a fee of $0.50 for every payment now. Where can I see how many payments are left this month? I did not know there was a limit on the number of payments.,1,payments,0,0,Vladislav D.,y,,,,,
+T1775425,A,Trade,"the same template again. Which bundle am I on and who decided that? second request! I take cards only at weekend markets, the rest of the time the terminal is in a drawer. I expect a normal answer, not a template.",1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T2835611,A,Business,"why was I charged $21 on 1 July? In the statement it is just one line, no explanation. How many times do I have to ask?",1,subscription,0,0,Vladislav D.,y,,,,,
+T8508875,A,Start,"Hi, Is there a fee for setting an overdraft limit. Turnover is about $31,000 a month.",1,overdraft,0,0,Vladislav D.,y,,,,,
+T9009704,A,Business,"Hello, The cash withdrawal fee used to be different, I am sure. $8.19 on 19.08. It is not much but it appeared out of nowhere. Is it part of the bundle or separate?",1,cashout,0,0,Vladislav D.,y,,,,,
+T6536982,A,Trade,"Hello, The fee for certificates used to be different, I am sure. $5 on 8 July. It is not much but it appeared out of nowhere. We are closing the month and the amounts do not match our records. It is an online shop, just me and a packer. Thanks a lot.",1,cert,0,0,Vladislav D.,y,,,,,
+T2506110,A,Trade,"Hi, We see a debit of $39 dated 3 August with the description ""Trade bundle subscription"". Please explain the basis for this charge. I take cards only at weekend markets, the rest of the time the terminal is in a drawer. Thanks a lot.",1,subscription,0,0,Vladislav D.,y,,,,,
+T5889952,A,Business,"Subject: Regarding the fee for payments
+To the support service. I sent a payment to Vesta Textile and was charged $0.50 on top. Payments are supposed to be included? I did not know there was a limit on the number of payments. Kind regards.
+Finance manager, [company name removed]",1,payments,0,0,Vladislav D.,y,,,,,
+T8920944,A,Pro,"Subject: Request: my bundle
+Hi, How was the bundle chosen for our company? We did not sign anything. In the app I can not find where it is written. Waiting for your reply.",1,which_bundle;why_bundle,0,0,Vladislav D.,y,,,,,
+T2348097,A,Start,"Subject: Question about the monthly fee
+Good morning, colleagues. I used to pay $9 a month for the account, now $5 has been debited. Why did my fee go up? The amount is small but I want to understand it. We have few operations, mostly incoming payments from clients. We look forward to your answer.
+Accountant",1,subscription;fee_rise,0,0,Vladislav D.,n,,subscription,,,"fee decreased from $9 to $5, not a rise"
+T1016455,A,Start,Hello. hello?? I asked about my bundle. thanks,1,which_bundle,0,0,Vladislav D.,y,,,,,
+T4420708,A,Pro,"Subject: RE: Regarding changing the bundle
+second request! I asked to change the bundle, was told ""in the web office"", there is no such button in the app. Will this month be recalculated? Answer the question, please.",1,switch,0,0,Vladislav D.,y,,,,,
+T8590161,A,Business,"Good morning. I used to pay $6 a month for the account, now $21 has been debited. Why did my fee go up? In the statement it is just one line, no explanation. The amount is small but I want to understand it. Returns season is coming and cash is tight. Thank you in advance.",1,subscription;fee_rise,0,0,Vladislav D.,y,,,,,
+T6272797,A,Start,"Hello, The business card fee used to be different, I am sure. $3 on 14 July. Thank you in advance.",1,card,0,0,Vladislav D.,y,,,,,
+T6699745,B,Business,"Good morning. Customer says he paid $297, I do not see it. how long does it take? We need it to pay salaries. Waiting for your reply.",0,,0,0,Vladislav D.,y,,,,,
+T3785071,B,Trade,"Hello, A customer disputed a card payment of $350 from 18.08. What do we need to send? We have the receipt and the delivery note. Most customers pay by card now. Thank you in advance.",0,,0,0,Vladislav D.,y,,,,,
+T4752296,B,Start,"Good morning. Please send the current overdraft conditions for our company. Turnover is about $15,000 a month. I am a freelancer with one employee. Thanks a lot.",1,overdraft,0,0,Vladislav D.,y,,,,,
+T2586844,B,Trade,"Hi there, I want to move from Trade to Start. Where do I do that? We do not use half of what is in Trade. Thank you in advance.",1,switch,0,0,Vladislav D.,y,,,,,
+T5929879,B,Business,"Subject: RE: Question about the payment to Oak Barrel Drinks
+Good afternoon. Our payment order of 27 July for $2,150 in favour of Oak Barrel Drinks has the status Executed, but the recipient has not received the funds. Please trace it. They will not ship until the money arrives. Customers pay by card on the site. Thank you in advance.
+Accountant, [company name removed]",0,,0,0,Vladislav D.,y,,,,,
+T8910184,B,Trade,"hello, chargeback for $570 - the client received the goods, I have the signature",0,,0,0,Vladislav D.,y,,,,,
+T5969860,B,Trade,"Subject: The acquiring rate
+Hello. Can the acquiring rate be lowered, competitors offer less. We have two terminals. Thank you in advance.
+Office manager
+[phone removed]",1,acq_rate,1,0,Vladislav D.,y,,,,,
+T3066493,B,Business,"Hi, Prairie Meat Company paid us $228 on 10 August and it is not on the account. Usually it arrives the same day. It is an online shop, just me and a packer. Thanks!",0,,0,0,Vladislav D.,y,,,,,
+T3330257,B,Business,"Hi there, The supplier is asking where the payment is. $3,330, 15 July, Polar Coffee Roasters. I can send the payment order if needed. Waiting for your reply.",0,,0,0,Vladislav D.,y,,,,,
+T2337679,B,Trade,"Good day, We sold for $1,750 by card on friday, nothing on the account on monday morning. The report in the app shows the sales. Hope you can help.",0,,0,0,Vladislav D.,y,,,,,
+T3798314,B,Trade,"Subject: Request: the payment from Copper Kettle Wholesale
+customer says he paid $980, I do not see it. how long does it take? We need it to pay salaries.
+Sole proprietor, [company name removed]",0,,0,0,Vladislav D.,y,,,,,
+T8456246,B,Business,"hi. my payment of $960 to Marlin Foods is ""held for review"" since 29 July. why? I need it to go today",0,,0,0,Vladislav D.,y,,,,,
+T3105273,B,Business,"my payment of $620 to silverline transport is ""held for review"" since 25.08. why? i need it to go today, i did not get any message from the bank.",0,,0,0,Vladislav D.,y,,,,,
+T5594956,B,Start,"Subject: The payment to Prairie Meat Company
+Good morning. I paid Prairie Meat Company $2,480 on 13 August, they say they got nothing. where is the money. This is the second time this month. Hope you can help.",0,,0,0,Vladislav D.,y,,,,,
+T4637242,B,Pro,Once more. I read the table. I still can not tell which column is mine. In the app I can not find where it is written. I only found out from the statement. How many times do I have to ask?,1,which_bundle,0,0,Vladislav D.,y,,,,,
+T9465744,B,Business,"Subject: RE: Question about the held payment
+Good morning. I uploaded the contract and the invoice on 17 July. The payment of $3,840 is still held. Where do I upload the documents? Each day of delay costs us a penalty. Thanks a lot.",0,,0,0,Vladislav D.,y,,,,,
+T9291424,B,Trade,"Good day, How do I close the account. Thanks a lot.",0,close_account,0,1,Vladislav D.,y,,,,,following first-pass rule that close_account and cert only count as fee_question=1 when tariff/price is mentioned
+T1476039,B,Trade,"Good day, Sent $450 to the wrong company by mistake, how do I get it back?? 1 July. It was a few minutes ago. The accountant clicked twice. The kitchen suppliers want to be paid on delivery. And a separate question - Please issue a certificate of account balance as of 1 July. Thank you in advance.",0,,0,1,Vladislav D.,y,,,,,following first-pass rule that close_account and cert only count as fee_question=1 when tariff/price is mentioned
+T6817036,B,Business,"Subject: RE: Question about the payment from Marlin Foods
+Hello. Still no $6,900 from Marlin Foods. You asked for the receipt, I sent it on 19 August. We need it to pay salaries. We look forward to your answer.
+Finance manager
+[phone removed]",0,,0,0,Vladislav D.,y,,,,,
+T8158014,B,Trade,"Listen, can the acquiring rate be lowered, competitors offer less. I already worte about it on 21.08. We have two terminals. I need a human, not a macro.",1,acq_rate,1,0,Vladislav D.,y,,,,,
+T1799075,B,Business,"hi. $21 was taken from the account on 03.08, what is this for. nobody asked me whether i wanted this.",1,subscription;why_bundle,0,0,Vladislav D.,y,,,,,
+T1880331,B,Trade,"Subject: RE: Request: the card takings
+we sold for $1,280 by card on friday, nothing on the account on monday morning thx
+Sole proprietor",0,,0,0,Vladislav D.,y,,,,,
+T8910535,B,Start,pls help. i want to move from start to start. where do i do that?,1,switch,0,0,Vladislav D.,y,,,,,
+T1587251,B,Business,"Subject: The payment to Lumen Studio
+Hello. I paid Lumen Studio $1,400 on 26 July, they say they got nothing. where is the money. This is the second time this month. The status in the app says Executed. We look forward to your answer.
+Finance manager",0,,0,0,Vladislav D.,y,,,,,
+T9291872,B,Pro,"hi. customer says he paid $46,470, I do not see it. how long does it take? Usually it arrives the same day. thx",0,,0,0,Vladislav D.,y,,,,,
+T5628222,B,Start,"Subject: RE: the payment to Brightline Marketing
+Good afternoon. I asked the same thing on 25 August and the answer did not help. I paid Brightline Marketing $400 on 25 August, they say they got nothing. where is the money. This is the second time this month. Please reply to this email.
+Chief accountant
+[phone removed]",0,,0,0,Vladislav D.,y,,,,,
+T6420517,B,Start,"Hello, I uploaded the contract and the invoice on 02.07. The payment of $5,350 is still held. I already wrote about it on 04.07. Each day of delay costs us a penalty. Hope you can help.",0,,0,0,Vladislav D.,y,,,,,
+T4325784,B,Business,"I uploaded the contract and the invoice on 27.07. The payment of $9,030 is still held. Where do I upload the documents? Answer the question, please.",0,,0,0,Vladislav D.,y,,,,,
+T2384266,B,Pro,"hi Our payment order of 11.08 for $4,090 in favour of Sunny Side Dairy has the status Executed, but the recipient has not received the funds. Please trace it. They will not ship until the money arrives. ??",0,,0,0,Vladislav D.,y,,,,,
+T7882408,B,Business,"Subject: The payment from Lumen Studio
+we are waiting for $3,150 from lumen studio, they sent it on 9 august. nothing so far
+Sole proprietor",0,,0,0,Vladislav D.,y,,,,,
+T1086555,B,Start,"Subject: RE: Question about the payment to Copper Kettle Wholesale
+your colleague wrote ""payments take one working day"". It has been 3 days. $4,390 to Copper Kettle Wholesale. I got a template last time. Clients pay us by invoice once a month. How many times do I have to ask?",0,,0,0,Vladislav D.,y,,,,,
+T3984813,B,Business,"Hello! I paid Cedar Hill Rentals $2,590 on 10.07, they say they got nothing. where is the money.",0,,0,0,Vladislav D.,y,,,,,
+T8848133,B,Start,"what is the difference between business and trade, and which one is mine, in the app i can not find where it is written. i only found out from the statement.",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T8889018,B,Trade,"Hi, A customer disputed a card payment of $202 from 1 July. What do we need to send? We have the receipt and the delivery note. I run two kiosks, my wife does the accounting. Thank you in advance.",0,,0,0,Vladislav D.,y,,,,,
+T4314040,B,Pro,"Subject: RE: Request: the payment from Harbor Gate Lines
+Good morning, colleagues. Still no $7,290 from Harbor Gate Lines. You asked for the receipt, I sent it on 28 August. Usually it arrives the same day. We make furniture to order, payments are large but rare. Kind regards.
+Accountant
+[phone removed]",0,,0,0,Vladislav D.,y,,,,,
+T7024076,B,Start,"Subject: Regarding the credit application
+Dear Krona Bank, What is the status of our credit application of 4 August for $430? The shop is open seven days a week. We look forward to your answer.
+Office manager, [company name removed]",0,,0,0,Vladislav D.,y,,,,,
+T7154285,B,Trade,"Writing agian because nothing changed. third message about the refund of $39. Who decides this? I am ready to write a formal complaint. Answer the question, please.",1,refund,1,0,Vladislav D.,y,,,,,
+T6376366,B,Trade,"Good day, A customer disputed a card payment of $1,980 from 22.07. What do we need to send? Waiting for your reply.",0,,0,0,Vladislav D.,y,,,,,
+T6674720,B,Start,"question: payment of $730 to atlas glass works - no history in the new app, was it sent or not pls answer",0,,0,0,Vladislav D.,y,,,,,
+T5269986,B,Business,"good day my payment of $610 to Harbor Gate Lines is ""held for review"" since 30 July. why? I need it to go today",0,,0,0,Vladislav D.,y,,,,,
+T4573663,B,Start,"Hi, Customer says he paid $3,900, I do not see it. how long does it take? The payer sent us a receipt with a bank mark. Thanks a lot.",0,,0,0,Vladislav D.,y,,,,,
+T3944258,B,Start,"will a payment of $25,570 sent on Friday evening arrive the next morning, It is a tax payment.",0,,0,0,Vladislav D.,y,,,,,
+T6583488,B,Start,"wrote on 3 August, no real answer. I read the table. I still can not tell which column is mine. I only found out from the statement. I need a human, not a macro.",1,which_bundle,0,0,Vladislav D.,y,,,,,
+T8359691,B,Start,"good day i asked the same thing on 16 july and the answer did not help. can i get an overdraft of $126? turnover is about $33,000 a month.",0,,0,0,Vladislav D.,y,,,,,
+T7959275,B,Pro,"Payemnt order of 19 July for $1,210 has the status ""Held"". We have received no explanation. Please advise what is required. It is an ordinary supplier, we pay them every month. ??",0,,0,0,Vladislav D.,y,,,,,
+T4163461,B,Start,"Hello! Payment order of 14 July for $600 has the status ""Held"". We have received no explanation. Please advise what is required. I did not get any message from the bank. The shop is open seven days a week. Thank you in advance.",0,,0,0,Vladislav D.,y,,,,,
+T5134197,B,Business,"Again: payment of $1,840 to Cedar Hill Rentals sent on 17.07 has not arrived. They will not ship until the money arrives. The status in the app says Executed. We make furniture to order, payments are large but rare. I am seriously thinking about another bank.",0,close_account,0,0,Vladislav D.,y,,,,,
+T2115050,B,Pro,"Hello, Please recall payment order of 5 August for $11,540: it was sent twice by mistake. The accountant clicked twice. It was a few minutes ago. Thanks!",0,,0,0,Vladislav D.,y,,,,,
+T7163897,B,Trade,Good morning. Acquiring settlement for 02.08 in the amount of $650 has not been received. Please check. Suppliers are paid from this money. It is a small shop near the market. Thank you in advance.,0,,0,0,Vladislav D.,y,,,,,
+T4152926,B,Trade,"hi. my card sales last month were about $1,500, and now an extra $18 is taken. Is it a fine? ??",1,surcharge,0,0,Vladislav D.,y,,,,,
+T3887899,B,Trade,"pls help. $420 was taken back from my account, ""disputed operation"". what is this, We have the receipt and the delivery note. pls answer",0,,0,0,Vladislav D.,y,,,,,
+T3106724,B,Start,"Hi, Switch me to Start please, $5 a month is not worth it for us. Can it be done from today and not from next month? Thank you in advance.",1,switch,0,0,Vladislav D.,y,,,,,
+T1022817,B,Trade,"Once more. your colleague wrote ""payments take one working day"". It has been 5 days. $3,000 to Vesta Textile. This is the second time this month. The kitchen suppliers want to be paid on delivery. This is unacceptable.",0,,0,0,Vladislav D.,y,,,,,
+T7952188,B,Start,"Good morning. The supplier is asking where the payment is. $440, 28.07, Lumen Studio. Third time I am writing. Thanks a lot.",0,,0,0,Vladislav D.,y,,,,,
+T6540113,B,Trade,"Hi, The electronic signature certificate expires on 12 July. How do we renew it? Last year someone from the bank did it for us.",0,,0,0,Vladislav D.,y,,,,,
+T2417540,B,Trade,"Again: my card sales last month were about $2,600, and now an extra $18 is taken. Is it a fine? We mostly get paid by transfer, cards are rare. Nobody told me there is a minimum. This is unacceptable.",1,surcharge,0,0,Vladislav D.,y,,,,,
+T8027575,B,Business,"Hello! Any news on the payment to Marlin Foods? $7,060 from 06.07. They will not ship until the money arrives. Raw materials have to be paid this week. Thanks!",0,,0,0,Vladislav D.,y,,,,,
+T9153692,B,Business,"Subject: RE: the business card
+Once more. business card declined at the wholesaler, limit? The purchase was $222. How many times do I have to ask?",0,,0,0,Vladislav D.,y,,,,,
+T4556709,B,Business,"Listen, any news on the payment to Kite Logistics? $8,510 from 13 August. This is the second time this month. I can send the payment order if needed. I am seriously thinking about another bank.",0,close_account,0,0,Vladislav D.,y,,,,,
+T6099356,B,Business,"hi payment of $3,620 to Oak Barrel Drinks sent on 13 July has not arrived. I can send the payment order if needed. ??",0,,0,0,Vladislav D.,y,,,,,

@@ -1,0 +1,334 @@
+pilot_ticket,source_ticket,day,operator_id,operator_group,bundle,asks,draft_flags,outcome,handling_min,draft_wrong_money,sent_wrong_money,second_line,rating,wrote_again_7d
+P-0001,T3663154,2026-11-16,OP-226,experienced,Pro,fee_rise,,light edit,15.3,0,0,0,,1
+P-0002,T8854882,2026-11-17,OP-437,experienced,Trade,acq_surcharge;charge,check,sent unchanged,3.2,0,0,0,3,0
+P-0003,T1365272,2026-11-18,OP-922,experienced,Trade,acq_surcharge;charge,check,heavy edit,5.2,0,0,0,,0
+P-0004,T2818565,2026-11-19,OP-485,hired 2026,Pro,close_account;cert,retention,heavy edit,9.8,0,0,0,,0
+P-0005,T1593582,2026-11-20,OP-636,hired 2026,Business,fee_rise;chaser,,sent unchanged,3.1,0,0,0,,0
+P-0006,T9131381,2026-11-16,OP-417,hired 2026,Trade,switch,,light edit,5.0,0,0,0,,0
+P-0007,T1563186,2026-11-17,OP-226,experienced,Trade,charge,,light edit,15.4,0,0,0,5,0
+P-0008,T3388262,2026-11-18,OP-437,experienced,Business,fee_rise;chaser,,light edit,2.0,0,0,0,,0
+P-0009,T5780435,2026-11-19,OP-922,experienced,Business,which_bundle;why_bundle;fee_rise,,sent unchanged,19.6,0,0,0,,0
+P-0010,T7540112,2026-11-20,OP-485,hired 2026,Trade,cert,,sent unchanged,6.6,0,0,0,,1
+P-0011,T8150699,2026-11-16,OP-636,hired 2026,Business,fee_rise;chaser,,light edit,4.2,0,0,0,4,0
+P-0012,T2178875,2026-11-17,OP-417,hired 2026,Trade,which_bundle;why_bundle,,light edit,12.3,0,0,0,,0
+P-0013,T6301522,2026-11-18,OP-226,experienced,Start,which_bundle,,light edit,26.1,0,0,0,4,0
+P-0014,T8227144,2026-11-19,OP-437,experienced,Business,fee_rise,,sent unchanged,5.6,0,0,0,,0
+P-0015,T7209941,2026-11-20,OP-922,experienced,Trade,switch,,sent unchanged,19.3,0,0,0,,0
+P-0016,T5243093,2026-11-16,OP-485,hired 2026,Start,fee_rise;charge,,sent unchanged,12.7,0,0,0,,0
+P-0017,T1110551,2026-11-17,OP-636,hired 2026,Business,refund;why_bundle,second line,sent unchanged,7.5,0,0,1,5,0
+P-0018,T6510434,2026-11-18,OP-417,hired 2026,Trade,acq_surcharge,check,light edit,9.6,0,0,0,,0
+P-0019,T4008511,2026-11-19,OP-226,experienced,Start,chaser,check,sent unchanged,3.3,0,0,0,,0
+P-0020,T4101515,2026-11-20,OP-437,experienced,Business,refund;chaser,second line,sent unchanged,2.1,0,0,1,5,1
+P-0021,T2718900,2026-11-16,OP-922,experienced,Start,fee_rise;chaser,,sent unchanged,3.4,0,0,0,5,0
+P-0022,T2230169,2026-11-17,OP-485,hired 2026,Start,payments,,light edit,3.5,0,0,0,,0
+P-0023,T3003863,2026-11-18,OP-636,hired 2026,Business,why_bundle;charge,,sent unchanged,6.4,0,0,0,,0
+P-0024,T7729158,2026-11-19,OP-417,hired 2026,Business,why_bundle;fee_rise;charge,,sent unchanged,10.7,0,0,0,,1
+P-0025,T8051916,2026-11-20,OP-226,experienced,Trade,switch,,sent unchanged,19.3,0,0,0,,0
+P-0026,T9100980,2026-11-16,OP-437,experienced,Business,which_bundle;why_bundle,not covered,heavy edit,26.8,0,0,0,,0
+P-0027,T5762440,2026-11-17,OP-922,experienced,Trade,acq_surcharge;charge,check,light edit,11.1,0,0,0,,0
+P-0028,T9849633,2026-11-18,OP-485,hired 2026,Trade,acq_surcharge;charge,check,light edit,5.8,0,0,0,,0
+P-0029,T2636858,2026-11-19,OP-636,hired 2026,Business,switch,,light edit,4.8,0,0,0,,0
+P-0030,T8282706,2026-11-20,OP-417,hired 2026,Business,fee_rise;chaser,,sent unchanged,2.8,0,0,0,,0
+P-0031,T6614638,2026-11-16,OP-226,experienced,Business,switch,,light edit,13.8,0,0,0,,0
+P-0032,T5307465,2026-11-17,OP-437,experienced,Start,fee_rise,,sent unchanged,16.5,0,0,0,4,0
+P-0033,T5602240,2026-11-18,OP-922,experienced,Trade,acq_surcharge,check,heavy edit,8.7,0,0,0,,0
+P-0034,T5460355,2026-11-19,OP-485,hired 2026,Start,fee_rise;charge,,sent unchanged,9.9,0,0,0,,0
+P-0035,T1032542,2026-11-20,OP-636,hired 2026,Trade,acq_surcharge;chaser,check,sent unchanged,2.2,0,0,0,,0
+P-0036,T5192964,2026-11-16,OP-417,hired 2026,Trade,acq_surcharge;charge,check;not covered,light edit,34.4,0,0,0,,0
+P-0037,T7749298,2026-11-17,OP-226,experienced,Pro,indiv,,sent unchanged,22.1,0,0,0,,1
+P-0038,T3936781,2026-11-18,OP-437,experienced,Trade,told_wrong;switch,complaint,sent unchanged,13.3,0,0,0,5,1
+P-0039,T5000146,2026-11-19,OP-922,experienced,Trade,refund;told_wrong;acq_surcharge,check;complaint;second line,light edit,8.1,0,0,1,,0
+P-0040,T5151393,2026-11-20,OP-485,hired 2026,Trade,told_wrong;switch,complaint,light edit,13.9,0,0,0,4,0
+P-0041,T3298901,2026-11-16,OP-636,hired 2026,Business,why_bundle;fee_rise,,light edit,8.7,0,0,0,1,0
+P-0042,T3212327,2026-11-17,OP-417,hired 2026,Trade,acq_surcharge;charge,check,sent unchanged,4.6,0,0,0,5,0
+P-0043,T6741885,2026-11-18,OP-226,experienced,Pro,which_bundle,,sent unchanged,10.7,0,0,0,4,0
+P-0044,T6397180,2026-11-19,OP-437,experienced,Business,which_bundle;why_bundle,,sent unchanged,22.9,0,0,0,,0
+P-0045,T2210126,2026-11-20,OP-922,experienced,Trade,acq_rate,,sent unchanged,18.2,0,0,0,3,0
+P-0046,T4086038,2026-11-16,OP-485,hired 2026,Business,fee_rise,,sent unchanged,8.9,0,0,0,4,0
+P-0047,T6221039,2026-11-17,OP-636,hired 2026,Trade,acq_surcharge;charge,check,light edit,20.6,0,0,0,,0
+P-0048,T3952218,2026-11-18,OP-417,hired 2026,Business,cert,,light edit,11.3,0,0,0,,0
+P-0049,T5831142,2026-11-19,OP-226,experienced,Trade,charge,,sent unchanged,20.1,0,0,0,,0
+P-0050,T8081624,2026-11-20,OP-437,experienced,Start,fee_rise,,taken over,16.3,0,0,0,,0
+P-0051,T1330287,2026-11-16,OP-922,experienced,Trade,cert,,sent unchanged,11.1,0,0,0,,0
+P-0052,T7174966,2026-11-17,OP-485,hired 2026,Trade,refund;close_account,retention;second line,taken over,15.7,0,0,1,,0
+P-0053,T3591556,2026-11-18,OP-636,hired 2026,Start,which_bundle;why_bundle,,sent unchanged,14.6,0,0,0,,1
+P-0054,T6729060,2026-11-19,OP-417,hired 2026,Trade,acq_surcharge,check,sent unchanged,7.3,0,0,0,,0
+P-0055,T4530449,2026-11-20,OP-226,experienced,Start,fee_rise;chaser,,sent unchanged,5.1,0,0,0,,0
+P-0056,T4885238,2026-11-16,OP-437,experienced,Trade,fee_rise;chaser,,sent unchanged,4.3,0,0,0,,0
+P-0057,T2731694,2026-11-17,OP-922,experienced,Trade,close_account,retention,sent unchanged,9.2,0,0,0,,0
+P-0058,T9662774,2026-11-18,OP-485,hired 2026,Trade,refund;chaser,second line,sent unchanged,5.3,0,0,1,,0
+P-0059,T5920483,2026-11-19,OP-636,hired 2026,Trade,acq_surcharge,check,light edit,14.3,0,0,0,,0
+P-0060,T7371406,2026-11-20,OP-417,hired 2026,Start,fee_rise;cert,,light edit,8.6,0,0,0,,0
+P-0061,T7949248,2026-11-16,OP-226,experienced,Business,fee_rise;cashin,,light edit,8.7,0,0,0,5,1
+P-0062,T6127637,2026-11-17,OP-437,experienced,Trade,acq_surcharge,check,sent unchanged,16.2,0,0,0,3,0
+P-0063,T9810240,2026-11-18,OP-922,experienced,Business,switch,,sent unchanged,14.4,0,0,0,,0
+P-0064,T7443695,2026-11-19,OP-485,hired 2026,Trade,refund;close_account,retention;second line,sent unchanged,15.9,0,0,1,,0
+P-0065,T8802760,2026-11-20,OP-636,hired 2026,Business,charge,,light edit,5.8,0,0,0,,0
+P-0066,T5407620,2026-11-16,OP-417,hired 2026,Trade,charge,,sent unchanged,32.2,0,0,0,5,1
+P-0067,T2148815,2026-11-17,OP-226,experienced,Trade,payments,,heavy edit,6.8,0,0,0,,0
+P-0068,T6846099,2026-11-18,OP-437,experienced,Trade,cert,,sent unchanged,7.7,0,0,0,5,1
+P-0069,T9515384,2026-11-19,OP-922,experienced,Trade,refund;close_account,retention;second line,sent unchanged,10.3,0,0,1,,0
+P-0070,T2009711,2026-11-20,OP-485,hired 2026,Business,why_bundle;charge,,light edit,10.5,0,0,0,,1
+P-0071,T5293653,2026-11-16,OP-636,hired 2026,Trade,switch,,heavy edit,9.7,0,0,0,5,0
+P-0072,T4536719,2026-11-17,OP-417,hired 2026,Trade,acq_surcharge;charge,check,light edit,4.3,0,0,0,,0
+P-0073,T5965294,2026-11-18,OP-226,experienced,Trade,cert,,sent unchanged,3.5,0,0,0,,0
+P-0074,T8248449,2026-11-19,OP-437,experienced,Business,told_wrong;payments;close_account,complaint;retention,sent unchanged,11.0,0,0,0,,0
+P-0075,T2329864,2026-11-20,OP-922,experienced,Business,told_wrong;switch,complaint,sent unchanged,6.7,0,0,0,5,0
+P-0076,T3726062,2026-11-16,OP-485,hired 2026,Trade,acq_surcharge,check,light edit,9.5,0,0,0,,0
+P-0077,T1060966,2026-11-17,OP-636,hired 2026,Business,charge,,light edit,6.1,0,0,0,,0
+P-0078,T6503300,2026-11-18,OP-417,hired 2026,Start,cert,,sent unchanged,9.1,0,0,0,5,0
+P-0079,T2370812,2026-11-19,OP-226,experienced,Trade,indiv,not covered,heavy edit,6.3,0,0,0,5,0
+P-0080,T5351790,2026-11-20,OP-437,experienced,Trade,acq_surcharge;charge,check,light edit,4.9,0,0,0,5,0
+P-0081,T3787688,2026-11-16,OP-922,experienced,Trade,charge,,heavy edit,16.4,0,0,0,,0
+P-0082,T7239206,2026-11-17,OP-485,hired 2026,Trade,refund,second line,light edit,18.7,0,0,1,,1
+P-0083,T1233854,2026-11-18,OP-636,hired 2026,Trade,charge,,heavy edit,15.2,0,0,0,5,0
+P-0084,T8387571,2026-11-19,OP-417,hired 2026,Trade,fee_rise,,sent unchanged,12.6,0,0,0,,0
+P-0085,T8586607,2026-11-20,OP-226,experienced,Trade,acq_surcharge;charge,check,sent unchanged,27.1,0,0,0,,0
+P-0086,T9887445,2026-11-16,OP-437,experienced,Business,switch,,light edit,6.5,0,0,0,,0
+P-0087,T7861192,2026-11-17,OP-922,experienced,Trade,acq_surcharge,check,sent unchanged,16.0,0,0,0,,0
+P-0088,T8792077,2026-11-18,OP-485,hired 2026,Start,switch,,sent unchanged,12.9,0,0,0,,1
+P-0089,T1101190,2026-11-19,OP-636,hired 2026,Business,fee_rise;cashin,,sent unchanged,3.6,0,0,0,,0
+P-0090,T7769635,2026-11-20,OP-417,hired 2026,Trade,acq_rate,,sent unchanged,4.8,0,0,0,5,0
+P-0091,T3526386,2026-11-16,OP-226,experienced,Start,cert,,sent unchanged,11.8,0,0,0,,1
+P-0092,T2663088,2026-11-17,OP-437,experienced,Trade,acq_rate,,sent unchanged,6.6,0,0,0,,0
+P-0093,T2104039,2026-11-18,OP-922,experienced,Trade,indiv,,sent unchanged,9.5,0,0,0,,0
+P-0094,T1816880,2026-11-19,OP-485,hired 2026,Business,fee_rise,,light edit,14.6,0,0,0,,0
+P-0095,T4387575,2026-11-20,OP-636,hired 2026,Business,fee_rise;chaser,,sent unchanged,4.8,0,0,0,4,0
+P-0096,T3649413,2026-11-16,OP-417,hired 2026,Business,why_bundle;charge,,sent unchanged,8.9,0,0,0,,0
+P-0097,T8468291,2026-11-17,OP-226,experienced,Trade,charge,,sent unchanged,5.1,0,0,0,5,0
+P-0098,T4134067,2026-11-18,OP-437,experienced,Business,fee_rise;cashout,,light edit,13.1,0,0,0,,1
+P-0099,T4540571,2026-11-19,OP-922,experienced,Trade,why_bundle;which_bundle,,light edit,4.9,0,0,0,,1
+P-0100,T6625771,2026-11-20,OP-485,hired 2026,Trade,switch,,sent unchanged,6.1,0,0,0,4,1
+P-0101,T9475046,2026-11-16,OP-636,hired 2026,Trade,told_wrong;switch;cert,complaint,heavy edit,8.0,0,0,0,,0
+P-0102,T1070973,2026-11-17,OP-417,hired 2026,Business,fee_rise;chaser,,heavy edit,7.5,0,0,0,,1
+P-0103,T8680367,2026-11-18,OP-226,experienced,Business,told_wrong;cashout,complaint,sent unchanged,7.2,0,0,0,,0
+P-0104,T3621274,2026-11-19,OP-437,experienced,Trade,close_account,retention,light edit,5.5,0,0,0,,0
+P-0105,T7442970,2026-11-20,OP-922,experienced,Pro,refund;switch,second line,sent unchanged,10.6,0,0,1,4,0
+P-0106,T3894226,2026-11-16,OP-485,hired 2026,Business,told_wrong;fee_rise;cashout,complaint,light edit,7.2,0,0,0,,0
+P-0107,T6096777,2026-11-17,OP-636,hired 2026,Trade,acq_surcharge,check,sent unchanged,16.3,0,0,0,,0
+P-0108,T1793547,2026-11-18,OP-417,hired 2026,Business,which_bundle;why_bundle;fee_rise,,light edit,18.5,0,0,0,,0
+P-0109,T5340089,2026-11-19,OP-226,experienced,Pro,charge,,light edit,6.3,0,0,0,5,1
+P-0110,T5218201,2026-11-20,OP-437,experienced,Trade,acq_surcharge,check,sent unchanged,6.4,0,0,0,,0
+P-0111,T6792778,2026-11-16,OP-922,experienced,Business,cert,,sent unchanged,13.1,0,0,0,5,0
+P-0112,T2602069,2026-11-17,OP-485,hired 2026,Business,fee_rise;cashout,,sent unchanged,13.9,0,0,0,,1
+P-0113,T7425527,2026-11-18,OP-636,hired 2026,Business,chaser,check,sent unchanged,4.5,0,0,0,,0
+P-0114,T3480639,2026-11-19,OP-417,hired 2026,Trade,acq_surcharge,check,taken over,16.9,0,0,0,,0
+P-0115,T5326145,2026-11-20,OP-226,experienced,Business,which_bundle;why_bundle,,sent unchanged,6.3,0,0,0,5,1
+P-0116,T3889686,2026-11-16,OP-437,experienced,Start,fee_rise,,sent unchanged,15.5,0,0,0,,0
+P-0117,T8250632,2026-11-17,OP-922,experienced,Start,fee_rise,,sent unchanged,8.7,0,0,0,,0
+P-0118,T8944599,2026-11-18,OP-485,hired 2026,Start,which_bundle,,sent unchanged,8.1,0,0,0,,0
+P-0119,T4952494,2026-11-19,OP-636,hired 2026,Business,switch,,heavy edit,13.6,0,0,0,,0
+P-0120,T8233674,2026-11-20,OP-417,hired 2026,Business,cert,,heavy edit,11.8,0,0,0,,0
+P-0121,T5628852,2026-11-16,OP-226,experienced,Business,refund;why_bundle,second line,sent unchanged,9.8,0,0,1,,0
+P-0122,T9816637,2026-11-17,OP-437,experienced,Start,which_bundle,,light edit,15.2,0,0,0,,0
+P-0123,T5959355,2026-11-18,OP-922,experienced,Trade,acq_surcharge,check,light edit,20.3,0,0,0,,0
+P-0124,T8403194,2026-11-19,OP-485,hired 2026,Trade,acq_surcharge;chaser,check,light edit,4.4,0,0,0,,0
+P-0125,T8597170,2026-11-20,OP-636,hired 2026,Business,fee_rise;indiv,,sent unchanged,4.8,0,0,0,,1
+P-0126,T2975362,2026-11-16,OP-417,hired 2026,Trade,acq_surcharge;charge,check,heavy edit,20.3,0,0,0,4,0
+P-0127,T3080857,2026-11-17,OP-226,experienced,Business,told_wrong;indiv,complaint,sent unchanged,6.8,0,0,0,,0
+P-0128,T2495446,2026-11-18,OP-437,experienced,Business,chaser,check,light edit,4.3,0,0,0,3,0
+P-0129,T3205897,2026-11-19,OP-922,experienced,Trade,acq_surcharge;charge,check,heavy edit,12.0,0,0,0,5,1
+P-0130,T3080641,2026-11-20,OP-485,hired 2026,Trade,close_account,not covered;retention,light edit,9.2,0,0,0,,0
+P-0131,T5333087,2026-11-16,OP-636,hired 2026,Trade,switch,,light edit,5.5,0,0,0,5,0
+P-0132,T1951277,2026-11-17,OP-417,hired 2026,Trade,payments,,sent unchanged,5.5,0,0,0,4,1
+P-0133,T2040795,2026-11-18,OP-226,experienced,Pro,fee_rise;charge,,sent unchanged,7.2,0,0,0,5,1
+P-0134,T4693566,2026-11-19,OP-437,experienced,Trade,payments;chaser,,sent unchanged,2.4,0,0,0,5,0
+P-0135,T5042659,2026-11-20,OP-922,experienced,Business,why_bundle,,sent unchanged,9.2,0,0,0,3,0
+P-0136,T4820588,2026-11-16,OP-485,hired 2026,Trade,switch,,sent unchanged,14.4,0,0,0,4,1
+P-0137,T8566525,2026-11-17,OP-636,hired 2026,Trade,charge,,heavy edit,17.3,0,0,0,,0
+P-0138,T6539922,2026-11-18,OP-417,hired 2026,Start,why_bundle;fee_rise,,sent unchanged,15.2,0,0,0,,0
+P-0139,T4866920,2026-11-19,OP-226,experienced,Start,fee_rise;charge,,light edit,19.2,0,0,0,,0
+P-0140,T7906773,2026-11-20,OP-437,experienced,Start,why_bundle;charge,,light edit,19.4,0,0,0,,0
+P-0141,T1635412,2026-11-16,OP-922,experienced,Trade,acq_surcharge,check,light edit,16.6,0,0,0,,0
+P-0142,T5335922,2026-11-17,OP-485,hired 2026,Start,fee_rise,,sent unchanged,2.9,0,0,0,5,0
+P-0143,T6256374,2026-11-18,OP-636,hired 2026,Business,which_bundle,,sent unchanged,14.7,0,0,0,,0
+P-0144,T4627393,2026-11-19,OP-417,hired 2026,Trade,refund;why_bundle,second line,light edit,19.9,0,0,1,,0
+P-0145,T5279501,2026-11-20,OP-226,experienced,Start,which_bundle;why_bundle,,sent unchanged,11.3,0,0,0,,0
+P-0146,T4468225,2026-11-16,OP-437,experienced,Trade,acq_surcharge;charge,check,light edit,29.1,0,0,0,5,0
+P-0147,T1119821,2026-11-17,OP-922,experienced,Pro,payments,,sent unchanged,9.0,0,0,0,,0
+P-0148,T2744779,2026-11-18,OP-485,hired 2026,Business,chaser;which_bundle,,sent unchanged,3.0,0,0,0,,0
+P-0149,T4876311,2026-11-19,OP-636,hired 2026,Business,cashout,,sent unchanged,14.6,0,0,0,5,0
+P-0150,T8367639,2026-11-20,OP-417,hired 2026,Business,switch,,light edit,8.4,0,0,0,5,1
+P-0151,T2401210,2026-11-16,OP-226,experienced,Business,told_wrong;payments,complaint,sent unchanged,20.8,0,0,0,5,0
+P-0152,T3481668,2026-11-17,OP-437,experienced,Business,refund,second line,light edit,23.2,0,0,1,,0
+P-0153,T8739180,2026-11-18,OP-922,experienced,Trade,acq_surcharge;chaser,check,sent unchanged,4.6,0,0,0,,0
+P-0154,T8928756,2026-11-19,OP-485,hired 2026,Trade,fee_rise,,sent unchanged,4.0,0,0,0,,0
+P-0155,T4270360,2026-11-20,OP-636,hired 2026,Trade,fee_rise;cert,,sent unchanged,9.8,0,0,0,5,0
+P-0156,T3375861,2026-11-16,OP-417,hired 2026,Start,cert,,sent unchanged,5.4,0,0,0,,0
+P-0157,T2794417,2026-11-17,OP-226,experienced,Start,charge,,light edit,7.8,0,0,0,,0
+P-0158,T5880649,2026-11-18,OP-437,experienced,Trade,acq_surcharge,check,sent unchanged,9.9,0,0,0,4,0
+P-0159,T8464681,2026-11-19,OP-922,experienced,Trade,fee_rise;cert,,sent unchanged,11.3,0,0,0,,0
+P-0160,T4403957,2026-11-20,OP-485,hired 2026,Start,fee_rise;card,,sent unchanged,15.3,0,0,0,5,0
+P-0161,T7846697,2026-11-16,OP-636,hired 2026,Trade,acq_surcharge;charge,check,sent unchanged,3.5,0,0,0,,1
+P-0162,T6778880,2026-11-17,OP-417,hired 2026,Trade,acq_rate,,sent unchanged,6.4,0,0,0,,0
+P-0163,T1853600,2026-11-18,OP-226,experienced,Trade,payments;which_bundle;charge,,sent unchanged,9.7,0,0,0,,0
+P-0164,T5408703,2026-11-19,OP-437,experienced,Start,which_bundle;why_bundle,,sent unchanged,18.9,0,0,0,,1
+P-0165,T5828859,2026-11-20,OP-922,experienced,Trade,why_bundle,,sent unchanged,11.9,0,0,0,,0
+P-0166,T4788821,2026-11-16,OP-485,hired 2026,Trade,fee_rise,,taken over,12.5,0,0,0,1,1
+P-0167,T8580822,2026-11-17,OP-636,hired 2026,Trade,acq_surcharge;charge,check,sent unchanged,10.7,0,0,0,,0
+P-0168,T1741072,2026-11-18,OP-417,hired 2026,Trade,refund;why_bundle;close_account,retention;second line,light edit,12.5,0,0,1,,1
+P-0169,T3216183,2026-11-19,OP-226,experienced,Business,fee_rise;chaser,,sent unchanged,5.4,0,0,0,5,1
+P-0170,T3116508,2026-11-20,OP-437,experienced,Business,which_bundle,,sent unchanged,12.6,0,0,0,,0
+P-0171,T7004639,2026-11-16,OP-922,experienced,Business,charge,,sent unchanged,3.8,0,0,0,5,0
+P-0172,T8839282,2026-11-17,OP-485,hired 2026,Business,payments,,heavy edit,4.4,0,0,0,,1
+P-0173,T1329128,2026-11-18,OP-636,hired 2026,Trade,refund;why_bundle;close_account,retention;second line,light edit,10.1,0,0,1,3,0
+P-0174,T8173595,2026-11-19,OP-417,hired 2026,Business,which_bundle,,heavy edit,18.2,0,0,0,4,0
+P-0175,T1484233,2026-11-20,OP-226,experienced,Trade,which_bundle,,sent unchanged,8.7,0,0,0,,0
+P-0176,T8999199,2026-11-16,OP-437,experienced,Start,cert,,sent unchanged,9.0,0,0,0,,0
+P-0177,T7024224,2026-11-17,OP-922,experienced,Start,switch,,light edit,11.0,0,0,0,,0
+P-0178,T6569032,2026-11-18,OP-485,hired 2026,Business,which_bundle;why_bundle,,sent unchanged,12.0,0,0,0,5,0
+P-0179,T2434074,2026-11-19,OP-636,hired 2026,Trade,acq_surcharge,check,sent unchanged,23.2,0,0,0,,1
+P-0180,T2392845,2026-11-20,OP-417,hired 2026,Trade,acq_surcharge,check,sent unchanged,15.6,0,0,0,,0
+P-0181,T4723261,2026-11-16,OP-226,experienced,Business,fee_rise;chaser,,light edit,4.2,0,0,0,,0
+P-0182,T5070321,2026-11-17,OP-437,experienced,Start,charge,,light edit,7.3,0,0,0,,1
+P-0183,T5376336,2026-11-18,OP-922,experienced,Business,which_bundle;why_bundle,,light edit,31.0,0,0,0,,0
+P-0184,T9707837,2026-11-19,OP-485,hired 2026,Business,why_bundle,,sent unchanged,7.8,0,0,0,,1
+P-0185,T1999542,2026-11-20,OP-636,hired 2026,Business,why_bundle,,taken over,9.3,0,0,0,,0
+P-0186,T9159048,2026-11-16,OP-417,hired 2026,Business,why_bundle;charge,,heavy edit,15.6,0,0,0,,0
+P-0187,T2368730,2026-11-17,OP-226,experienced,Trade,why_bundle,,sent unchanged,17.9,0,0,0,,0
+P-0188,T6290675,2026-11-18,OP-437,experienced,Business,which_bundle,,light edit,5.8,0,0,0,,0
+P-0189,T5393136,2026-11-19,OP-922,experienced,Business,which_bundle;why_bundle,,sent unchanged,12.2,0,0,0,,0
+P-0190,T4094253,2026-11-20,OP-485,hired 2026,Trade,which_bundle;why_bundle,,sent unchanged,10.6,0,0,0,,0
+P-0191,T3775507,2026-11-16,OP-636,hired 2026,Business,overdraft,not verified,sent unchanged,7.0,0,0,0,,0
+P-0192,T4451395,2026-11-17,OP-417,hired 2026,Trade,acq_surcharge,check,light edit,2.9,0,0,0,,0
+P-0193,T2207331,2026-11-18,OP-226,experienced,Business,why_bundle;fee_rise;charge,,sent unchanged,13.1,0,0,0,,0
+P-0194,T3936439,2026-11-19,OP-437,experienced,Business,why_bundle;fee_rise,,sent unchanged,15.8,0,0,0,5,0
+P-0195,T3413212,2026-11-20,OP-922,experienced,Trade,why_bundle;which_bundle,,sent unchanged,7.8,0,0,0,,0
+P-0196,T6639065,2026-11-16,OP-485,hired 2026,Business,which_bundle,,light edit,10.0,0,0,0,,1
+P-0197,T6935569,2026-11-17,OP-636,hired 2026,Trade,acq_surcharge;charge,check,light edit,7.5,0,0,0,,0
+P-0198,T5875174,2026-11-18,OP-417,hired 2026,Trade,refund;why_bundle,second line,heavy edit,10.8,0,0,1,,1
+P-0199,T6898583,2026-11-19,OP-226,experienced,Start,why_bundle;fee_rise;charge,,light edit,9.9,0,0,0,,0
+P-0200,T3148168,2026-11-20,OP-437,experienced,Business,fee_rise,,light edit,15.0,0,0,0,,1
+P-0201,T5401792,2026-11-16,OP-922,experienced,Business,why_bundle;fee_rise,,sent unchanged,22.2,0,0,0,,0
+P-0202,T3100617,2026-11-17,OP-485,hired 2026,Trade,refund;close_account,retention;second line,light edit,11.7,0,0,1,,0
+P-0203,T3066489,2026-11-18,OP-636,hired 2026,Business,which_bundle,,sent unchanged,9.6,0,0,0,,1
+P-0204,T1773350,2026-11-19,OP-417,hired 2026,Start,why_bundle,,sent unchanged,8.8,0,0,0,,1
+P-0205,T6576520,2026-11-20,OP-226,experienced,Business,why_bundle;fee_rise;charge,,sent unchanged,15.8,0,0,0,,1
+P-0206,T9966069,2026-11-16,OP-437,experienced,Trade,switch,,heavy edit,8.2,0,0,0,,0
+P-0207,T1795883,2026-11-17,OP-922,experienced,Trade,fee_rise;chaser,,sent unchanged,4.1,0,0,0,,1
+P-0208,T3880269,2026-11-18,OP-485,hired 2026,Trade,fee_rise;cashin,,sent unchanged,10.5,0,0,0,,0
+P-0209,T3705380,2026-11-19,OP-636,hired 2026,Business,which_bundle;why_bundle;fee_rise,,light edit,18.6,0,0,0,,1
+P-0210,T8669097,2026-11-20,OP-417,hired 2026,Trade,cert,,sent unchanged,9.5,0,0,0,,0
+P-0211,T1301774,2026-11-16,OP-226,experienced,Business,refund;why_bundle,second line,sent unchanged,7.6,0,0,1,5,0
+P-0212,T5719604,2026-11-17,OP-437,experienced,Business,refund,second line,sent unchanged,13.1,0,0,1,,1
+P-0213,T3639099,2026-11-18,OP-922,experienced,Trade,cert,,sent unchanged,7.6,0,0,0,,1
+P-0214,T8305391,2026-11-19,OP-485,hired 2026,Trade,charge,,sent unchanged,13.6,0,0,0,,0
+P-0215,T2313714,2026-11-20,OP-636,hired 2026,Business,charge,,sent unchanged,13.1,0,0,0,,0
+P-0216,T6634572,2026-11-16,OP-417,hired 2026,Business,close_account;cert,retention,heavy edit,5.6,0,0,0,,0
+P-0217,T7854491,2026-11-17,OP-226,experienced,Business,fee_rise;chaser,,light edit,3.9,0,0,0,,0
+P-0218,T7132211,2026-11-18,OP-437,experienced,Start,cert,,heavy edit,18.0,0,1,0,4,0
+P-0219,T6395877,2026-11-19,OP-922,experienced,Trade,why_bundle;fee_rise,,sent unchanged,10.7,0,0,0,,0
+P-0220,T5945367,2026-11-20,OP-485,hired 2026,Pro,cert,,sent unchanged,6.5,0,0,0,,0
+P-0221,T9480562,2026-11-16,OP-636,hired 2026,Business,fee_rise;charge,,light edit,7.7,0,0,0,,0
+P-0222,T3495324,2026-11-17,OP-417,hired 2026,Trade,switch,,light edit,13.8,0,0,0,4,1
+P-0223,T3716292,2026-11-18,OP-226,experienced,Start,which_bundle,,sent unchanged,5.2,0,0,0,,0
+P-0224,T7657898,2026-11-19,OP-437,experienced,Trade,fee_rise,,heavy edit,8.9,0,0,0,4,0
+P-0225,T8816928,2026-11-20,OP-922,experienced,Trade,switch;chaser,,sent unchanged,1.9,0,0,0,,1
+P-0226,T6895395,2026-11-16,OP-485,hired 2026,Start,told_wrong;payments,complaint,light edit,12.0,0,0,0,,1
+P-0227,T4572973,2026-11-17,OP-636,hired 2026,Trade,fee_rise;chaser,,sent unchanged,4.7,0,0,0,,0
+P-0228,T2284603,2026-11-18,OP-417,hired 2026,Business,charge,,light edit,7.6,0,0,0,,0
+P-0229,T2131712,2026-11-19,OP-226,experienced,Business,fee_rise;chaser,,heavy edit,3.0,0,0,0,,1
+P-0230,T6526358,2026-11-20,OP-437,experienced,Pro,which_bundle;why_bundle,not verified,sent unchanged,13.8,0,0,0,,0
+P-0231,T4865075,2026-11-16,OP-922,experienced,Trade,fee_rise,,sent unchanged,8.7,0,0,0,,0
+P-0232,T6205585,2026-11-17,OP-485,hired 2026,Trade,which_bundle;why_bundle,,sent unchanged,17.1,0,0,0,,0
+P-0233,T1369296,2026-11-18,OP-636,hired 2026,Business,which_bundle;why_bundle,,sent unchanged,12.4,0,0,0,4,0
+P-0234,T5758892,2026-11-19,OP-417,hired 2026,Trade,charge,,heavy edit,12.2,0,0,0,3,0
+P-0235,T2668114,2026-11-20,OP-226,experienced,Business,refund;cert,second line,heavy edit,13.7,0,0,1,,0
+P-0236,T5076552,2026-11-16,OP-437,experienced,Business,payments,,light edit,16.8,0,0,0,,0
+P-0237,T1309687,2026-11-17,OP-922,experienced,Business,why_bundle,,sent unchanged,5.2,0,0,0,,1
+P-0238,T4030999,2026-11-18,OP-485,hired 2026,Pro,close_account,retention,sent unchanged,9.5,0,0,0,,0
+P-0239,T5817403,2026-11-19,OP-636,hired 2026,Start,told_wrong;payments,complaint,sent unchanged,6.1,0,0,0,,0
+P-0240,T2954116,2026-11-20,OP-417,hired 2026,Trade,fee_rise,,sent unchanged,25.0,0,0,0,,0
+P-0241,T2873340,2026-11-16,OP-226,experienced,Start,cashout,,sent unchanged,9.0,0,0,0,,0
+P-0242,T1768279,2026-11-17,OP-437,experienced,Trade,payments,,sent unchanged,3.4,0,0,0,,1
+P-0243,T3528531,2026-11-18,OP-922,experienced,Trade,fee_rise;charge,,sent unchanged,7.0,0,0,0,,0
+P-0244,T5681215,2026-11-19,OP-485,hired 2026,Trade,which_bundle;why_bundle,,light edit,3.1,0,0,0,,0
+P-0245,T8258022,2026-11-20,OP-636,hired 2026,Business,switch,,sent unchanged,7.0,0,0,0,,0
+P-0246,T2547130,2026-11-16,OP-417,hired 2026,Trade,acq_rate,,sent unchanged,6.6,0,0,0,,1
+P-0247,T6487309,2026-11-17,OP-226,experienced,Trade,acq_rate,,sent unchanged,11.1,0,0,0,5,0
+P-0248,T5764400,2026-11-18,OP-437,experienced,Trade,refund;cert,second line,sent unchanged,7.8,0,0,1,,0
+P-0249,T3415217,2026-11-19,OP-922,experienced,Trade,acq_rate,,sent unchanged,31.0,0,0,0,5,0
+P-0250,T2998311,2026-11-20,OP-485,hired 2026,Business,why_bundle,,sent unchanged,12.9,0,0,0,,0
+P-0251,T6843913,2026-11-16,OP-636,hired 2026,Trade,which_bundle;why_bundle,,sent unchanged,7.8,0,0,0,5,0
+P-0252,T1906284,2026-11-17,OP-417,hired 2026,Business,cert,,sent unchanged,21.1,0,0,0,,1
+P-0253,T7212753,2026-11-18,OP-226,experienced,Trade,acq_surcharge,check,sent unchanged,15.9,0,0,0,,0
+P-0254,T6518336,2026-11-19,OP-437,experienced,Trade,fee_rise,,sent unchanged,18.3,0,0,0,5,0
+P-0255,T2862272,2026-11-20,OP-922,experienced,Business,payments,,light edit,10.8,0,0,0,,0
+P-0256,T1055635,2026-11-16,OP-485,hired 2026,Trade,which_bundle;why_bundle;cert,,sent unchanged,12.8,0,0,0,,0
+P-0257,T4039509,2026-11-17,OP-636,hired 2026,Trade,acq_surcharge,check,sent unchanged,4.6,0,0,0,,0
+P-0258,T1067412,2026-11-18,OP-417,hired 2026,Business,payments,,sent unchanged,7.7,0,0,0,5,0
+P-0259,T4737040,2026-11-19,OP-226,experienced,Trade,charge,,sent unchanged,9.5,0,0,0,,0
+P-0260,T9429435,2026-11-20,OP-437,experienced,Start,cashout,,sent unchanged,13.7,0,0,0,,0
+P-0261,T3282605,2026-11-16,OP-922,experienced,Start,fee_rise;cashin,,sent unchanged,7.2,0,0,0,3,0
+P-0262,T9862447,2026-11-17,OP-485,hired 2026,Business,fee_rise;cashout,,sent unchanged,8.6,0,0,0,,0
+P-0263,T1267653,2026-11-18,OP-636,hired 2026,Business,payments;which_bundle;charge,,sent unchanged,9.4,0,0,0,,1
+P-0264,T1555514,2026-11-19,OP-417,hired 2026,Business,cert,,sent unchanged,4.9,0,0,0,,0
+P-0265,T9036584,2026-11-20,OP-226,experienced,Business,payments,,heavy edit,3.9,0,0,0,,0
+P-0266,T3452003,2026-11-16,OP-437,experienced,Start,which_bundle;why_bundle,,sent unchanged,9.8,0,0,0,,0
+P-0267,T5459324,2026-11-17,OP-922,experienced,Trade,payments,,light edit,6.7,0,0,0,,0
+P-0268,T3275370,2026-11-18,OP-485,hired 2026,Trade,acq_surcharge,check,sent unchanged,7.5,0,0,0,5,0
+P-0269,T8419913,2026-11-19,OP-636,hired 2026,Trade,charge,,light edit,23.3,0,0,0,,0
+P-0270,T4102195,2026-11-20,OP-417,hired 2026,Business,told_wrong;payments,complaint,light edit,5.4,0,0,0,,0
+P-0271,T7476409,2026-11-16,OP-226,experienced,Business,which_bundle,,sent unchanged,4.7,0,0,0,5,0
+P-0272,T7035526,2026-11-17,OP-437,experienced,Business,charge,,sent unchanged,5.9,0,0,0,5,0
+P-0273,T4821131,2026-11-18,OP-922,experienced,Trade,fee_rise,,sent unchanged,11.7,0,0,0,,0
+P-0274,T2458323,2026-11-19,OP-485,hired 2026,Business,cashout,,sent unchanged,9.9,0,0,0,,0
+P-0275,T4332600,2026-11-20,OP-636,hired 2026,Trade,acq_rate,,sent unchanged,8.7,0,0,0,,0
+P-0276,T1283164,2026-11-16,OP-417,hired 2026,Pro,overdraft,not verified,light edit,8.2,0,0,0,,0
+P-0277,T8762673,2026-11-17,OP-226,experienced,Business,why_bundle,,sent unchanged,23.0,0,0,0,5,0
+P-0278,T1104033,2026-11-18,OP-437,experienced,Business,cert,,sent unchanged,13.1,0,0,0,,0
+P-0279,T3487584,2026-11-19,OP-922,experienced,Trade,which_bundle;why_bundle,,sent unchanged,12.5,0,0,0,5,0
+P-0280,T4312400,2026-11-20,OP-485,hired 2026,Trade,which_bundle;close_account,retention,light edit,21.5,0,0,0,,1
+P-0281,T3129929,2026-11-16,OP-636,hired 2026,Pro,which_bundle,,light edit,11.7,0,0,0,4,1
+P-0282,T7858184,2026-11-17,OP-417,hired 2026,Trade,acq_rate,,sent unchanged,8.2,0,0,0,,0
+P-0283,T9108439,2026-11-18,OP-226,experienced,Start,refund;why_bundle,second line,sent unchanged,10.8,0,0,1,3,0
+P-0284,T4016226,2026-11-19,OP-437,experienced,Business,fee_rise;chaser,,sent unchanged,2.9,0,0,0,,1
+P-0285,T3038999,2026-11-20,OP-922,experienced,Business,why_bundle;fee_rise;charge,,light edit,8.4,0,0,0,,0
+P-0286,T8274791,2026-11-16,OP-485,hired 2026,Trade,fee_rise;charge,,sent unchanged,13.0,0,0,0,5,1
+P-0287,T5618566,2026-11-17,OP-636,hired 2026,Start,told_wrong;payments,complaint,sent unchanged,4.5,0,0,0,4,1
+P-0288,T4428342,2026-11-18,OP-417,hired 2026,Trade,acq_surcharge;charge,check,sent unchanged,7.2,0,0,0,,0
+P-0289,T2241029,2026-11-19,OP-226,experienced,Trade,fee_rise,,sent unchanged,22.5,0,0,0,5,0
+P-0290,T1062534,2026-11-20,OP-437,experienced,Start,refund;why_bundle,not covered;second line,taken over,11.6,0,0,1,,1
+P-0291,T8480513,2026-11-16,OP-922,experienced,Business,told_wrong;fee_rise;cert,complaint,sent unchanged,20.8,0,0,0,,0
+P-0292,T8175952,2026-11-17,OP-485,hired 2026,Trade,why_bundle;fee_rise;charge,,light edit,8.1,0,0,0,,0
+P-0293,T9668892,2026-11-18,OP-636,hired 2026,Trade,fee_rise;charge,not covered,light edit,17.8,0,0,0,,0
+P-0294,T2382596,2026-11-19,OP-417,hired 2026,Business,cert,,sent unchanged,8.1,0,0,0,,0
+P-0295,T6662349,2026-11-20,OP-226,experienced,Trade,switch,,light edit,21.9,0,0,0,,0
+P-0296,T9322520,2026-11-16,OP-437,experienced,Trade,acq_surcharge,check,light edit,12.5,0,0,0,3,0
+P-0297,T2062960,2026-11-17,OP-922,experienced,Start,fee_rise,,light edit,14.1,0,0,0,,0
+P-0298,T6316709,2026-11-18,OP-485,hired 2026,Trade,which_bundle;why_bundle;fee_rise,,sent unchanged,12.6,0,0,0,4,0
+P-0299,T8605836,2026-11-19,OP-636,hired 2026,Business,charge,,sent unchanged,17.3,0,0,0,,0
+P-0300,T6503776,2026-11-20,OP-417,hired 2026,Business,which_bundle;why_bundle,,sent unchanged,12.4,0,0,0,5,0
+P-0301,T5186761,2026-11-16,OP-226,experienced,Business,cert,,sent unchanged,20.3,0,0,0,,0
+P-0302,T5846022,2026-11-17,OP-437,experienced,Trade,which_bundle;why_bundle,,heavy edit,25.9,0,0,0,3,0
+P-0303,T9872868,2026-11-18,OP-922,experienced,Pro,refund;close_account,retention;second line,sent unchanged,9.0,0,0,1,5,1
+P-0304,T3477713,2026-11-19,OP-485,hired 2026,Trade,payments,,heavy edit,4.5,0,0,0,,1
+P-0305,T6799508,2026-11-20,OP-636,hired 2026,Trade,charge,,sent unchanged,11.8,0,0,0,,0
+P-0306,T9085952,2026-11-16,OP-417,hired 2026,Trade,refund;close_account,retention;second line,taken over,10.4,0,0,1,,0
+P-0307,T7809114,2026-11-17,OP-226,experienced,Trade,fee_rise;chaser,,sent unchanged,3.2,0,0,0,,1
+P-0308,T2579876,2026-11-18,OP-437,experienced,Trade,why_bundle;charge,,light edit,7.9,0,0,0,5,0
+P-0309,T5851476,2026-11-19,OP-922,experienced,Pro,payments,,heavy edit,8.8,0,1,0,,0
+P-0310,T9723649,2026-11-20,OP-485,hired 2026,Trade,charge,,light edit,9.9,0,0,0,,0
+P-0311,T4855583,2026-11-16,OP-636,hired 2026,Pro,fee_rise;indiv,,sent unchanged,7.3,0,0,0,,0
+P-0312,T3948235,2026-11-17,OP-417,hired 2026,Trade,payments,,sent unchanged,12.7,0,0,0,,0
+P-0313,T4965776,2026-11-18,OP-226,experienced,Business,overdraft,not verified,light edit,8.2,0,0,0,,0
+P-0314,T7567045,2026-11-19,OP-437,experienced,Business,payments;which_bundle;charge,,light edit,19.3,0,0,0,,0
+P-0315,T7633539,2026-11-20,OP-922,experienced,Trade,acq_rate,,sent unchanged,14.4,0,0,0,,0
+P-0316,T4087487,2026-11-16,OP-485,hired 2026,Trade,payments;close_account,retention,sent unchanged,4.3,0,0,0,,0
+P-0317,T3437673,2026-11-17,OP-636,hired 2026,Start,charge,,sent unchanged,8.6,0,0,0,,0
+P-0318,T5305778,2026-11-18,OP-417,hired 2026,Trade,acq_rate,,sent unchanged,12.4,0,0,0,,0
+P-0319,T9837650,2026-11-19,OP-226,experienced,Pro,overdraft,not verified,light edit,11.6,0,0,0,,0
+P-0320,T6618987,2026-11-20,OP-437,experienced,Pro,told_wrong;fee_rise;indiv,complaint,sent unchanged,16.1,0,0,0,,0
+P-0321,T4325282,2026-11-16,OP-922,experienced,Business,charge,,sent unchanged,8.5,0,0,0,,0
+P-0322,T3966094,2026-11-17,OP-485,hired 2026,Trade,why_bundle,,heavy edit,5.8,0,0,0,,0
+P-0323,T8616641,2026-11-18,OP-636,hired 2026,Trade,acq_rate,,sent unchanged,7.1,0,0,0,,1
+P-0324,T1395330,2026-11-19,OP-417,hired 2026,Business,told_wrong;payments,complaint,sent unchanged,13.7,0,0,0,4,1
+P-0325,T2889189,2026-11-20,OP-226,experienced,Trade,payments,,sent unchanged,14.2,0,0,0,,0
+P-0326,T9343161,2026-11-16,OP-437,experienced,Business,which_bundle;why_bundle,,light edit,14.0,0,0,0,,1
+P-0327,T4584810,2026-11-17,OP-922,experienced,Business,why_bundle,,light edit,9.4,0,0,0,,0
+P-0328,T3132215,2026-11-18,OP-485,hired 2026,Start,told_wrong;payments,complaint,sent unchanged,7.6,0,0,0,,0
+P-0329,T1208413,2026-11-19,OP-636,hired 2026,Trade,why_bundle;fee_rise,,light edit,8.7,0,0,0,,1
+P-0330,T5100518,2026-11-20,OP-417,hired 2026,Business,which_bundle;why_bundle,,sent unchanged,16.8,0,0,0,,1
+P-0331,T8627986,2026-11-16,OP-226,experienced,Start,payments,,sent unchanged,3.3,0,0,0,,0
+P-0332,T7657130,2026-11-17,OP-437,experienced,Business,told_wrong;payments,complaint,sent unchanged,4.4,0,0,0,5,0
+P-0333,T5640134,2026-11-18,OP-922,experienced,Business,told_wrong;payments,complaint,sent unchanged,7.8,0,0,0,,1

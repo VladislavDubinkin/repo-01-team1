@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Krona Bank · fee queue · draft assistant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--ink:#1d2430;--muted:#667085;--line:#e3e7ee;--bg:#f6f7f9;--card:#fff;--accent:#1f5eff;--ok:#127a4a;--warn:#b25e00;--warnbg:#fff4e0;--bad:#b42318;--badbg:#fdecea;--violet:#6b3fd4;--violetbg:#f1ebff;--blue:#175cd3;--bluebg:#e8f0ff}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{display:flex;align-items:center;gap:16px;padding:12px 20px;background:#0f1b33;color:#fff}
+header b{font-size:15px}
+header span{color:#b9c3d6;font-size:13px}
+main{display:grid;grid-template-columns:270px 1fr 1.25fr;gap:14px;padding:14px 20px}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;min-height:200px}
+h2{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.q{border:1px solid var(--line);border-radius:8px;padding:9px 10px;margin-bottom:8px;cursor:pointer}
+.q:hover{border-color:#b8c3d9}.q.on{border-color:var(--accent);box-shadow:0 0 0 2px #dbe5ff}
+.q .k{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.k.Typical{color:var(--ok)}.k.Hard{color:var(--warn)}.k.Failure{color:var(--bad)}.k.Live{color:var(--accent)}
+.q .l{font-weight:600;margin:2px 0}.q .p{color:var(--muted);font-size:12px}
+textarea{width:100%;font:inherit;border:1px solid var(--line);border-radius:8px;padding:9px;resize:vertical}
+select,button{font:inherit}
+button{border:1px solid var(--line);background:#fff;border-radius:7px;padding:7px 12px;cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button.danger{color:var(--bad)}
+button:disabled{opacity:.45;cursor:default}
+.msg{white-space:pre-wrap;background:#f9fafb;border:1px solid var(--line);border-radius:8px;padding:10px}
+.cardgrid{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:13px;margin:10px 0}
+.cardgrid div:nth-child(odd){color:var(--muted)}
+details{margin-top:10px}summary{cursor:pointer;color:var(--muted)}
+.today{white-space:pre-wrap;font-size:13px;color:#475467;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.chip{border-radius:6px;padding:5px 8px;font-size:12px;line-height:1.35}
+.chip b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.c-second{background:var(--violetbg);color:var(--violet)}.c-notv{background:var(--warnbg);color:var(--warn)}
+.c-check{background:var(--bluebg);color:var(--blue)}.c-bad{background:var(--badbg);color:var(--bad)}.c-other{background:#f2f4f7;color:#344054}
+.sent{padding:6px 8px;border-left:3px solid var(--ok);margin:6px 0;background:#f6fbf8;border-radius:0 6px 6px 0}
+.sent.nv{border-left-color:var(--warn);background:var(--warnbg)}
+.sent .src{font-size:11.5px;color:var(--muted);margin-top:3px}
+.sent .tag{font-size:11px;font-weight:600;color:var(--warn);text-transform:uppercase}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.warnbox{display:none;margin-top:10px;padding:10px;border-radius:8px;background:var(--badbg);color:var(--bad)}
+.meta{color:var(--muted);font-size:12px}
+#log{margin:0 20px 20px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+.empty{color:var(--muted)}
+</style>
+</head>
+<body>
+<header><b>Krona Bank · fee queue</b><span>Draft assistant, prototype v1.0 · rules + tariff table, no language model · the operator always sends</span></header>
+<main>
+  <section>
+    <h2>Queue</h2>
+    <div id="queue"></div>
+    <h2 style="margin-top:16px">Type a new ticket</h2>
+    <select id="liveClient" style="width:100%;margin-bottom:6px"></select>
+    <textarea id="liveText" rows="4" placeholder="e.g. why was I charged $18 on 3 August?"></textarea>
+    <div class="row"><button id="liveGo" class="primary">Draft it</button></div>
+  </section>
+  <section>
+    <h2>Client message</h2>
+    <div id="ticket" class="empty">Pick a ticket on the left.</div>
+  </section>
+  <section>
+    <h2>Draft</h2>
+    <div id="draft" class="empty">The draft appears here.</div>
+  </section>
+</main>
+<section id="log"><h2>Log</h2><div id="logBody" class="empty">No actions yet.</div></section>
+<script>
+const $ = id => document.getElementById(id);
+let current = null, takeover = false, pending = null;
+
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const chipClass = k => ({'second line':'c-second','not verified':'c-notv','check':'c-check','not covered':'c-bad','no draft':'c-bad','no bundle':'c-bad'}[k] || 'c-other');
+
+async function api(path, body) {
+  const r = await fetch(path, body ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)} : {});
+  return r.json();
+}
+
+async function loadQueue() {
+  const data = await api('/api/queue');
+  $('queue').innerHTML = data.queue.map(q => `
+    <div class="q" data-id="${q.ticket_id}">
+      <div class="k ${q.kind}">${q.kind} · ${q.bundle}</div>
+      <div class="l">${esc(q.label)}</div>
+      <div class="p">${esc(q.preview)}…</div>
+    </div>`).join('');
+  document.querySelectorAll('.q').forEach(el => el.onclick = () => open(el.dataset.id, el));
+  $('liveClient').innerHTML = Object.entries(data.clients).map(([id, l]) => `<option value="${id}">${id} · ${esc(l)}</option>`).join('');
+}
+
+async function open(id, el) {
+  document.querySelectorAll('.q').forEach(x => x.classList.remove('on'));
+  if (el) el.classList.add('on');
+  render(await api('/api/ticket?id=' + encodeURIComponent(id)));
+}
+
+function render(p) {
+  current = p; takeover = false; pending = null;
+  const t = p.ticket, c = p.client, d = p.draft;
+  $('ticket').className = '';
+  $('ticket').innerHTML = `
+    <div class="meta">${esc(t.ticket_id)} · ${esc(t.channel)} · ${esc(c.day)}</div>
+    <div class="msg" style="margin-top:6px">${esc(t.text)}</div>
+    <div class="cardgrid">
+      <div>Client</div><div>${esc(c.client_id)} · ${esc(c.segment)} · ${esc(c.legal_form)}</div>
+      <div>Bundle on this date</div><div><b>${esc(c.bundle_on_date || 'none on the card')}</b></div>
+      <div>First bundle</div><div>${esc(c.assigned)}</div>
+      <div>Products</div><div>acquiring: ${c.acquiring ? 'yes' : 'no'} · payroll: ${c.payroll ? 'yes' : 'no'}</div>
+    </div>
+    ${t.reply_today ? `<details><summary>What the client actually got (first reply in the data)</summary><div class="today">${esc(t.reply_today)}</div></details>` : ''}`;
+  const flags = d.flags.length ? `<div class="chips">${d.flags.map(f => `<div class="chip ${chipClass(f.kind)}"><b>${esc(f.kind)}</b>${esc(f.text)}</div>`).join('')}</div>` : '';
+  const sents = d.sentences.map(s => `
+    <div class="sent ${s.verified ? '' : 'nv'}">
+      ${s.verified ? '' : '<div class="tag">Not verified — confirm before sending</div>'}
+      ${esc(s.text)}
+      <div class="src">${s.sources.length ? s.sources.map(esc).join('<br>') : 'no money in this sentence'}</div>
+    </div>`).join('');
+  $('draft').className = '';
+  $('draft').innerHTML = `
+    <div class="meta">Draft in ${d.ms} ms · bundle ${esc(d.bundle || '—')} · questions found: ${esc(d.asks.join(', ') || 'none')}</div>
+    <div style="margin-top:8px">${flags}</div>
+    ${sents || '<div class="empty">No draft: the operator writes this reply.</div>'}
+    <h2 style="margin-top:14px">Reply to send</h2>
+    <textarea id="reply" rows="12">${esc(d.text)}</textarea>
+    <div class="warnbox" id="warn"></div>
+    <div class="row">
+      <button class="primary" id="send">Send</button>
+      <button id="take">Take over</button>
+      <button id="esc">Escalate to second line</button>
+    </div>`;
+  $('send').onclick = send;
+  $('take').onclick = () => { takeover = true; $('reply').value = 'Hello,\n\n\n\nKind regards,\nKrona Bank SME support'; $('reply').focus(); };
+  $('esc').onclick = () => log('escalated to second line', 'not checked');
+}
+
+async function send() {
+  const text = $('reply').value;
+  if (pending === text) return log(action(text), 'sent despite warning');
+  const st = await api('/api/check', {ticket_id: current.ticket.ticket_id, text});
+  const bad = st.filter(s => !['ok', 'client'].includes(s.status));
+  if (bad.length) {
+    pending = text;
+    $('warn').style.display = 'block';
+    $('warn').innerHTML = `<b>Check on send:</b> ${bad.map(b => `${esc(b.amount)} (${esc(b.item || 'item?')}, ${esc(b.bundle || 'no bundle')})`).join(', ')} does not match the tariff table on ${esc(current.client.day)}. Fix the reply, or press Send again to send anyway.`;
+    return;
+  }
+  log(action(text), st.length ? `${st.length} amounts, all match` : 'no amounts');
+}
+
+function action(text) {
+  if (takeover) return 'taken over';
+  return text.trim() === current.draft.text.trim() ? 'sent unchanged' : 'edited and sent';
+}
+
+async function log(act, check) {
+  const rows = await api('/api/send', {ticket_id: current.ticket.ticket_id, action: act, draft_flags: current.draft.flags.map(f => f.kind).join('; '), money_check: check, reply: $('reply').value.slice(0, 160)});
+  showLog(rows);
+  $('warn').style.display = 'none'; pending = null;
+}
+
+function showLog(rows) {
+  if (!rows.length) return;
+  $('logBody').className = '';
+  $('logBody').innerHTML = `<table><tr><th>Time</th><th>Ticket</th><th>Action</th><th>Draft flags</th><th>Money check</th><th>Reply (start)</th></tr>
+    ${rows.map(r => `<tr><td>${esc(r.time)}</td><td>${esc(r.ticket_id)}</td><td><b>${esc(r.action)}</b></td><td>${esc(r.draft_flags)}</td><td>${esc(r.money_check)}</td><td>${esc(r.reply)}</td></tr>`).join('')}</table>`;
+}
+
+$('liveGo').onclick = async () => {
+  const text = $('liveText').value.trim();
+  if (!text) return;
+  document.querySelectorAll('.q').forEach(x => x.classList.remove('on'));
+  render(await api('/api/live', {text, client_id: $('liveClient').value}));
+};
+
+loadQueue();
+api('/api/log').then(showLog);
+</script>
+</body>
+</html>
